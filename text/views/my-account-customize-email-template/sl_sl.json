@@ -47,5 +47,9 @@
     "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Preden lahko pošljete testna e-poštna sporočila, morate preveriti svoj e-poštni naslov.",
     "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
     "ERROR_SEND_TEST_FAILED": "Testnega e-poštnega sporočila ni bilo mogoče poslati. Poskusite znova pozneje.",
-    "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Vaš e-poštni naslov je na seznamu za blokiranje, zato testno e-poštno sporočilo ni bilo poslano."
+    "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Vaš e-poštni naslov je na seznamu za blokiranje, zato testno e-poštno sporočilo ni bilo poslano.",
+    "LABEL_VERIFIED_REDIRECT_URL": "Preusmeritev po preverjanju",
+    "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Neobvezno. Namesto prikaza potrditvene strani FastComments pošljite komentatorja na to stran na vašem spletnem mestu, ko klikne povezavo za preverjanje. Stran mora biti na eni od vaših konfiguriranih domen. URL-ju dodamo fcCommentId in fcApproved (true ali false), da lahko vaša stran prikaže pravilno sporočilo.",
+    "ERROR_INVALID_VERIFIED_REDIRECT_URL": "URL za preusmeritev mora biti celoten URL http ali https na eni od vaših konfiguriranih domen.",
+    "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks"
 }

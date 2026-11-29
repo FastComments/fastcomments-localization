@@ -46,5 +46,9 @@
     "ERROR_SEND_TEST_RATE_LIMITED": "Se han enviado demasiados correos electrónicos de prueba recientemente. Por favor, espere unos minutos e inténtelo de nuevo.",
     "ERROR_SEND_TEST_FAILED": "No se pudo enviar el correo electrónico de prueba. Inténtelo de nuevo más tarde.",
     "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Su dirección de correo electrónico está en la lista de correos electrónicos suprimidos, por lo que no se envió el correo electrónico de prueba.",
-    "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Su dirección de correo electrónico debe estar verificada para poder enviar correos electrónicos de prueba."
+    "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Su dirección de correo electrónico debe estar verificada para poder enviar correos electrónicos de prueba.",
+    "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+    "LABEL_VERIFIED_REDIRECT_URL": "Después de verificar, redirigir a",
+    "ERROR_INVALID_VERIFIED_REDIRECT_URL": "La URL de redireccionamiento debe ser una URL completa http o https en uno de sus dominios configurados.",
+    "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Opcional. En lugar de mostrar la página de confirmación de FastComments, redirija al comentarista a esta página de su sitio web después de que haga clic en el enlace de verificación. Debe estar alojada en uno de sus dominios configurados. Añadimos fcCommentId y fcApproved (true o false) a la URL para que su página muestre el mensaje correcto."
 }

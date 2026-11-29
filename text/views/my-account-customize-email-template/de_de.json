@@ -46,5 +46,9 @@
     "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Ihre E-Mail-Adresse steht auf der Sperrliste, daher wurde die Test-E-Mail nicht versendet.",
     "ERROR_SEND_TEST_RATE_LIMITED": "Es wurden in letzter Zeit zu viele Test-E-Mails versendet. Bitte warten Sie einige Minuten und versuchen Sie es erneut.",
     "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Ihre E-Mail-Adresse muss verifiziert werden, bevor Sie Test-E-Mails senden können.",
-    "ERROR_SEND_TEST_FAILED": "Die Test-E-Mail konnte nicht gesendet werden. Bitte versuchen Sie es später erneut."
+    "ERROR_SEND_TEST_FAILED": "Die Test-E-Mail konnte nicht gesendet werden. Bitte versuchen Sie es später erneut.",
+    "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+    "LABEL_VERIFIED_REDIRECT_URL": "Weiterleitung nach Bestätigung",
+    "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Anstatt die FastComments-Bestätigungsseite anzuzeigen, leiten Sie den Kommentator nach dem Klicken auf den Bestätigungslink auf diese Seite Ihrer Website weiter. Diese Seite muss sich auf einer Ihrer konfigurierten Domains befinden. Wir fügen fcCommentId und fcApproved (true oder false) zur URL hinzu, damit Ihre Seite die korrekte Meldung anzeigt.",
+    "ERROR_INVALID_VERIFIED_REDIRECT_URL": "Die Weiterleitungs-URL muss eine vollständige http- oder https-URL einer Ihrer konfigurierten Domains sein."
 }

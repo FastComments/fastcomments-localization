@@ -46,5 +46,9 @@
     "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Uw e-mailadres staat op de lijst met geblokkeerde e-mailadressen, daarom is de testmail niet verzonden.",
     "ERROR_SEND_TEST_RATE_LIMITED": "Er zijn de afgelopen tijd te veel testmails verzonden. Wacht een paar minuten en probeer het opnieuw.",
     "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
-    "ERROR_SEND_TEST_FAILED": "De testmail kon niet worden verzonden. Probeer het later opnieuw."
+    "ERROR_SEND_TEST_FAILED": "De testmail kon niet worden verzonden. Probeer het later opnieuw.",
+    "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+    "LABEL_VERIFIED_REDIRECT_URL": "Na verificatie doorsturen naar",
+    "ERROR_INVALID_VERIFIED_REDIRECT_URL": "De redirect-URL moet een volledige http- of https-URL zijn op een van uw geconfigureerde domeinen.",
+    "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optioneel. In plaats van de FastComments-bevestigingspagina weer te geven, kunt u de reageerder na het klikken op de verificatielink doorverwijzen naar deze pagina op uw website. Deze pagina moet zich op een van uw geconfigureerde domeinen bevinden. We voegen fcCommentId en fcApproved (true of false) toe aan de URL, zodat uw pagina de juiste melding kan weergeven."
 }

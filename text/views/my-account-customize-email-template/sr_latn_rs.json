@@ -46,5 +46,9 @@
     "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Vaša imejl adresa je na listi blokiranih adresa, tako da test imejl nije poslat.",
     "BUTTON_SEND_TEST": "Pošalji test",
     "TEXT_SEND_TEST_INFO": "Dugme „Pošalji test“ šalje ovaj šablon, onako kako je trenutno uređen i sa test podacima, na [email].",
-    "ERROR_SEND_TEST_RATE_LIMITED": "Previše test imejlova je poslato u poslednje vreme. Molimo sačekajte nekoliko minuta i pokušajte ponovo."
+    "ERROR_SEND_TEST_RATE_LIMITED": "Previše test imejlova je poslato u poslednje vreme. Molimo sačekajte nekoliko minuta i pokušajte ponovo.",
+    "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+    "LABEL_VERIFIED_REDIRECT_URL": "Preusmeravanje nakon verifikacije",
+    "ERROR_INVALID_VERIFIED_REDIRECT_URL": "URL adresa za preusmeravanje mora biti potpuna http ili https URL adresa na jednom od vaših konfigurisanih domena.",
+    "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Opciono. Umesto prikazivanja stranice za potvrdu FastComments, pošaljite komentatora na ovu stranicu na vašem sajtu nakon što klikne na link za verifikaciju. Mora biti na jednom od vaših konfigurisanih domena. U URL dodajemo fcCommentId i fcApproved (true ili false) kako bi vaša stranica mogla da prikaže ispravnu poruku."
 }

@@ -48,5 +48,9 @@
     "BUTTON_SEND_TEST": "إرسال اختبار",
     "BUTTON_SEND_TEST_FAILED": "فشل الإرسال!",
     "BUTTON_TEST_SENT": "تم إرسال الاختبار!",
-    "TEXT_TEST_EMAIL_SUBJECT": "اختبار: [name]"
+    "TEXT_TEST_EMAIL_SUBJECT": "اختبار: [name]",
+    "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+    "LABEL_VERIFIED_REDIRECT_URL": "عنوان إعادة التوجيه بعد التحقق",
+    "TEXT_VERIFIED_REDIRECT_URL_NOTE": "اختياري. بدلاً من عرض صفحة تأكيد FastComments، يمكنك توجيه المعلق إلى هذه الصفحة على موقعك بعد نقره على رابط التحقق. يجب أن تكون الصفحة على أحد نطاقاتك المُعدّة. نضيف fcCommentId و fcApproved (true أو false) إلى عنوان URL لكي تتمكن صفحتك من عرض الرسالة الصحيحة.",
+    "ERROR_INVALID_VERIFIED_REDIRECT_URL": "يجب أن يكون عنوان URL لإعادة التوجيه عنوان URL كاملًا من نوع http أو https على أحد نطاقاتك المُعدّة."
 }

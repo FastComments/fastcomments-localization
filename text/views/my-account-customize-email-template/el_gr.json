@@ -46,5 +46,9 @@
     "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Η διεύθυνση email σας πρέπει να επαληθευτεί πριν μπορέσετε να στείλετε δοκιμαστικά email.",
     "ERROR_SEND_TEST_FAILED": "Δεν ήταν δυνατή η αποστολή του δοκιμαστικού email. Δοκιμάστε ξανά αργότερα.",
     "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Η διεύθυνση email σας βρίσκεται στη λίστα κατασταλμένων email, επομένως το δοκιμαστικό email δεν στάλθηκε.",
-    "TEXT_TEST_EMAIL_SUBJECT": "Δοκιμή: [name]"
+    "TEXT_TEST_EMAIL_SUBJECT": "Δοκιμή: [name]",
+    "LABEL_VERIFIED_REDIRECT_URL": "Μετά την επαλήθευση, ανακατεύθυνση σε",
+    "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+    "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Προαιρετικό. Αντί να εμφανίζεται η σελίδα επιβεβαίωσης του FastComments, στείλτε τον σχολιαστή σε αυτήν τη σελίδα στον ιστότοπό σας αφού κάνει κλικ στον σύνδεσμο επαλήθευσης. Πρέπει να βρίσκεται σε έναν από τους διαμορφωμένους τομείς σας. Προσθέτουμε fcCommentId και fcApproved (true ή false) στη διεύθυνση URL, ώστε η σελίδα σας να μπορεί να εμφανίζει το σωστό μήνυμα.",
+    "ERROR_INVALID_VERIFIED_REDIRECT_URL": "Η διεύθυνση URL ανακατεύθυνσης πρέπει να είναι μια πλήρης διεύθυνση URL http ή https σε έναν από τους διαμορφωμένους τομείς σας."
 }

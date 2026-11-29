@@ -45,5 +45,9 @@
     "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "टेस्ट ईमेल भेजने से पहले आपके ईमेल पते का सत्यापित होना ज़रूरी है।",
     "TEXT_TEST_EMAIL_SUBJECT": "टेस्ट: [name]",
     "ERROR_SEND_TEST_FAILED": "टेस्ट ईमेल नहीं भेजा जा सका। कृपया बाद में फिर से प्रयास करें।",
-    "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "आपका ईमेल पता सप्रेशन सूची में है, इसलिए टेस्ट ईमेल नहीं भेजा गया।"
+    "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "आपका ईमेल पता सप्रेशन सूची में है, इसलिए टेस्ट ईमेल नहीं भेजा गया।",
+    "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+    "LABEL_VERIFIED_REDIRECT_URL": "सत्यापन के बाद रीडायरेक्ट URL",
+    "TEXT_VERIFIED_REDIRECT_URL_NOTE": "वैकल्पिक। FastComments पुष्टिकरण पेज दिखाने के बजाय, सत्यापन लिंक पर क्लिक करने के बाद टिप्पणीकर्ता को आपकी साइट के इस पेज पर भेजें। यह पेज आपके कॉन्फ़िगर किए गए डोमेन में से किसी एक पर होना चाहिए। हम URL में fcCommentId और fcApproved (true या false) जोड़ते हैं ताकि आपका पेज सही संदेश दिखा सके।",
+    "ERROR_INVALID_VERIFIED_REDIRECT_URL": "रीडायरेक्ट URL आपके कॉन्फ़िगर किए गए डोमेन में से किसी एक पर एक पूर्ण http या https URL होना चाहिए।"
 }

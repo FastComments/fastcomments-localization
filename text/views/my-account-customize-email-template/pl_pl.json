@@ -47,5 +47,9 @@
     "ERROR_SEND_TEST_RATE_LIMITED": "Ostatnio wysłano zbyt wiele e-maili testowych. Poczekaj kilka minut i spróbuj ponownie.",
     "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Zanim będziesz mógł wysłać testowe wiadomości e-mail, musisz zweryfikować swój adres e-mail.",
     "ERROR_SEND_TEST_FAILED": "Nie udało się wysłać e-maila testowego. Spróbuj ponownie później.",
-    "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]"
+    "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
+    "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+    "LABEL_VERIFIED_REDIRECT_URL": "Po weryfikacji przekieruj do",
+    "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Opcjonalnie. Zamiast wyświetlać stronę potwierdzenia FastComments, przekieruj komentującego na tę stronę w swojej witrynie po kliknięciu linku weryfikacyjnego. Musi ona znajdować się w jednej ze skonfigurowanych domen. Do adresu URL dodajemy fcCommentId i fcApproved (true lub false), aby strona mogła wyświetlić odpowiedni komunikat.",
+    "ERROR_INVALID_VERIFIED_REDIRECT_URL": "Adres URL przekierowania musi być pełnym adresem URL http lub https w jednej ze skonfigurowanych domen."
 }

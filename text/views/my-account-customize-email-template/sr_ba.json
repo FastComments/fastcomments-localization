@@ -46,5 +46,9 @@
     "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Ваша имејл адреса мора бити верификована пре него што можете да шаљете тест имејлове.",
     "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Ваша имејл адреса је на листи блокираних адреса, тако да тест имејл није послат.",
     "TEXT_TEST_EMAIL_SUBJECT": "Тест: [name]",
-    "ERROR_SEND_TEST_FAILED": "Тест имејл није могао бити послат. Молимо покушајте поново касније."
+    "ERROR_SEND_TEST_FAILED": "Тест имејл није могао бити послат. Молимо покушајте поново касније.",
+    "LABEL_VERIFIED_REDIRECT_URL": "Преусмеравање након верификације",
+    "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+    "ERROR_INVALID_VERIFIED_REDIRECT_URL": "URL адреса за преусмеравање мора бити потпуна http или https URL адреса на једном од ваших конфигурисаних домена.",
+    "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Опционо. Уместо приказивања странице за потврду FastComments, пошаљите коментатора на ову страницу на вашем сајту након што кликне на линк за верификацију. Мора бити на једном од ваших конфигурисаних домена. У URL додајемо fcCommentId и fcApproved (true или false) како би ваша страница могла да прикаже исправну поруку."
 }

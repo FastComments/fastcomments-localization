@@ -46,5 +46,9 @@
     "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Il tuo indirizzo email è presente nell'elenco delle email soppresse, pertanto l'email di prova non è stata inviata.",
     "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Il tuo indirizzo email deve essere verificato prima che tu possa inviare email di prova.",
     "ERROR_SEND_TEST_FAILED": "Impossibile inviare l'email di prova. Riprova più tardi.",
-    "TEXT_TEST_EMAIL_SUBJECT": "Prova: [name]"
+    "TEXT_TEST_EMAIL_SUBJECT": "Prova: [name]",
+    "LABEL_VERIFIED_REDIRECT_URL": "Dopo la verifica, reindirizza a",
+    "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+    "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Opzionale. Invece di mostrare la pagina di conferma di FastComments, reindirizza il commentatore a questa pagina del tuo sito dopo che ha cliccato sul link di verifica. La pagina deve trovarsi su uno dei domini configurati. Aggiungiamo fcCommentId e fcApproved (true o false) all'URL in modo che la tua pagina possa mostrare il messaggio corretto.",
+    "ERROR_INVALID_VERIFIED_REDIRECT_URL": "L'URL di reindirizzamento deve essere un URL completo http o https appartenente a uno dei domini configurati."
 }

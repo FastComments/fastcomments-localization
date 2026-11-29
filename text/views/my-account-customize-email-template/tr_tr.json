@@ -45,5 +45,9 @@
     "ERROR_SEND_TEST_FAILED": "Test e-postası gönderilemedi. Lütfen daha sonra tekrar deneyin.",
     "ERROR_SEND_TEST_RATE_LIMITED": "Son zamanlarda çok fazla test e-postası gönderildi. Lütfen birkaç dakika bekleyin ve tekrar deneyin.",
     "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "E-posta adresiniz engelleme listesinde olduğundan test e-postası gönderilmedi.",
-    "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]"
+    "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
+    "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+    "LABEL_VERIFIED_REDIRECT_URL": "Doğrulama Sonrası Yönlendirme Adresi",
+    "ERROR_INVALID_VERIFIED_REDIRECT_URL": "Yönlendirme URL'si, yapılandırılmış alan adlarınızdan birinde tam bir http veya https URL'si olmalıdır.",
+    "TEXT_VERIFIED_REDIRECT_URL_NOTE": "İsteğe bağlı. FastComments onay sayfasını göstermek yerine, yorumcu doğrulama bağlantısına tıkladıktan sonra sitenizdeki bu sayfaya yönlendirilir. Bu sayfa, yapılandırılmış alan adlarınızdan birinde olmalıdır. Sayfanızın doğru mesajı gösterebilmesi için URL'ye fcCommentId ve fcApproved (true veya false) ekliyoruz."
 }

@@ -45,5 +45,9 @@
     "TEXT_TEST_EMAIL_SUBJECT": "テスト：[name]",
     "ERROR_SEND_TEST_RATE_LIMITED": "最近、テストメールが多数送信されています。数分お待ちいただいてから、もう一度お試しください。",
     "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "お客様のメールアドレスは抑制リストに登録されているため、テストメールは送信されませんでした。",
-    "ERROR_SEND_TEST_FAILED": "テストメールを送信できませんでした。しばらくしてからもう一度お試しください。"
+    "ERROR_SEND_TEST_FAILED": "テストメールを送信できませんでした。しばらくしてからもう一度お試しください。",
+    "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+    "TEXT_VERIFIED_REDIRECT_URL_NOTE": "オプション。FastCommentsの確認ページを表示する代わりに、コメント投稿者が確認リンクをクリックした後、サイト内のこのページに誘導します。このページは、設定済みのドメインのいずれかにある必要があります。適切なメッセージを表示できるように、URLにfcCommentIdとfcApproved（trueまたはfalse）を追加します。",
+    "LABEL_VERIFIED_REDIRECT_URL": "確認後のリダイレクト先",
+    "ERROR_INVALID_VERIFIED_REDIRECT_URL": "リダイレクトURLは、設定済みのドメインのいずれかの完全なhttpまたはhttps URLである必要があります。"
 }

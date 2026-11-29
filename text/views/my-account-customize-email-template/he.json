@@ -46,5 +46,9 @@
     "ERROR_SEND_TEST_RATE_LIMITED": "נשלחו לאחרונה יותר מדי הודעות דוא\"ל לבדיקה. אנא המתן מספר דקות ונסה שוב.",
     "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "כתובת הדוא\"ל שלך נמצאת ברשימת הכתובות החסומות, לכן דוא\"ל הבדיקה לא נשלח.",
     "TEXT_TEST_EMAIL_SUBJECT": "בדיקה: [name]",
-    "ERROR_SEND_TEST_FAILED": "לא ניתן היה לשלוח את דוא\"ל הבדיקה. אנא נסה שוב מאוחר יותר."
+    "ERROR_SEND_TEST_FAILED": "לא ניתן היה לשלוח את דוא\"ל הבדיקה. אנא נסה שוב מאוחר יותר.",
+    "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+    "LABEL_VERIFIED_REDIRECT_URL": "הפניה לאחר אימות",
+    "ERROR_INVALID_VERIFIED_REDIRECT_URL": "כתובת האתר להפניה חייבת להיות כתובת אתר מלאה מסוג http או https באחד מהדומיינים המוגדרים שלך.",
+    "TEXT_VERIFIED_REDIRECT_URL_NOTE": "אופציונלי. במקום להציג את דף האישור של FastComments, שלח את המגיב לדף זה באתר שלך לאחר שילחץ על קישור האימות. הדף חייב להיות באחד מהדומיינים המוגדרים שלך. אנו מוסיפים לכתובת האתר את fcCommentId ואת fcApproved (true או false) כדי שהדף שלך יוכל להציג את ההודעה המתאימה."
 }

@@ -46,5 +46,9 @@
     "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Seu endereço de e-mail precisa ser verificado antes que você possa enviar e-mails de teste.",
     "TEXT_TEST_EMAIL_SUBJECT": "Teste: [name]",
     "ERROR_SEND_TEST_FAILED": "Não foi possível enviar o e-mail de teste. Tente novamente mais tarde.",
-    "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Seu endereço de e-mail está na lista de e-mails suprimidos, portanto o e-mail de teste não foi enviado."
+    "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Seu endereço de e-mail está na lista de e-mails suprimidos, portanto o e-mail de teste não foi enviado.",
+    "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+    "LABEL_VERIFIED_REDIRECT_URL": "Após a verificação, redirecionar para",
+    "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Opcional. Em vez de exibir a página de confirmação do FastComments, redirecione o comentarista para esta página do seu site após ele clicar no link de verificação. Ela deve estar em um dos seus domínios configurados. Adicionamos fcCommentId e fcApproved (true ou false) à URL para que sua página exiba a mensagem correta.",
+    "ERROR_INVALID_VERIFIED_REDIRECT_URL": "A URL de redirecionamento deve ser uma URL completa http ou https em um dos seus domínios configurados."
 }

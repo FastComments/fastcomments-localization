@@ -46,5 +46,9 @@
     "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Votre adresse e-mail figure dans la liste des e-mails supprimés, c'est pourquoi l'e-mail de test n'a pas été envoyé.",
     "ERROR_SEND_TEST_RATE_LIMITED": "Trop d'e-mails de test ont été envoyés récemment. Veuillez patienter quelques minutes et réessayer.",
     "ERROR_SEND_TEST_FAILED": "L'e-mail de test n'a pas pu être envoyé. Veuillez réessayer plus tard.",
-    "TEXT_TEST_EMAIL_SUBJECT": "Test : [name]"
+    "TEXT_TEST_EMAIL_SUBJECT": "Test : [name]",
+    "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+    "LABEL_VERIFIED_REDIRECT_URL": "Après vérification, redirection vers",
+    "ERROR_INVALID_VERIFIED_REDIRECT_URL": "L'URL de redirection doit être une URL complète (http ou https) sur l'un de vos domaines configurés.",
+    "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Facultatif. Au lieu d'afficher la page de confirmation FastComments, redirigez le commentateur vers cette page de votre site après qu'il a cliqué sur le lien de vérification. Cette page doit se trouver sur l'un de vos domaines configurés. Nous ajoutons fcCommentId et fcApproved (true ou false) à l'URL afin que votre page affiche le message approprié."
 }

@@ -46,5 +46,9 @@
     "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Вашият имейл адрес е в списъка с потиснати имейли, така че тестовият имейл не е изпратен.",
     "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Вашият имейл адрес трябва да бъде потвърден, преди да можете да изпращате тестови имейли.",
     "ERROR_SEND_TEST_RATE_LIMITED": "Наскоро бяха изпратени твърде много тестови имейли. Моля, изчакайте няколко минути и опитайте отново.",
-    "TEXT_TEST_EMAIL_SUBJECT": "Тест: [name]"
+    "TEXT_TEST_EMAIL_SUBJECT": "Тест: [name]",
+    "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+    "LABEL_VERIFIED_REDIRECT_URL": "Пренасочване след потвърждение",
+    "TEXT_VERIFIED_REDIRECT_URL_NOTE": "По избор. Вместо страницата за потвърждение на FastComments коментиращият ще бъде пренасочен към тази страница на вашия сайт, след като кликне върху връзката за потвърждение. Тя трябва да е на един от конфигурираните от вас домейни. Добавяме fcCommentId и fcApproved (true или false) към URL адреса, за да може страницата ви да показва правилното съобщение.",
+    "ERROR_INVALID_VERIFIED_REDIRECT_URL": "URL адресът за пренасочване трябва да е пълен http или https URL адрес на един от конфигурираните от вас домейни."
 }

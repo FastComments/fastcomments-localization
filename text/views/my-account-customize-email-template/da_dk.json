@@ -46,5 +46,9 @@
     "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
     "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Din e-mailadresse er på undertrykkelseslisten, så test-e-mailen blev ikke sendt.",
     "BUTTON_TEST_SENT": "Test sendt!",
-    "ERROR_SEND_TEST_FAILED": "Test-e-mailen kunne ikke sendes. Prøv igen senere."
+    "ERROR_SEND_TEST_FAILED": "Test-e-mailen kunne ikke sendes. Prøv igen senere.",
+    "ERROR_INVALID_VERIFIED_REDIRECT_URL": "Omdirigerings-URL'en skal være en fuld http- eller https-URL på et af dine konfigurerede domæner.",
+    "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+    "LABEL_VERIFIED_REDIRECT_URL": "Omdirigering efter bekræftelse",
+    "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Valgfrit. Send kommentatoren til denne side på dit websted, når de har klikket på bekræftelseslinket, i stedet for at vise FastComments-bekræftelsessiden. Den skal være på et af dine konfigurerede domæner. Vi tilføjer fcCommentId og fcApproved (true eller false) til URL'en, så din side kan vise den rigtige besked."
 }

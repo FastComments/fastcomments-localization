@@ -3700,7 +3700,11 @@
                 "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Your email address is on the suppression list, so the test email was not sent.",
                 "ERROR_SEND_TEST_RATE_LIMITED": "Too many test emails have been sent recently. Please wait a few minutes and try again.",
                 "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later.",
-                "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]"
+                "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains.",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message."
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -14612,7 +14616,11 @@
                 "ERROR_SEND_TEST_RATE_LIMITED": "Too many test emails have been sent recently. Please wait a few minutes and try again.",
                 "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later.",
                 "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Your email address is on the suppression list, so the test email was not sent.",
-                "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Your email address must be verified before you can send test emails."
+                "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Your email address must be verified before you can send test emails.",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains.",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message."
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -25510,7 +25518,11 @@
                 "ERROR_SEND_TEST_RATE_LIMITED": "Too many test emails have been sent recently. Please wait a few minutes and try again.",
                 "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Your email address must be verified before you can send test emails.",
                 "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later.",
-                "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]"
+                "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message.",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains."
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -36406,7 +36418,11 @@
                 "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Your email address is on the suppression list, so the test email was not sent.",
                 "ERROR_SEND_TEST_RATE_LIMITED": "Too many test emails have been sent recently. Please wait a few minutes and try again.",
                 "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Your email address must be verified before you can send test emails.",
-                "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later."
+                "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later.",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message.",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains."
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -47291,7 +47307,11 @@
                 "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Your email address is on the suppression list, so the test email was not sent.",
                 "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Your email address must be verified before you can send test emails.",
                 "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later.",
-                "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]"
+                "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message.",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains."
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -58187,7 +58207,11 @@
                 "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later.",
                 "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Your email address must be verified before you can send test emails.",
                 "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
-                "ERROR_SEND_TEST_RATE_LIMITED": "Too many test emails have been sent recently. Please wait a few minutes and try again."
+                "ERROR_SEND_TEST_RATE_LIMITED": "Too many test emails have been sent recently. Please wait a few minutes and try again.",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message.",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains."
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -68485,7 +68509,11 @@
                 "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Your email address must be verified before you can send test emails.",
                 "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
                 "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later.",
-                "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Your email address is on the suppression list, so the test email was not sent."
+                "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Your email address is on the suppression list, so the test email was not sent.",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message.",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains."
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -79292,7 +79320,11 @@
                 "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
                 "ERROR_SEND_TEST_RATE_LIMITED": "Too many test emails have been sent recently. Please wait a few minutes and try again.",
                 "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Your email address is on the suppression list, so the test email was not sent.",
-                "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later."
+                "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later.",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message.",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains."
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -90181,7 +90213,11 @@
                 "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later.",
                 "ERROR_SEND_TEST_RATE_LIMITED": "Too many test emails have been sent recently. Please wait a few minutes and try again.",
                 "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Your email address is on the suppression list, so the test email was not sent.",
-                "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]"
+                "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains.",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message."
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -101069,7 +101105,11 @@
                 "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Your email address is on the suppression list, so the test email was not sent.",
                 "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later.",
                 "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Your email address must be verified before you can send test emails.",
-                "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]"
+                "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message.",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains."
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -111956,7 +111996,11 @@
                 "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Your email address is on the suppression list, so the test email was not sent.",
                 "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later.",
                 "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
-                "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Your email address must be verified before you can send test emails."
+                "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Your email address must be verified before you can send test emails.",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message.",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains."
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -122842,7 +122886,11 @@
                 "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Your email address is on the suppression list, so the test email was not sent.",
                 "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later.",
                 "ERROR_SEND_TEST_RATE_LIMITED": "Too many test emails have been sent recently. Please wait a few minutes and try again.",
-                "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]"
+                "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains.",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message."
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -133728,7 +133776,11 @@
                 "ERROR_SEND_TEST_RATE_LIMITED": "Too many test emails have been sent recently. Please wait a few minutes and try again.",
                 "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Your email address is on the suppression list, so the test email was not sent.",
                 "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
-                "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later."
+                "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later.",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains.",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message."
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -144614,7 +144666,11 @@
                 "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Your email address must be verified before you can send test emails.",
                 "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
                 "ERROR_SEND_TEST_RATE_LIMITED": "Too many test emails have been sent recently. Please wait a few minutes and try again.",
-                "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Your email address is on the suppression list, so the test email was not sent."
+                "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Your email address is on the suppression list, so the test email was not sent.",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains.",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message."
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -155500,7 +155556,11 @@
                 "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
                 "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Your email address is on the suppression list, so the test email was not sent.",
                 "BUTTON_TEST_SENT": "Test Sent!",
-                "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later."
+                "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later.",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains.",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message."
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -166386,7 +166446,11 @@
                 "ERROR_SEND_TEST_RATE_LIMITED": "Too many test emails have been sent recently. Please wait a few minutes and try again.",
                 "BUTTON_SEND_TEST_FAILED": "Failed to Send!",
                 "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
-                "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later."
+                "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later.",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains.",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message."
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -177272,7 +177336,11 @@
                 "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Your email address must be verified before you can send test emails.",
                 "ERROR_SEND_TEST_RATE_LIMITED": "Too many test emails have been sent recently. Please wait a few minutes and try again.",
                 "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
-                "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later."
+                "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later.",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message.",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains."
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -188147,7 +188215,11 @@
                 "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Your email address is on the suppression list, so the test email was not sent.",
                 "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Your email address must be verified before you can send test emails.",
                 "ERROR_SEND_TEST_RATE_LIMITED": "Too many test emails have been sent recently. Please wait a few minutes and try again.",
-                "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]"
+                "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message.",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains."
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -199033,7 +199105,11 @@
                 "ERROR_SEND_TEST_RATE_LIMITED": "Too many test emails have been sent recently. Please wait a few minutes and try again.",
                 "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Your email address is on the suppression list, so the test email was not sent.",
                 "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later.",
-                "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]"
+                "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains.",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message."
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -209919,7 +209995,11 @@
                 "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Your email address must be verified before you can send test emails.",
                 "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later.",
                 "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Your email address is on the suppression list, so the test email was not sent.",
-                "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]"
+                "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message.",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains."
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -220805,7 +220885,11 @@
                 "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Your email address must be verified before you can send test emails.",
                 "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Your email address is on the suppression list, so the test email was not sent.",
                 "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
-                "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later."
+                "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later.",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains.",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message."
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -231691,7 +231775,11 @@
                 "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Your email address must be verified before you can send test emails.",
                 "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later.",
                 "ERROR_SEND_TEST_RATE_LIMITED": "Too many test emails have been sent recently. Please wait a few minutes and try again.",
-                "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]"
+                "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains.",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message."
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -242577,7 +242665,11 @@
                 "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Your email address must be verified before you can send test emails.",
                 "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later.",
                 "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Your email address is on the suppression list, so the test email was not sent.",
-                "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]"
+                "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message.",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains."
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -253463,7 +253555,11 @@
                 "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Your email address must be verified before you can send test emails.",
                 "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
                 "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later.",
-                "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Your email address is on the suppression list, so the test email was not sent."
+                "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Your email address is on the suppression list, so the test email was not sent.",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message.",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains.",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks"
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -264331,7 +264427,11 @@
                 "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Your email address is on the suppression list, so the test email was not sent.",
                 "BUTTON_SEND_TEST": "Send Test",
                 "TEXT_SEND_TEST_INFO": "Send Test emails this template, as currently edited and with the test data, to [email].",
-                "ERROR_SEND_TEST_RATE_LIMITED": "Too many test emails have been sent recently. Please wait a few minutes and try again."
+                "ERROR_SEND_TEST_RATE_LIMITED": "Too many test emails have been sent recently. Please wait a few minutes and try again.",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains.",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message."
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -275216,7 +275316,11 @@
                 "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Your email address is on the suppression list, so the test email was not sent.",
                 "ERROR_SEND_TEST_RATE_LIMITED": "Too many test emails have been sent recently. Please wait a few minutes and try again.",
                 "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
-                "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later."
+                "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later.",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains.",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message."
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -288746,7 +288850,11 @@
                 "BUTTON_SEND_TEST": "Send Test",
                 "BUTTON_SEND_TEST_FAILED": "Failed to Send!",
                 "BUTTON_TEST_SENT": "Test Sent!",
-                "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]"
+                "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message.",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains."
             },
             "my-account-customize-email-template-delete": {
                 "PAGE_TITLE": "Delete <%= template.displayName %> - FastComments",
@@ -300630,7 +300738,11 @@
                 "ERROR_SEND_TEST_EMAIL_NOT_VERIFIED": "Your email address must be verified before you can send test emails.",
                 "TEXT_TEST_EMAIL_SUBJECT": "Test: [name]",
                 "ERROR_SEND_TEST_FAILED": "The test email could not be sent. Please try again later.",
-                "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Your email address is on the suppression list, so the test email was not sent."
+                "ERROR_SEND_TEST_RECIPIENT_SUPPRESSED": "Your email address is on the suppression list, so the test email was not sent.",
+                "PLACEHOLDER_VERIFIED_REDIRECT_URL": "https://example.com/thanks",
+                "LABEL_VERIFIED_REDIRECT_URL": "After Verifying, Redirect To",
+                "TEXT_VERIFIED_REDIRECT_URL_NOTE": "Optional. Instead of showing the FastComments confirmation page, send the commenter to this page on your site after they click the verification link. It must be on one of your configured domains. We add fcCommentId and fcApproved (true or false) to the URL so your page can show the right message.",
+                "ERROR_INVALID_VERIFIED_REDIRECT_URL": "The redirect URL must be a full http or https URL on one of your configured domains."
             },
             "my-account-customize-email-template-delete": {
                 "BUTTON_DELETE": "Delete",
