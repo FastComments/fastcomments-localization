@@ -40,7 +40,6 @@
     "HEADING_SUCCESS": "Successo",
     "TEXT_SUCCESS_MESSAGE": "I tuoi dati di fatturazione sono stati salvati e il tuo abbonamento è stato aggiornato.",
     "TEXT_CARD_NOT_CHARGED_NOW": "Non ti verrà addebitato alcun costo ora, a meno che tu non cambi piano.",
-    "TEXT_CARD_CHARGED_NOW": "L'addebito sulla tua carta avverrà ora. Con Flex, gli addebiti avvengono al termine di ogni ciclo di fatturazione in base all'utilizzo.",
     "TEXT_PAYMENT_INFO_NOTE": "I pagamenti vengono elaborati in modo sicuro da Stripe. Non memorizziamo mai i dati della tua carta.",
     "ERROR_SELECT_PACKAGE": "Seleziona un pacchetto per continuare.",
     "ERROR_CARD_DECLINED": "La tua carta è stata rifiutata. Verifica che le informazioni inserite siano corrette.",
@@ -68,5 +67,7 @@
     "ERROR_PAYMENT_INCOMPLETE": "La tua banca non ha autorizzato il pagamento. Riprova oppure utilizza una carta diversa.",
     "ERROR_NOT_BILLING_ADMIN_CHECKOUT": "Solo il titolare dell'account o un amministratore della fatturazione possono modificare il piano o il metodo di pagamento.",
     "BUTTON_MANAGE_CREDITS": "Gestisci i crediti",
-    "TEXT_CREDIT_BALANCE": "Saldo a credito: [amount]"
+    "TEXT_CREDIT_BALANCE": "Saldo a credito: [amount]",
+    "TEXT_CARD_CHARGED_NOW_FIXED": "L'importo verrà addebitato sulla tua carta ora.",
+    "TEXT_CARD_CHARGED_NOW_FLEX": "Non verrà addebitato alcun importo sulla tua carta ora. Flex viene fatturato alla fine di ogni ciclo di fatturazione in base all'utilizzo."
 }

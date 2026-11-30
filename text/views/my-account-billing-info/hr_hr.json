@@ -35,7 +35,6 @@
     "HEADING_SUCCESS": "Uspjeh",
     "TEXT_SUCCESS_MESSAGE": "Vaši podaci o naplati su spremljeni i vaša pretplata je ažurirana.",
     "TEXT_CARD_NOT_CHARGED_NOW": "Neće vam se sada naplatiti osim ako ne promijenite planove.",
-    "TEXT_CARD_CHARGED_NOW": "Vaša će kartica biti terećena sada. Na Flexu se naplata vrši na kraju svakog ciklusa naplate na temelju korištenja.",
     "TEXT_PAYMENT_INFO_NOTE": "Plaćanja se obrađuju sigurno putem Stripea. Nikada ne pohranjujemo podatke o vašoj kartici.",
     "ERROR_SELECT_PACKAGE": "Odaberite paket za nastavak.",
     "ERROR_CARD_DECLINED": "Vaša kartica je odbijena. Provjerite jesu li uneseni podaci točni.",
@@ -68,5 +67,7 @@
     "ERROR_PAYMENT_INCOMPLETE": "Vaša banka nije odobrila plaćanje. Pokušajte ponovno ili upotrijebite drugu karticu.",
     "ERROR_NOT_BILLING_ADMIN_CHECKOUT": "Samo vlasnik računa ili administrator naplate može promijeniti plan ili način plaćanja.",
     "BUTTON_MANAGE_CREDITS": "Upravljanje kreditom",
-    "TEXT_CREDIT_BALANCE": "Stanje kredita: [amount]"
+    "TEXT_CREDIT_BALANCE": "Stanje kredita: [amount]",
+    "TEXT_CARD_CHARGED_NOW_FIXED": "Vaša će kartica sada biti terećena.",
+    "TEXT_CARD_CHARGED_NOW_FLEX": "Vaša kartica sada neće biti terećena. Flex se naplaćuje na kraju svakog ciklusa naplate na temelju korištenja."
 }

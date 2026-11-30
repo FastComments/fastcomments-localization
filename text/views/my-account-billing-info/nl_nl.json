@@ -35,7 +35,6 @@
     "HEADING_SUCCESS": "Succes",
     "TEXT_SUCCESS_MESSAGE": "Je factuurgegevens worden opgeslagen en je abonnement wordt bijgewerkt.",
     "TEXT_CARD_NOT_CHARGED_NOW": "Er worden nu geen kosten in rekening gebracht, tenzij u uw abonnement wijzigt.",
-    "TEXT_CARD_CHARGED_NOW": "Je kaart wordt nu belast. Bij Flex worden de kosten aan het einde van elke factureringscyclus afgeschreven op basis van je verbruik.",
     "TEXT_PAYMENT_INFO_NOTE": "Betalingen worden veilig verwerkt door Stripe. Wij bewaren uw kaartgegevens nooit.",
     "ERROR_SELECT_PACKAGE": "Selecteer een pakket om door te gaan.",
     "ERROR_CARD_DECLINED": "Uw kaart is geweigerd. Controleer of de ingevoerde gegevens correct zijn.",
@@ -68,5 +67,7 @@
     "ERROR_PAYMENT_INCOMPLETE": "Uw bank heeft de betaling niet goedgekeurd. Probeer het opnieuw of gebruik een andere kaart.",
     "ERROR_NOT_BILLING_ADMIN_CHECKOUT": "Alleen de accounteigenaar of een factureringsbeheerder kan het abonnement of de betaalmethode wijzigen.",
     "TEXT_CREDIT_BALANCE": "Tegoed: [amount]",
-    "BUTTON_MANAGE_CREDITS": "Tegoed beheren"
+    "BUTTON_MANAGE_CREDITS": "Tegoed beheren",
+    "TEXT_CARD_CHARGED_NOW_FIXED": "Uw kaart wordt nu belast.",
+    "TEXT_CARD_CHARGED_NOW_FLEX": "Uw kaart wordt nu niet belast. Flex wordt aan het einde van elke factureringscyclus gefactureerd op basis van verbruik."
 }

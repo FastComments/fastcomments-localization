@@ -144,7 +144,7 @@
         "my-account-badge-users": 15,
         "my-account-billing-analytics": 14,
         "my-account-billing-history": 28,
-        "my-account-billing-info": 71,
+        "my-account-billing-info": 73,
         "my-account-cancel": 8,
         "my-account-cancel-failure": 4,
         "my-account-cancel-success": 5,
@@ -4285,7 +4285,9 @@
         "t68": "ERROR_PAYMENT_INCOMPLETE",
         "t69": "ERROR_NOT_BILLING_ADMIN_CHECKOUT",
         "t70": "BUTTON_MANAGE_CREDITS",
-        "t71": "TEXT_CREDIT_BALANCE"
+        "t71": "TEXT_CREDIT_BALANCE",
+        "t72": "TEXT_CARD_CHARGED_NOW_FIXED",
+        "t73": "TEXT_CARD_CHARGED_NOW_FLEX"
     },
     "my-account-cancel": {
         "t1": "PAGE_TITLE",

@@ -40,7 +40,6 @@
     "HEADING_SUCCESS": "Başarı",
     "TEXT_SUCCESS_MESSAGE": "Fatura bilgileriniz kaydedildi ve aboneliğiniz güncellendi.",
     "TEXT_CARD_NOT_CHARGED_NOW": "Planınızı değiştirmediğiniz sürece şu an için herhangi bir ücret alınmayacak.",
-    "TEXT_CARD_CHARGED_NOW": "Kartınızdan şimdi ücret alınacaktır. Flex'te ücretlendirme, kullanıma bağlı olarak her fatura döneminin sonunda gerçekleşir.",
     "TEXT_PAYMENT_INFO_NOTE": "Ödemeler Stripe tarafından güvenli bir şekilde işlenir. Kart bilgileriniz asla saklanmaz.",
     "ERROR_SELECT_PACKAGE": "Devam etmek için bir paket seçin.",
     "ERROR_CARD_DECLINED": "Kartınız reddedildi. Girdiğiniz bilgilerin doğru olduğunu kontrol edin.",
@@ -68,5 +67,7 @@
     "ERROR_PAYMENT_INCOMPLETE": "Bankanız ödemeyi onaylamadı. Tekrar deneyin veya farklı bir kart kullanın.",
     "ERROR_NOT_BILLING_ADMIN_CHECKOUT": "Planı veya ödeme yöntemini yalnızca hesap sahibi veya faturalama yöneticisi değiştirebilir.",
     "BUTTON_MANAGE_CREDITS": "Bakiyeyi Yönet",
-    "TEXT_CREDIT_BALANCE": "Mevcut bakiye: [amount]"
+    "TEXT_CREDIT_BALANCE": "Mevcut bakiye: [amount]",
+    "TEXT_CARD_CHARGED_NOW_FIXED": "Kartınızdan şimdi ödeme alınacak.",
+    "TEXT_CARD_CHARGED_NOW_FLEX": "Kartınızdan şu an herhangi bir ücret alınmayacak. Flex planı, kullanım miktarına bağlı olarak her fatura döneminin sonunda faturalandırılır."
 }

@@ -35,7 +35,6 @@
     "HEADING_SUCCESS": "成功",
     "TEXT_SUCCESS_MESSAGE": "お客様の請求情報は保存され、購読情報が更新されました。",
     "TEXT_CARD_NOT_CHARGED_NOW": "プランを変更しない限り、現時点では料金は発生しません。",
-    "TEXT_CARD_CHARGED_NOW": "お客様のカードには今すぐ請求が行われます。Flexプランでは、利用状況に基づいて各請求期間の終わりに請求が行われます。",
     "TEXT_PAYMENT_INFO_NOTE": "お支払いはStripeによって安全に処理されます。お客様のカード情報は一切保存いたしません。",
     "ERROR_SELECT_PACKAGE": "続行するにはパッケージを選択してください。",
     "ERROR_CARD_DECLINED": "カードが拒否されました。入力された情報が正しいかご確認ください。",
@@ -68,5 +67,7 @@
     "ERROR_PAYMENT_INCOMPLETE": "銀行が支払いを承認しませんでした。もう一度お試しいただくか、別のカードをご利用ください。",
     "ERROR_NOT_BILLING_ADMIN_CHECKOUT": "プランや支払い方法を変更できるのは、アカウント所有者または請求管理者のみです。",
     "BUTTON_MANAGE_CREDITS": "クレジットの管理",
-    "TEXT_CREDIT_BALANCE": "クレジット残高：[amount]"
+    "TEXT_CREDIT_BALANCE": "クレジット残高：[amount]",
+    "TEXT_CARD_CHARGED_NOW_FIXED": "カードには今すぐ料金が請求されます。",
+    "TEXT_CARD_CHARGED_NOW_FLEX": "カードには現時点では料金は請求されません。Flexの料金は、各請求期間の終わりに利用状況に基づいて請求されます。"
 }

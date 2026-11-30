@@ -35,7 +35,6 @@
     "HEADING_SUCCESS": "הצלחה",
     "TEXT_SUCCESS_MESSAGE": "פרטי החיוב שלך נשמרים והמנוי שלך מעודכן.",
     "TEXT_CARD_NOT_CHARGED_NOW": "לא תחויב כעת אלא אם כן תשנה תוכניות.",
-    "TEXT_CARD_CHARGED_NOW": "הכרטיס שלך יחויב כעת. ב-Flex, חיובים מתרחשים בסוף כל מחזור חיוב בהתבסס על השימוש.",
     "TEXT_PAYMENT_INFO_NOTE": "התשלומים מעובדים בצורה מאובטחת על ידי Stripe. אנו לעולם לא שומרים את פרטי הכרטיס שלך.",
     "ERROR_SELECT_PACKAGE": "בחר חבילה כדי להמשיך.",
     "ERROR_CARD_DECLINED": "הכרטיס שלך נדחה. ודא שהמידע שהוזן נכון.",
@@ -68,5 +67,7 @@
     "ERROR_PAYMENT_INCOMPLETE": "הבנק שלך לא אישר את התשלום. נסה שוב, או השתמש בכרטיס אחר.",
     "ERROR_NOT_BILLING_ADMIN_CHECKOUT": "רק בעל החשבון או מנהל חיוב יכולים לשנות את התוכנית או את אמצעי התשלום.",
     "BUTTON_MANAGE_CREDITS": "ניהול זיכויים",
-    "TEXT_CREDIT_BALANCE": "יתרת זיכוי: [amount]"
+    "TEXT_CREDIT_BALANCE": "יתרת זיכוי: [amount]",
+    "TEXT_CARD_CHARGED_NOW_FLEX": "הכרטיס שלך לא יחויב כעת. Flex מחויב בסוף כל מחזור חיוב על סמך השימוש.",
+    "TEXT_CARD_CHARGED_NOW_FIXED": "הכרטיס שלך יחויב כעת."
 }

@@ -40,7 +40,6 @@
     "HEADING_SUCCESS": "Succes",
     "TEXT_SUCCESS_MESSAGE": "Dine faktureringsoplysninger er gemt, og dit abonnement er opdateret.",
     "TEXT_CARD_NOT_CHARGED_NOW": "Du bliver ikke opkrævet betaling nu, medmindre du ændrer abonnement.",
-    "TEXT_CARD_CHARGED_NOW": "Dit kort vil blive debiteret nu. På Flex sker der debiteringer i slutningen af hver faktureringsperiode baseret på forbrug.",
     "TEXT_PAYMENT_INFO_NOTE": "Betalinger behandles sikkert af Stripe. Vi gemmer aldrig dine kortoplysninger.",
     "ERROR_SELECT_PACKAGE": "Vælg en pakke for at fortsætte.",
     "ERROR_CARD_DECLINED": "Dit kort blev afvist. Kontrollér, at de indtastede oplysninger er korrekte.",
@@ -68,5 +67,7 @@
     "ERROR_PAYMENT_INCOMPLETE": "Din bank godkendte ikke betalingen. Prøv igen, eller brug et andet kort.",
     "ERROR_NOT_BILLING_ADMIN_CHECKOUT": "Kun kontoejeren eller en faktureringsadministrator kan ændre planen eller betalingsmetoden.",
     "TEXT_CREDIT_BALANCE": "Kreditsaldo: [amount]",
-    "BUTTON_MANAGE_CREDITS": "Administrer kredit"
+    "BUTTON_MANAGE_CREDITS": "Administrer kredit",
+    "TEXT_CARD_CHARGED_NOW_FIXED": "Dit kort bliver debiteret nu.",
+    "TEXT_CARD_CHARGED_NOW_FLEX": "Dit kort bliver ikke debiteret nu. Flex faktureres ved udgangen af hver faktureringsperiode baseret på forbrug."
 }

@@ -40,7 +40,6 @@
     "HEADING_SUCCESS": "Sucesso",
     "TEXT_SUCCESS_MESSAGE": "Suas informações de faturamento foram salvas e sua assinatura foi atualizada.",
     "TEXT_CARD_NOT_CHARGED_NOW": "Você só será cobrado agora se alterar seu plano.",
-    "TEXT_CARD_CHARGED_NOW": "Seu cartão será cobrado agora. No plano Flex, as cobranças ocorrem ao final de cada ciclo de faturamento, com base no uso.",
     "TEXT_PAYMENT_INFO_NOTE": "Os pagamentos são processados com segurança pela Stripe. Nunca armazenamos os dados do seu cartão.",
     "ERROR_SELECT_PACKAGE": "Selecione um pacote para continuar.",
     "ERROR_CARD_DECLINED": "Seu cartão foi recusado. Verifique se as informações inseridas estão corretas.",
@@ -68,5 +67,7 @@
     "ERROR_PAYMENT_INCOMPLETE": "Seu banco não aprovou o pagamento. Tente novamente ou use outro cartão.",
     "ERROR_NOT_BILLING_ADMIN_CHECKOUT": "Somente o proprietário da conta ou um administrador de faturamento pode alterar o plano ou o método de pagamento.",
     "TEXT_CREDIT_BALANCE": "Saldo de crédito: [amount]",
-    "BUTTON_MANAGE_CREDITS": "Gerenciar créditos"
+    "BUTTON_MANAGE_CREDITS": "Gerenciar créditos",
+    "TEXT_CARD_CHARGED_NOW_FIXED": "Seu cartão será cobrado agora.",
+    "TEXT_CARD_CHARGED_NOW_FLEX": "Seu cartão não será cobrado agora. O Flex é cobrado no final de cada ciclo de faturamento com base no uso."
 }

@@ -35,7 +35,6 @@
     "HEADING_SUCCESS": "Uspeh",
     "TEXT_SUCCESS_MESSAGE": "Vaši podatki za obračun so shranjeni in vaša naročnina je posodobljena.",
     "TEXT_CARD_NOT_CHARGED_NOW": "Zdaj vam ne bo zaračunano, razen če spremenite naročniški paket.",
-    "TEXT_CARD_CHARGED_NOW": "Vaša kartica bo zdaj bremenjena. Pri Flexu se bremenitve zaračunajo na koncu vsakega obračunskega cikla glede na porabo.",
     "TEXT_PAYMENT_INFO_NOTE": "Plačila varno obdeluje Stripe. Podatkov o vaši kartici nikoli ne shranjujemo.",
     "ERROR_SELECT_PACKAGE": "Za nadaljevanje izberite paket.",
     "ERROR_CARD_DECLINED": "Vaša kartica je bila zavrnjena. Preverite, ali so vneseni podatki pravilni.",
@@ -68,5 +67,7 @@
     "ERROR_PAYMENT_INCOMPLETE": "Vaša banka ni odobrila plačila. Poskusite znova ali uporabite drugo kartico.",
     "ERROR_NOT_BILLING_ADMIN_CHECKOUT": "Paket ali način plačila lahko spremeni samo lastnik računa ali skrbnik obračunavanja.",
     "TEXT_CREDIT_BALANCE": "Stanje dobroimetja: [amount]",
-    "BUTTON_MANAGE_CREDITS": "Upravljanje dobroimetja"
+    "BUTTON_MANAGE_CREDITS": "Upravljanje dobroimetja",
+    "TEXT_CARD_CHARGED_NOW_FLEX": "Vaša kartica zdaj ne bo bremenjena. Paket Flex se zaračuna na koncu vsakega obračunskega cikla glede na porabo.",
+    "TEXT_CARD_CHARGED_NOW_FIXED": "Vaša kartica bo zdaj bremenjena."
 }

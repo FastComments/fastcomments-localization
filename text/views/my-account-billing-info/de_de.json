@@ -35,7 +35,6 @@
     "HEADING_SUCCESS": "Erfolg",
     "TEXT_SUCCESS_MESSAGE": "Ihre Rechnungsinformationen wurden gespeichert und Ihr Abonnement aktualisiert.",
     "TEXT_CARD_NOT_CHARGED_NOW": "Es fallen jetzt keine Gebühren an, es sei denn, Sie ändern Ihren Tarif.",
-    "TEXT_CARD_CHARGED_NOW": "Ihre Karte wird jetzt belastet. Bei Flex erfolgen die Abbuchungen am Ende jedes Abrechnungszeitraums basierend auf Ihrer Nutzung.",
     "TEXT_PAYMENT_INFO_NOTE": "Zahlungen werden sicher über Stripe abgewickelt. Wir speichern Ihre Kartendaten niemals.",
     "ERROR_SELECT_PACKAGE": "Wählen Sie ein Paket, um fortzufahren.",
     "ERROR_CARD_DECLINED": "Ihre Karte wurde abgelehnt. Überprüfen Sie, ob die eingegebenen Informationen korrekt sind.",
@@ -68,5 +67,7 @@
     "ERROR_PAYMENT_INCOMPLETE": "Ihre Bank hat die Zahlung nicht genehmigt. Versuchen Sie es erneut oder verwenden Sie eine andere Karte.",
     "ERROR_NOT_BILLING_ADMIN_CHECKOUT": "Nur der Kontoinhaber oder ein Abrechnungsadministrator kann den Tarif oder die Zahlungsmethode ändern.",
     "BUTTON_MANAGE_CREDITS": "Guthaben verwalten",
-    "TEXT_CREDIT_BALANCE": "Guthaben: [amount]"
+    "TEXT_CREDIT_BALANCE": "Guthaben: [amount]",
+    "TEXT_CARD_CHARGED_NOW_FIXED": "Ihre Karte wird jetzt belastet.",
+    "TEXT_CARD_CHARGED_NOW_FLEX": "Ihre Karte wird jetzt nicht belastet. Flex wird am Ende jedes Abrechnungszeitraums nutzungsabhängig abgerechnet."
 }

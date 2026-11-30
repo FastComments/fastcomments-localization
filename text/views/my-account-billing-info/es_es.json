@@ -40,7 +40,6 @@
     "HEADING_SUCCESS": "Éxito",
     "TEXT_SUCCESS_MESSAGE": "Tu información de facturación se ha guardado y tu suscripción se ha actualizado.",
     "TEXT_CARD_NOT_CHARGED_NOW": "No se le cobrará nada ahora a menos que cambie de plan.",
-    "TEXT_CARD_CHARGED_NOW": "Se realizará el cargo a su tarjeta ahora. En Flex, los cargos se realizan al final de cada ciclo de facturación según el uso.",
     "TEXT_PAYMENT_INFO_NOTE": "Los pagos se procesan de forma segura a través de Stripe. Nunca almacenamos los datos de su tarjeta.",
     "ERROR_SELECT_PACKAGE": "Selecciona un paquete para continuar.",
     "ERROR_CARD_DECLINED": "Tu tarjeta fue rechazada. Comprueba que la información introducida sea correcta.",
@@ -68,5 +67,7 @@
     "ERROR_PAYMENT_INCOMPLETE": "Tu banco no aprobó el pago. Inténtalo de nuevo o usa otra tarjeta.",
     "ERROR_NOT_BILLING_ADMIN_CHECKOUT": "Solo el titular de la cuenta o un administrador de facturación pueden cambiar el plan o el método de pago.",
     "BUTTON_MANAGE_CREDITS": "Gestionar créditos",
-    "TEXT_CREDIT_BALANCE": "Saldo de crédito: [amount]"
+    "TEXT_CREDIT_BALANCE": "Saldo de crédito: [amount]",
+    "TEXT_CARD_CHARGED_NOW_FIXED": "Se realizará el cargo en su tarjeta ahora.",
+    "TEXT_CARD_CHARGED_NOW_FLEX": "No se realizará ningún cargo en su tarjeta ahora. Flex se factura al final de cada ciclo de facturación según el uso."
 }

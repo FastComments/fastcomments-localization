@@ -40,7 +40,6 @@
     "HEADING_SUCCESS": "成功",
     "TEXT_SUCCESS_MESSAGE": "您的账单信息已保存，您的订阅已更新。",
     "TEXT_CARD_NOT_CHARGED_NOW": "除非您更改套餐，否则现在不会向您收费。",
-    "TEXT_CARD_CHARGED_NOW": "您的卡现在将被扣款。Flex 套餐的扣款是根据每个账单周期结束时的使用情况进行的。",
     "TEXT_PAYMENT_INFO_NOTE": "付款由 Stripe 安全处理。我们绝不会存储您的银行卡信息。",
     "ERROR_SELECT_PACKAGE": "请选择套餐以继续。",
     "ERROR_CARD_DECLINED": "您的卡被拒绝。请检查所填信息是否正确。",
@@ -68,5 +67,7 @@
     "ERROR_PAYMENT_INCOMPLETE": "您的银行未批准此次付款。请重试，或使用其他银行卡。",
     "ERROR_NOT_BILLING_ADMIN_CHECKOUT": "只有账户所有者或账单管理员才能更改套餐或付款方式。",
     "BUTTON_MANAGE_CREDITS": "管理余额",
-    "TEXT_CREDIT_BALANCE": "账户余额：[amount]"
+    "TEXT_CREDIT_BALANCE": "账户余额：[amount]",
+    "TEXT_CARD_CHARGED_NOW_FLEX": "您的卡现在不会被扣款。Flex 的费用将在每个账单周期结束时根据使用情况收取。",
+    "TEXT_CARD_CHARGED_NOW_FIXED": "您的卡现在将被扣款。"
 }
