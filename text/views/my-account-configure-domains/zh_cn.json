@@ -74,5 +74,10 @@
     "HEADING_EMAIL_LINK_OBFUSCATION": "电子邮件链接混淆",
     "LINK_DISABLE_AUTO_ADD": "禁用自动添加",
     "TEXT_DOMAIN_APPROVED_SUCCESS": "域名已成功批准！",
-    "TITLE_DISABLE_AUTO_ADD": "停止自动添加域名，停止发送新域名的审批邮件。"
+    "TITLE_DISABLE_AUTO_ADD": "停止自动添加域名，停止发送新域名的审批邮件。",
+    "HELP_FOOTER_UNSUBSCRIBE_URL": "必须是您的某个域名下的 https:// 地址。留空则使用 FastComments 的取消订阅页面。",
+    "HEADING_UNSUBSCRIBE_PAGE": "取消订阅页面",
+    "LABEL_FOOTER_UNSUBSCRIBE_URL": "取消订阅页面网址",
+    "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "当有人取消订阅此域名的评论邮件时，显示您自己的页面。FastComments 会先停止向他们发送邮件，然后将他们引导至您的页面。通过单点登录 (SSO) 登录的用户则会直接跳转到您的页面，因此您的网站必须自行停止向他们发送邮件。",
+    "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "该地址无法使用，因此未保存任何内容。"
 }

@@ -15,7 +15,7 @@
     "TEXT_EMAIL_ERROR": "Er lijkt iets mis te zijn met deze e-mail. We hebben alle andere wijzigingen opgeslagen.",
     "TEXT_LOGO_MAX_SIZE": "Maximale grootte: 1 MB. Wordt niet verkleind.",
     "BUTTON_SAVE": "Opslaan",
-    "TEXT_NO_DOMAINS_WARNING": "Oeps! Je hebt geen domeinen. Je widgets kunnen pas laden als je een of meer domeinen aan je account koppelt.",
+    "TEXT_NO_DOMAINS_WARNING": "Oeps! U hebt geen domeinen. Uw widgets kunnen pas laden als u een of meer domeinen aan uw account koppelt.",
     "TITLE_ADD_DOMAIN": "Domein toevoegen",
     "TEXT_ADD_A_DOMAIN": "Een domein toevoegen",
     "LINK_MANAGE_SITE": "Site beheren",
@@ -44,7 +44,7 @@
     "TEXT_DNS_PROPAGATION_NOTE": "DNS-wijzigingen kunnen tot 48 uur nodig hebben om te worden doorgevoerd. Als de verificatie mislukt, wacht dan even en probeer het opnieuw.",
     "TEXT_DKIM_GENERATE_ERROR": "Het genereren van DKIM-sleutels is mislukt. Probeer het opnieuw.",
     "TEXT_DNS_VERIFY_ERROR": "DNS-records konden niet worden geverifieerd. Probeer het opnieuw.",
-    "CONFIRM_REGENERATE_DKIM": "Weet je het zeker? Het opnieuw genereren van DKIM-sleutels maakt je huidige sleutels onmiddellijk ongeldig. E-mails die worden verzonden voordat de DNS-propagatie is voltooid (tot 48 uur) zullen de DKIM-verificatie niet doorstaan. Je moet je DNS TXT-records bijwerken met de nieuwe waarden.",
+    "CONFIRM_REGENERATE_DKIM": "Weet u het zeker? Het opnieuw genereren van DKIM-sleutels maakt uw huidige sleutels onmiddellijk ongeldig. E-mails die worden verzonden voordat de DNS-propagatie is voltooid (tot 48 uur) zullen de DKIM-verificatie niet doorstaan. U moet uw DNS TXT-records bijwerken met de nieuwe waarden.",
     "TEXT_DKIM_RATE_LIMITED": "Er zijn te veel aanvragen voor het genereren van sleutels. Probeer het later opnieuw.",
     "TEXT_DMARC_ALREADY_CONFIGURED": "Er is al een DMARC-record geconfigureerd voor dit domein. Er zijn geen wijzigingen nodig.",
     "TEXT_DMARC_RUA_NOTE": "Tip: Overweeg om rua=mailto:you@example.com toe te voegen aan uw DMARC-record om geaggregeerde rapporten te ontvangen over de e-mailverificatieresultaten voor uw domein.",
@@ -62,7 +62,7 @@
     "TEXT_MX_NOT_VERIFIED": "MX Niet geverifieerd",
     "BUTTON_VERIFY_MX": "MX-records verifiëren",
     "BUTTON_DISABLE_REPLY_DOMAIN": "Antwoorddomein uitschakelen",
-    "CONFIRM_DISABLE_REPLY_DOMAIN": "Weet je het zeker? Door het antwoorddomein uit te schakelen, wordt het aangepaste antwoordadres verwijderd uit notificatiemails. Gebruikers kunnen dan niet langer via jouw aangepaste domein reageren.",
+    "CONFIRM_DISABLE_REPLY_DOMAIN": "Weet u het zeker? Door het antwoorddomein uit te schakelen, wordt het aangepaste antwoordadres verwijderd uit notificatiemails. Gebruikers kunnen dan niet langer via uw aangepaste domein reageren.",
     "TEXT_REPLY_DOMAIN_ENABLE_ERROR": "Het is niet gelukt om het antwoorddomein in te schakelen. Probeer het opnieuw.",
     "TEXT_MX_VERIFY_ERROR": "MX-records konden niet worden geverifieerd. Probeer het opnieuw.",
     "TEXT_REPLY_DOMAIN_INVALID_SUBDOMAIN": "Ongeldig subdomeinvoorvoegsel. Gebruik alleen kleine letters, cijfers en koppeltekens (moet beginnen en eindigen met een letter of cijfer, maximaal 63 tekens).",
@@ -74,5 +74,10 @@
     "HEADING_EMAIL_LINK_OBFUSCATION": "E-maillinkverhulling",
     "TEXT_DOMAIN_APPROVED_SUCCESS": "Domein succesvol goedgekeurd!",
     "LINK_DISABLE_AUTO_ADD": "automatisch toevoegen uitschakelen",
-    "TITLE_DISABLE_AUTO_ADD": "Stop met het automatisch toevoegen van domeinen en stop met het versturen van goedkeuringsmails voor nieuwe domeinen."
+    "TITLE_DISABLE_AUTO_ADD": "Stop met het automatisch toevoegen van domeinen en stop met het versturen van goedkeuringsmails voor nieuwe domeinen.",
+    "HEADING_UNSUBSCRIBE_PAGE": "Afmeldpagina",
+    "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "Dit adres kan niet worden gebruikt, dus er is niets opgeslagen.",
+    "HELP_FOOTER_UNSUBSCRIBE_URL": "Het adres moet een https://-adres zijn op een van uw domeinen. Laat dit veld leeg om de afmeldpagina van FastComments te gebruiken.",
+    "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Toon uw eigen pagina wanneer iemand zich afmeldt voor reactie-e-mails voor dit domein. FastComments schakelt eerst hun e-mails uit en stuurt hen daarna door naar uw pagina. Gebruikers met Single Sign-On (SSO) gaan in plaats daarvan direct naar uw pagina, dus uw site moet hun e-mails zelf uitschakelen.",
+    "LABEL_FOOTER_UNSUBSCRIBE_URL": "URL van de afmeldpagina"
 }

@@ -74,5 +74,10 @@
     "HEADING_EMAIL_LINK_OBFUSCATION": "Ukrywanie linków e-mail",
     "LINK_DISABLE_AUTO_ADD": "wyłącz automatyczne dodawanie",
     "TITLE_DISABLE_AUTO_ADD": "Wyłącza automatyczne dodawanie domen i wysyłanie wiadomości e-mail z prośbą o zatwierdzenie nowych domen.",
-    "TEXT_DOMAIN_APPROVED_SUCCESS": "Domena została pomyślnie zatwierdzona!"
+    "TEXT_DOMAIN_APPROVED_SUCCESS": "Domena została pomyślnie zatwierdzona!",
+    "LABEL_FOOTER_UNSUBSCRIBE_URL": "Adres URL strony anulowania subskrypcji",
+    "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "Ten adres nie może być użyty, dlatego nic nie zostało zapisane.",
+    "HELP_FOOTER_UNSUBSCRIBE_URL": "Musi to być adres https:// w jednej z Twoich domen. Pozostaw puste, aby skorzystać ze strony anulowania subskrypcji FastComments.",
+    "HEADING_UNSUBSCRIBE_PAGE": "Strona anulowania subskrypcji",
+    "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Wyświetlaj własną stronę, gdy ktoś anuluje subskrypcję e-maili o komentarzach dla tej domeny. FastComments najpierw wyłącza tej osobie e-maile, a następnie przekierowuje ją na Twoją stronę. Użytkownicy korzystający z logowania jednokrotnego (SSO) przechodzą bezpośrednio na Twoją stronę, więc Twoja witryna musi wyłączyć ich e-maile."
 }

@@ -74,5 +74,10 @@
     "HEADING_EMAIL_LINK_OBFUSCATION": "Ofuscación de enlaces de correo electrónico",
     "LINK_DISABLE_AUTO_ADD": "deshabilitar la adición automática",
     "TEXT_DOMAIN_APPROVED_SUCCESS": "¡Dominio aprobado con éxito!",
-    "TITLE_DISABLE_AUTO_ADD": "Deja de añadir dominios automáticamente y de enviar correos electrónicos de aprobación para nuevos dominios."
+    "TITLE_DISABLE_AUTO_ADD": "Deja de añadir dominios automáticamente y de enviar correos electrónicos de aprobación para nuevos dominios.",
+    "HEADING_UNSUBSCRIBE_PAGE": "Página para cancelar la suscripción",
+    "HELP_FOOTER_UNSUBSCRIBE_URL": "Debe ser una dirección https:// de uno de tus dominios. Déjalo en blanco para usar la página de FastComments para cancelar la suscripción.",
+    "LABEL_FOOTER_UNSUBSCRIBE_URL": "URL de la página para cancelar la suscripción",
+    "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "Esta dirección no se puede utilizar, por lo que no se ha guardado nada.",
+    "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Muestra tu propia página cuando alguien cancela su suscripción a los correos electrónicos de comentarios de este dominio. FastComments desactiva primero sus correos electrónicos y luego lo redirige a tu página. Los usuarios con inicio de sesión único (SSO) acceden directamente a tu página, por lo que tu sitio web debe desactivar sus correos electrónicos."
 }

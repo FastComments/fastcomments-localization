@@ -74,5 +74,10 @@
     "HEADING_EMAIL_LINK_OBFUSCATION": "Offuscamento del collegamento e-mail",
     "LINK_DISABLE_AUTO_ADD": "disabilita l'aggiunta automatica",
     "TEXT_DOMAIN_APPROVED_SUCCESS": "Dominio approvato con successo!",
-    "TITLE_DISABLE_AUTO_ADD": "Interrompere l'aggiunta automatica dei domini e l'invio di email di approvazione per i nuovi domini."
+    "TITLE_DISABLE_AUTO_ADD": "Interrompere l'aggiunta automatica dei domini e l'invio di email di approvazione per i nuovi domini.",
+    "HEADING_UNSUBSCRIBE_PAGE": "Pagina di disiscrizione",
+    "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Mostra la tua pagina quando qualcuno si disiscrive dalle email relative ai commenti per questo dominio. FastComments disattiva prima le email dell'utente, poi lo reindirizza alla tua pagina. Gli utenti SSO, invece, vengono reindirizzati direttamente alla tua pagina, quindi è il tuo sito a dover disattivare le loro email.",
+    "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "Questo indirizzo non può essere utilizzato, quindi non è stato salvato nulla.",
+    "LABEL_FOOTER_UNSUBSCRIBE_URL": "URL della pagina di disiscrizione",
+    "HELP_FOOTER_UNSUBSCRIBE_URL": "Deve essere un indirizzo https:// su uno dei tuoi domini. Lascialo vuoto per utilizzare la pagina di disiscrizione di FastComments."
 }

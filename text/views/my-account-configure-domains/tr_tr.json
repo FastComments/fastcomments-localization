@@ -74,5 +74,10 @@
     "HEADING_EMAIL_LINK_OBFUSCATION": "E-posta Bağlantısı Gizleme",
     "LINK_DISABLE_AUTO_ADD": "otomatik eklemeyi devre dışı bırak",
     "TEXT_DOMAIN_APPROVED_SUCCESS": "Alan adı başarıyla onaylandı!",
-    "TITLE_DISABLE_AUTO_ADD": "Alan adlarının otomatik olarak eklenmesini ve yeni alan adları için onay e-postalarının gönderilmesini durdurun."
+    "TITLE_DISABLE_AUTO_ADD": "Alan adlarının otomatik olarak eklenmesini ve yeni alan adları için onay e-postalarının gönderilmesini durdurun.",
+    "HEADING_UNSUBSCRIBE_PAGE": "Abonelikten Çıkma Sayfası",
+    "LABEL_FOOTER_UNSUBSCRIBE_URL": "Abonelikten çıkma sayfası URL'si",
+    "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Birisi bu alan adı için yorum e-postalarının aboneliğinden çıktığında kendi sayfanızı gösterin. FastComments önce bu kişinin e-postalarını kapatır, ardından onu sayfanıza yönlendirir. SSO kullanıcıları ise doğrudan sayfanıza yönlendirilir, bu nedenle sitenizin onların e-postalarını kapatması gerekir.",
+    "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "Bu adres kullanılamadığı için hiçbir şey kaydedilmedi.",
+    "HELP_FOOTER_UNSUBSCRIBE_URL": "Alan adlarınızdan birindeki bir https:// adresi olmalıdır. FastComments abonelikten çıkma sayfasını kullanmak için boş bırakın."
 }

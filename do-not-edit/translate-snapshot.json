@@ -3609,7 +3609,12 @@
                 "HEADING_EMAIL_LINK_OBFUSCATION": "Email Link Obfuscation",
                 "LINK_DISABLE_AUTO_ADD": "disable auto add",
                 "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
-                "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!"
+                "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails.",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved.",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page."
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "PAGE_TITLE": "Disable Automatic Domain Add - FastComments",
@@ -14527,7 +14532,12 @@
                 "HEADING_EMAIL_LINK_OBFUSCATION": "Email Link Obfuscation",
                 "LINK_DISABLE_AUTO_ADD": "disable auto add",
                 "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
-                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains."
+                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page.",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved.",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails."
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "PAGE_TITLE": "Disable Automatic Domain Add - FastComments",
@@ -25431,7 +25441,12 @@
                 "HEADING_EMAIL_LINK_OBFUSCATION": "Email Link Obfuscation",
                 "LINK_DISABLE_AUTO_ADD": "disable auto add",
                 "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
-                "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!"
+                "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved.",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page.",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails."
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "PAGE_TITLE": "Disable Automatic Domain Add - FastComments",
@@ -36333,7 +36348,12 @@
                 "HEADING_EMAIL_LINK_OBFUSCATION": "Email Link Obfuscation",
                 "LINK_DISABLE_AUTO_ADD": "disable auto add",
                 "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
-                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains."
+                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved.",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page.",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails."
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "PAGE_TITLE": "Disable Automatic Domain Add - FastComments",
@@ -47224,7 +47244,12 @@
                 "HEADING_EMAIL_LINK_OBFUSCATION": "Email Link Obfuscation",
                 "LINK_DISABLE_AUTO_ADD": "disable auto add",
                 "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
-                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains."
+                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails.",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved.",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page."
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "PAGE_TITLE": "Disable Automatic Domain Add - FastComments",
@@ -58126,7 +58151,12 @@
                 "HEADING_EMAIL_LINK_OBFUSCATION": "Email Link Obfuscation",
                 "LINK_DISABLE_AUTO_ADD": "disable auto add",
                 "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
-                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains."
+                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page.",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails.",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved."
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "PAGE_TITLE": "Disable Automatic Domain Add - FastComments",
@@ -68425,7 +68455,12 @@
                 "HEADING_EMAIL_LINK_OBFUSCATION": "Email Link Obfuscation",
                 "LINK_DISABLE_AUTO_ADD": "disable auto add",
                 "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
-                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains."
+                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page.",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved.",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails.",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL"
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "PAGE_TITLE": "Disable Automatic Domain Add - FastComments",
@@ -79243,7 +79278,12 @@
                 "HEADING_EMAIL_LINK_OBFUSCATION": "Email Link Obfuscation",
                 "LINK_DISABLE_AUTO_ADD": "disable auto add",
                 "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
-                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains."
+                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page.",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved.",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails."
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "PAGE_TITLE": "Disable Automatic Domain Add - FastComments",
@@ -90138,7 +90178,12 @@
                 "HEADING_EMAIL_LINK_OBFUSCATION": "Email Link Obfuscation",
                 "LINK_DISABLE_AUTO_ADD": "disable auto add",
                 "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
-                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains."
+                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails.",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved.",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page."
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "PAGE_TITLE": "Disable Automatic Domain Add - FastComments",
@@ -101032,7 +101077,12 @@
                 "HEADING_EMAIL_LINK_OBFUSCATION": "Email Link Obfuscation",
                 "LINK_DISABLE_AUTO_ADD": "disable auto add",
                 "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
-                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains."
+                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page.",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails.",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved."
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "PAGE_TITLE": "Disable Automatic Domain Add - FastComments",
@@ -111925,7 +111975,12 @@
                 "HEADING_EMAIL_LINK_OBFUSCATION": "Email Link Obfuscation",
                 "LINK_DISABLE_AUTO_ADD": "disable auto add",
                 "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
-                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains."
+                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails.",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page.",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved."
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "PAGE_TITLE": "Disable Automatic Domain Add - FastComments",
@@ -122817,7 +122872,12 @@
                 "HEADING_EMAIL_LINK_OBFUSCATION": "Email Link Obfuscation",
                 "LINK_DISABLE_AUTO_ADD": "disable auto add",
                 "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
-                "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!"
+                "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails.",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved.",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page."
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "PAGE_TITLE": "Disable Automatic Domain Add - FastComments",
@@ -133709,7 +133769,12 @@
                 "HEADING_EMAIL_LINK_OBFUSCATION": "Email Link Obfuscation",
                 "LINK_DISABLE_AUTO_ADD": "disable auto add",
                 "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
-                "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!"
+                "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails.",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page.",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved."
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "PAGE_TITLE": "Disable Automatic Domain Add - FastComments",
@@ -144601,7 +144666,12 @@
                 "HEADING_EMAIL_LINK_OBFUSCATION": "Email Link Obfuscation",
                 "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
                 "LINK_DISABLE_AUTO_ADD": "disable auto add",
-                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains."
+                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved.",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page.",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails.",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page"
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "PAGE_TITLE": "Disable Automatic Domain Add - FastComments",
@@ -155493,7 +155563,12 @@
                 "HEADING_EMAIL_LINK_OBFUSCATION": "Email Link Obfuscation",
                 "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
                 "LINK_DISABLE_AUTO_ADD": "disable auto add",
-                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains."
+                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails.",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved.",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page."
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "PAGE_TITLE": "Disable Automatic Domain Add - FastComments",
@@ -166385,7 +166460,12 @@
                 "HEADING_EMAIL_LINK_OBFUSCATION": "Email Link Obfuscation",
                 "LINK_DISABLE_AUTO_ADD": "disable auto add",
                 "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
-                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains."
+                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails.",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved.",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page.",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL"
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "PAGE_TITLE": "Disable Automatic Domain Add - FastComments",
@@ -177277,7 +177357,12 @@
                 "HEADING_EMAIL_LINK_OBFUSCATION": "Email Link Obfuscation",
                 "LINK_DISABLE_AUTO_ADD": "disable auto add",
                 "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
-                "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!"
+                "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails.",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page.",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved.",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page"
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "PAGE_TITLE": "Disable Automatic Domain Add - FastComments",
@@ -188158,7 +188243,12 @@
                 "HEADING_EMAIL_LINK_OBFUSCATION": "Email Link Obfuscation",
                 "LINK_DISABLE_AUTO_ADD": "disable auto add",
                 "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
-                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains."
+                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page.",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails.",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved."
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "PAGE_TITLE": "Disable Automatic Domain Add - FastComments",
@@ -199050,7 +199140,12 @@
                 "HEADING_EMAIL_LINK_OBFUSCATION": "Email Link Obfuscation",
                 "LINK_DISABLE_AUTO_ADD": "disable auto add",
                 "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
-                "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!"
+                "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page.",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails.",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved."
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "PAGE_TITLE": "Disable Automatic Domain Add - FastComments",
@@ -209942,7 +210037,12 @@
                 "HEADING_EMAIL_LINK_OBFUSCATION": "Email Link Obfuscation",
                 "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
                 "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
-                "LINK_DISABLE_AUTO_ADD": "disable auto add"
+                "LINK_DISABLE_AUTO_ADD": "disable auto add",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved.",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails.",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page."
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "PAGE_TITLE": "Disable Automatic Domain Add - FastComments",
@@ -220834,7 +220934,12 @@
                 "HEADING_EMAIL_LINK_OBFUSCATION": "Email Link Obfuscation",
                 "LINK_DISABLE_AUTO_ADD": "disable auto add",
                 "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
-                "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!"
+                "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails.",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page.",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved."
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "PAGE_TITLE": "Disable Automatic Domain Add - FastComments",
@@ -231726,7 +231831,12 @@
                 "HEADING_EMAIL_LINK_OBFUSCATION": "Email Link Obfuscation",
                 "LINK_DISABLE_AUTO_ADD": "disable auto add",
                 "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
-                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains."
+                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails.",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page.",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved."
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "PAGE_TITLE": "Disable Automatic Domain Add - FastComments",
@@ -242618,7 +242728,12 @@
                 "HEADING_EMAIL_LINK_OBFUSCATION": "Email Link Obfuscation",
                 "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
                 "LINK_DISABLE_AUTO_ADD": "disable auto add",
-                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains."
+                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved.",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page.",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails."
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "PAGE_TITLE": "Disable Automatic Domain Add - FastComments",
@@ -253510,7 +253625,12 @@
                 "HEADING_EMAIL_LINK_OBFUSCATION": "Email Link Obfuscation",
                 "LINK_DISABLE_AUTO_ADD": "disable auto add",
                 "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
-                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains."
+                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails.",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page.",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved."
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "PAGE_TITLE": "Disable Automatic Domain Add - FastComments",
@@ -264384,7 +264504,12 @@
                 "HEADING_EMAIL_LINK_OBFUSCATION": "Email Link Obfuscation",
                 "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
                 "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
-                "LINK_DISABLE_AUTO_ADD": "disable auto add"
+                "LINK_DISABLE_AUTO_ADD": "disable auto add",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved.",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails.",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page.",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page"
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "PAGE_TITLE": "Disable Automatic Domain Add - FastComments",
@@ -275275,7 +275400,12 @@
                 "HEADING_EMAIL_LINK_OBFUSCATION": "Email Link Obfuscation",
                 "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
                 "LINK_DISABLE_AUTO_ADD": "disable auto add",
-                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains."
+                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved.",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page.",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails.",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL"
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "PAGE_TITLE": "Disable Automatic Domain Add - FastComments",
@@ -288762,7 +288892,12 @@
                 "CONFIRM_DISABLE_REPLY_DOMAIN": "Are you sure? Disabling the reply domain will remove the custom reply-to address from notification emails. Users will no longer be able to reply via your custom domain.",
                 "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain approved successfully!",
                 "LINK_DISABLE_AUTO_ADD": "disable auto add",
-                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains."
+                "TITLE_DISABLE_AUTO_ADD": "Stop adding domains automatically and stop sending approval emails for new domains.",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved.",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page.",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails."
             },
             "my-account-configure-domains-disable-auto-add-confirm": {
                 "HEADING_RE_ENABLE_AUTOMATIC_DOMAIN_ADDING": "Re-Enable Automatic Domain Adding",
@@ -300628,7 +300763,12 @@
                 "TEXT_REPLY_DOMAIN_RATE_LIMITED": "Too many requests. Please try again later.",
                 "TEXT_MX_VERIFY_ERROR": "Failed to verify MX records. Please try again.",
                 "TEXT_REPLY_DOMAIN_ENABLE_ERROR": "Failed to enable reply domain. Please try again.",
-                "TEXT_REPLY_DOMAIN_INVALID_SUBDOMAIN": "Invalid subdomain prefix. Use only lowercase letters, numbers, and hyphens (must start and end with a letter or number, max 63 characters)."
+                "TEXT_REPLY_DOMAIN_INVALID_SUBDOMAIN": "Invalid subdomain prefix. Use only lowercase letters, numbers, and hyphens (must start and end with a letter or number, max 63 characters).",
+                "HEADING_UNSUBSCRIBE_PAGE": "Unsubscribe Page",
+                "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Show your own page when someone unsubscribes from comment emails for this domain. FastComments turns off their emails first, then sends them to your page. SSO users go straight to your page instead, so your site has to turn off their emails.",
+                "HELP_FOOTER_UNSUBSCRIBE_URL": "Must be an https:// address on one of your domains. Leave it empty to use the FastComments unsubscribe page.",
+                "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "This address can't be used, so nothing was saved.",
+                "LABEL_FOOTER_UNSUBSCRIBE_URL": "Unsubscribe page URL"
             },
             "my-account-configure-domains-approve-confirm": {
                 "HEADING_APPROVE_DOMAIN": "Approve <%= domainName %>",

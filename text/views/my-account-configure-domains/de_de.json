@@ -74,5 +74,10 @@
     "HEADING_EMAIL_LINK_OBFUSCATION": "E-Mail-Link-Verschleierung",
     "LINK_DISABLE_AUTO_ADD": "automatisches Hinzufügen deaktivieren",
     "TEXT_DOMAIN_APPROVED_SUCCESS": "Domain erfolgreich genehmigt!",
-    "TITLE_DISABLE_AUTO_ADD": "Das automatische Hinzufügen von Domains beenden und keine Genehmigungs-E-Mails mehr für neue Domains senden."
+    "TITLE_DISABLE_AUTO_ADD": "Das automatische Hinzufügen von Domains beenden und keine Genehmigungs-E-Mails mehr für neue Domains senden.",
+    "HEADING_UNSUBSCRIBE_PAGE": "Abmeldeseite",
+    "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "Diese Adresse kann nicht verwendet werden, daher wurde nichts gespeichert.",
+    "HELP_FOOTER_UNSUBSCRIBE_URL": "Es muss sich um eine https://-Adresse einer Ihrer Domains handeln. Lassen Sie das Feld leer, um die FastComments-Abmeldeseite zu verwenden.",
+    "LABEL_FOOTER_UNSUBSCRIBE_URL": "URL der Abmeldeseite",
+    "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Zeigen Sie Ihre eigene Seite an, wenn sich jemand von den Kommentar-E-Mails für diese Domain abmeldet. FastComments deaktiviert zuerst die E-Mails dieser Person und leitet sie dann auf Ihre Seite weiter. SSO-Benutzer gelangen stattdessen direkt auf Ihre Seite, daher muss Ihre Website deren E-Mails selbst deaktivieren."
 }

@@ -74,5 +74,10 @@
     "HEADING_EMAIL_LINK_OBFUSCATION": "Zatamnjivanje poveznice e-pošte",
     "TEXT_DOMAIN_APPROVED_SUCCESS": "Domena je uspješno odobrena!",
     "LINK_DISABLE_AUTO_ADD": "onemogući automatsko dodavanje",
-    "TITLE_DISABLE_AUTO_ADD": "Zaustavi automatsko dodavanje domena i slanje e-poruka za odobrenje novih domena."
+    "TITLE_DISABLE_AUTO_ADD": "Zaustavi automatsko dodavanje domena i slanje e-poruka za odobrenje novih domena.",
+    "LABEL_FOOTER_UNSUBSCRIBE_URL": "URL stranice za odjavu",
+    "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "Ova adresa se ne može koristiti, pa ništa nije spremljeno.",
+    "HELP_FOOTER_UNSUBSCRIBE_URL": "Mora biti https:// adresa na jednoj od vaših domena. Ostavite prazno da biste koristili stranicu za odjavu FastComments.",
+    "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Prikažite svoju stranicu kada se netko odjavi s e-poruka s komentarima za ovu domenu. FastComments toj osobi prvo isključuje e-poruke, a zatim je preusmjerava na vašu stranicu. SSO korisnici umjesto toga idu izravno na vašu stranicu, pa im vaša web-lokacija mora sama isključiti e-poruke.",
+    "HEADING_UNSUBSCRIBE_PAGE": "Stranica za odjavu"
 }

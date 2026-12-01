@@ -74,5 +74,10 @@
     "HEADING_EMAIL_LINK_OBFUSCATION": "Sløring af e-maillinks",
     "TEXT_DOMAIN_APPROVED_SUCCESS": "Domænet er godkendt!",
     "LINK_DISABLE_AUTO_ADD": "deaktiver automatisk tilføjelse",
-    "TITLE_DISABLE_AUTO_ADD": "Stop med automatisk tilføjelse af domæner, og stop med at sende godkendelsesmails for nye domæner."
+    "TITLE_DISABLE_AUTO_ADD": "Stop med automatisk tilføjelse af domæner, og stop med at sende godkendelsesmails for nye domæner.",
+    "LABEL_FOOTER_UNSUBSCRIBE_URL": "URL til afmeldingsside",
+    "HEADING_UNSUBSCRIBE_PAGE": "Afmeldingsside",
+    "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Vis din egen side, når nogen afmelder sig kommentar-e-mails for dette domæne. FastComments slår først personens e-mails fra og sender derefter vedkommende videre til din side. SSO-brugere går i stedet direkte til din side, så dit websted skal slå deres e-mails fra.",
+    "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "Denne adresse kan ikke bruges, så intet blev gemt.",
+    "HELP_FOOTER_UNSUBSCRIBE_URL": "Skal være en https://-adresse på et af dine domæner. Lad feltet stå tomt for at bruge FastComments' afmeldingsside."
 }

@@ -70,9 +70,14 @@
     "LINK_EDIT": "수정",
     "TEXT_DOMAIN_EDITED_SUCCESS": "도메인 업데이트가 성공적으로 완료되었습니다!",
     "LABEL_OBFUSCATE_EMAIL_LINKS": "fastcomments.com을 통해 이메일 링크를 전송하세요.",
-    "HELP_OBFUSCATE_EMAIL_LINKS": "사이트 도메인 평판 때문에 알림 이메일이 스팸으로 분류되는 경우 이 기능을 활성화하세요. 이메일의 댓글 보기 버튼을 클릭하면 fastcomments.com을 거쳐 사용자 페이지로 이동합니다.",
+    "HELP_OBFUSCATE_EMAIL_LINKS": "운영하시는 사이트의 도메인 평판 때문에 알림 이메일이 스팸으로 분류되는 경우 이 기능을 활성화하세요. 이메일의 댓글 보기 버튼을 클릭하면 fastcomments.com을 거쳐 사이트의 해당 페이지로 이동합니다.",
     "HEADING_EMAIL_LINK_OBFUSCATION": "이메일 링크 난독화",
     "LINK_DISABLE_AUTO_ADD": "자동 추가 비활성화",
     "TEXT_DOMAIN_APPROVED_SUCCESS": "도메인이 성공적으로 승인되었습니다!",
-    "TITLE_DISABLE_AUTO_ADD": "도메인 자동 추가를 중지하고 새 도메인에 대한 승인 이메일 발송을 중지합니다."
+    "TITLE_DISABLE_AUTO_ADD": "도메인 자동 추가를 중지하고 새 도메인에 대한 승인 이메일 발송을 중지합니다.",
+    "LABEL_FOOTER_UNSUBSCRIBE_URL": "구독 취소 페이지 URL",
+    "HEADING_UNSUBSCRIBE_PAGE": "구독 취소 페이지",
+    "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "이 도메인의 댓글 이메일 구독을 취소한 사람에게 직접 만든 페이지를 표시합니다. FastComments는 먼저 해당 사용자에게 보내는 이메일을 중단한 후, 지정하신 페이지로 이동시킵니다. 단, SSO 사용자는 지정하신 페이지로 바로 이동하므로 운영하시는 사이트에서 해당 사용자의 이메일 발송을 직접 중단해야 합니다.",
+    "HELP_FOOTER_UNSUBSCRIBE_URL": "반드시 https:// 주소여야 하며, 해당 주소는 소유하신 도메인 중 하나여야 합니다. FastComments 구독 취소 페이지를 사용하려면 이 필드를 비워 두십시오.",
+    "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "이 주소는 사용할 수 없으므로 아무것도 저장되지 않았습니다."
 }

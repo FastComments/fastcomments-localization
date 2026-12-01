@@ -74,5 +74,10 @@
     "HEADING_EMAIL_LINK_OBFUSCATION": "メールリンクの難読化",
     "LINK_DISABLE_AUTO_ADD": "自動追加を無効にする",
     "TEXT_DOMAIN_APPROVED_SUCCESS": "ドメインの承認に成功しました！",
-    "TITLE_DISABLE_AUTO_ADD": "ドメインの自動追加を停止し、新規ドメインに対する承認メールの送信を停止します。"
+    "TITLE_DISABLE_AUTO_ADD": "ドメインの自動追加を停止し、新規ドメインに対する承認メールの送信を停止します。",
+    "HEADING_UNSUBSCRIBE_PAGE": "購読解除ページ",
+    "HELP_FOOTER_UNSUBSCRIBE_URL": "ご自身のドメインのいずれかのhttps://アドレスを入力してください。FastCommentsの購読解除ページを使用する場合は、空欄のままにしてください。",
+    "LABEL_FOOTER_UNSUBSCRIBE_URL": "購読解除ページのURL",
+    "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "このアドレスは使用できません。そのため、何も保存されませんでした。",
+    "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "このドメインのコメント通知メールの購読を解除したユーザーに、独自のページを表示できます。FastCommentsはまずそのユーザーへのメール配信を停止し、その後ご自身のページに移動させます。SSOユーザーはご自身のページに直接移動するため、そのユーザーへのメール配信はご自身のサイト側で停止する必要があります。"
 }

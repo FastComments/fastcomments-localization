@@ -74,5 +74,10 @@
     "HEADING_EMAIL_LINK_OBFUSCATION": "Zakrivanje povezav e-pošte",
     "LINK_DISABLE_AUTO_ADD": "onemogoči samodejno dodajanje",
     "TEXT_DOMAIN_APPROVED_SUCCESS": "Domena je bila uspešno odobrena!",
-    "TITLE_DISABLE_AUTO_ADD": "Ustavi samodejno dodajanje domen in pošiljanje e-poštnih sporočil za odobritev novih domen."
+    "TITLE_DISABLE_AUTO_ADD": "Ustavi samodejno dodajanje domen in pošiljanje e-poštnih sporočil za odobritev novih domen.",
+    "HEADING_UNSUBSCRIBE_PAGE": "Stran za odjavo",
+    "LABEL_FOOTER_UNSUBSCRIBE_URL": "URL strani za odjavo",
+    "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Prikažite svojo stran, ko se nekdo odjavi od e-poštnih sporočil s komentarji za to domeno. FastComments tej osebi najprej izklopi e-poštna sporočila in jo nato preusmeri na vašo stran. Uporabniki SSO namesto tega gredo neposredno na vašo stran, zato jim mora e-poštna sporočila izklopiti vaše spletno mesto.",
+    "HELP_FOOTER_UNSUBSCRIBE_URL": "Mora biti naslov https:// na eni od vaših domen. Za uporabo strani za odjavo FastComments pustite polje prazno.",
+    "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "Tega naslova ni mogoče uporabiti, zato ni bilo nič shranjeno."
 }

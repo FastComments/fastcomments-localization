@@ -74,5 +74,10 @@
     "HEADING_EMAIL_LINK_OBFUSCATION": "Obfuscation des liens de messagerie",
     "LINK_DISABLE_AUTO_ADD": "désactiver l'ajout automatique",
     "TITLE_DISABLE_AUTO_ADD": "Cessez d'ajouter automatiquement des domaines et d'envoyer des e-mails d'approbation pour les nouveaux domaines.",
-    "TEXT_DOMAIN_APPROVED_SUCCESS": "Domaine approuvé avec succès !"
+    "TEXT_DOMAIN_APPROVED_SUCCESS": "Domaine approuvé avec succès !",
+    "HEADING_UNSUBSCRIBE_PAGE": "Page de désabonnement",
+    "LABEL_FOOTER_UNSUBSCRIBE_URL": "URL de la page de désabonnement",
+    "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "Affichez votre propre page lorsque quelqu'un se désabonne des e-mails liés aux commentaires de ce domaine. FastComments désactive d'abord ses e-mails, puis le redirige vers votre page. Les utilisateurs ayant recours à l'authentification unique (SSO) sont redirigés directement vers votre page ; votre site doit donc désactiver lui-même leurs e-mails.",
+    "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "Cette adresse ne peut pas être utilisée, donc rien n'a été enregistré.",
+    "HELP_FOOTER_UNSUBSCRIBE_URL": "L'adresse doit commencer par https:// et appartenir à l'un de vos domaines. Laissez ce champ vide pour utiliser la page de désabonnement de FastComments."
 }

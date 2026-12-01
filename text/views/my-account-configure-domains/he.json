@@ -74,5 +74,10 @@
     "HEADING_EMAIL_LINK_OBFUSCATION": "ערפול קישור לדוא\"ל",
     "LINK_DISABLE_AUTO_ADD": "השבתת הוספה אוטומטית",
     "TITLE_DISABLE_AUTO_ADD": "הפסקת ההוספה האוטומטית של דומיינים והפסקת השליחה של הודעות דוא\"ל לאישור דומיינים חדשים.",
-    "TEXT_DOMAIN_APPROVED_SUCCESS": "הדומיין אושר בהצלחה!"
+    "TEXT_DOMAIN_APPROVED_SUCCESS": "הדומיין אושר בהצלחה!",
+    "HEADING_UNSUBSCRIBE_PAGE": "דף ביטול מנוי",
+    "LABEL_FOOTER_UNSUBSCRIBE_URL": "כתובת אתר של דף ביטול המנוי",
+    "TEXT_UNSUBSCRIBE_PAGE_EXPLANATION": "הצג את הדף שלך כאשר מישהו מבטל את המנוי להודעות דוא\"ל על תגובות עבור דומיין זה. FastComments משבית תחילה את הודעות הדוא\"ל שלו, ואז מעביר אותו לדף שלך. משתמשי SSO מועברים ישירות לדף שלך, ולכן האתר שלך צריך להשבית בעצמו את הודעות הדוא\"ל שלהם.",
+    "HELP_FOOTER_UNSUBSCRIBE_URL": "חייבת להיות כתובת https:// באחד מהדומיינים שלך. השאר אותה ריקה כדי להשתמש בדף ביטול המנוי של FastComments.",
+    "TEXT_FOOTER_UNSUBSCRIBE_URL_ERROR": "לא ניתן להשתמש בכתובת זו, לכן לא נשמר דבר."
 }
