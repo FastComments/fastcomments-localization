@@ -167,7 +167,7 @@
         "my-account-customize-widget-edit": 318,
         "my-account-delete": 17,
         "my-account-delete-failure": 4,
-        "my-account-delete-success": 5,
+        "my-account-delete-success": 9,
         "my-account-digest-email-comment-approved": 6,
         "my-account-digest-email-comment-marked-as-spam": 6,
         "my-account-digest-email-error": 6,
@@ -5004,7 +5004,11 @@
         "t2": "HEADING",
         "t3": "SUBHEADING",
         "t4": "DESCRIPTION",
-        "t5": "CLOSE_WINDOW"
+        "t5": "CLOSE_WINDOW",
+        "t6": "USERNAME_AVAILABLE",
+        "t7": "COMMENTS_KEPT",
+        "t8": "COMMENTS_REMOVED",
+        "t9": "COMMENTS_NOT_REMOVED"
     },
     "my-account-digest-email-comment-approved": {
         "t1": "TITLE",
