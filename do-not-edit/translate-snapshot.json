@@ -4024,7 +4024,7 @@
                 "AI_ASSISTANT_SEND": "Send",
                 "AI_ASSISTANT_INPUT_PLACEHOLDER": "Talk to the agent...",
                 "AI_ASSISTANT_SENDING": "Thinking...",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
                 "AI_ASSISTANT_DISABLE_YES": "Hide permanently",
                 "AI_ASSISTANT_ERROR_GENERIC": "Sorry, something went wrong. Please try again in a moment.",
@@ -5520,7 +5520,8 @@
                 "LLM_MODEL_GPT_OSS": "gpt-oss-120b (DeepInfra)",
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -7562,7 +7563,7 @@
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_CTA_GITHUB": "View on GitHub",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
@@ -9299,7 +9300,8 @@
                 "RUN_TABLE_COMMENT_DELETED": "Comment deleted",
                 "RUN_TABLE_UNKNOWN_USER": "Unknown user",
                 "RUN_TABLE_AVATAR_ALT": "Commenter avatar",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "block-confirm": {
                 "UNBLOCK_CONFIRM_MESSAGE": "Are you sure you want to unblock this user?",
@@ -9527,12 +9529,12 @@
                 "CUSTOMERS_BUTTON_LOGGED_IN": "Open AI Agents",
                 "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
                 "FAQ_Q_DRY_RUN": "How does dry-run mode work?",
-                "FAQ_Q_MODELS": "Which models can I choose?",
+                "FAQ_Q_MODELS": "Which model do agents use?",
                 "FAQ_Q_BUDGET": "How do budget caps work?",
                 "FAQ_A_BUDGET": "Each agent has its own daily and monthly cap, and your account has a rollup. When an agent crosses its cap, it pauses; alerts go out to billing admins at every percentage you've configured. Skipped triggers stay logged so you know exactly what was missed.",
                 "FAQ_A_EU_DSA": "EU DSA Article 17 requires human review of user suspensions. In the EU region, the 'ban' tool is locked behind the approval queue and cannot be fully automated. It's a platform-level rule we enforce, not a setting you can disable. Every action is recorded with reasoning and reviewer for the audit trail.",
                 "FAQ_Q_EU_DSA": "How are you DSA-ready?",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_Q_REPLAY": "Can I test an agent before turning it on?",
                 "FAQ_Q_PROMPT": "Can I bring my own prompt and rules?",
                 "FINAL_CTA_HEADING_LIGHT": "Stand up your first agent ",
@@ -14954,7 +14956,7 @@
                 "AI_ASSISTANT_DISABLE_YES": "Hide permanently",
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
                 "AI_ASSISTANT_DISABLE_PROMPT_BODY": "If you choose to hide it, the assistant will not appear again on this browser until you clear your storage.",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_DISABLE_NO": "Just minimize",
                 "AI_ASSISTANT_ERROR_UNAVAILABLE": "The assistant is not available right now.",
                 "AI_ASSISTANT_ERROR_GENERIC": "Sorry, something went wrong. Please try again in a moment.",
@@ -16447,7 +16449,8 @@
                 "LLM_MODEL_GPT_OSS": "gpt-oss-120b (DeepInfra)",
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -18489,7 +18492,7 @@
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_CTA_GITHUB": "View on GitHub",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
@@ -20226,7 +20229,8 @@
                 "RUN_TABLE_UNKNOWN_USER": "Unknown user",
                 "RUN_TABLE_AVATAR_ALT": "Commenter avatar",
                 "RUN_TABLE_NO_COMMENT": "No comment",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "block-confirm": {
                 "BLOCK_CONFIRM_MESSAGE": "Are you sure you want to block this user?",
@@ -20455,9 +20459,9 @@
                 "FAQ_Q_DRY_RUN": "How does dry-run mode work?",
                 "CUSTOMERS_SUBTEXT": "AI agents are part of the FastComments platform. Sign up free, switch any agent to dry-run, watch what it would do, then go live.",
                 "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
-                "FAQ_Q_MODELS": "Which models can I choose?",
+                "FAQ_Q_MODELS": "Which model do agents use?",
                 "FAQ_Q_BUDGET": "How do budget caps work?",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_Q_EU_DSA": "How are you DSA-ready?",
                 "FAQ_A_BUDGET": "Each agent has its own daily and monthly cap, and your account has a rollup. When an agent crosses its cap, it pauses; alerts go out to billing admins at every percentage you've configured. Skipped triggers stay logged so you know exactly what was missed.",
                 "FAQ_Q_REPLAY": "Can I test an agent before turning it on?",
@@ -25864,7 +25868,7 @@
                 "AI_ASSISTANT_SEND": "Send",
                 "AI_ASSISTANT_SENDING": "Thinking...",
                 "AI_ASSISTANT_INPUT_PLACEHOLDER": "Talk to the agent...",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
                 "AI_ASSISTANT_DISABLE_PROMPT_BODY": "If you choose to hide it, the assistant will not appear again on this browser until you clear your storage.",
                 "AI_ASSISTANT_DISABLE_YES": "Hide permanently",
@@ -27360,7 +27364,8 @@
                 "LLM_MODEL_GLM": "GLM 5.2 (DeepInfra)",
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -29402,7 +29407,7 @@
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_CTA_GITHUB": "View on GitHub",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
@@ -31139,7 +31144,8 @@
                 "RUN_TABLE_NO_ACTIONS": "No actions",
                 "RUN_TABLE_MORE_ACTIONS": "+[count] more",
                 "RUN_TABLE_AVATAR_ALT": "Commenter avatar",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "block-confirm": {
                 "BLOCK": "Block",
@@ -31367,10 +31373,10 @@
                 "S7_BULLET_RETRIES": "Failed runs retry with bounded attempts before being marked errored. Never lost.",
                 "FAQ_Q_DRY_RUN": "How does dry-run mode work?",
                 "CUSTOMERS_BUTTON_LOGGED_IN": "Open AI Agents",
-                "FAQ_Q_MODELS": "Which models can I choose?",
+                "FAQ_Q_MODELS": "Which model do agents use?",
                 "FAQ_Q_BUDGET": "How do budget caps work?",
                 "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_A_BUDGET": "Each agent has its own daily and monthly cap, and your account has a rollup. When an agent crosses its cap, it pauses; alerts go out to billing admins at every percentage you've configured. Skipped triggers stay logged so you know exactly what was missed.",
                 "FAQ_Q_REPLAY": "Can I test an agent before turning it on?",
                 "FAQ_Q_EU_DSA": "How are you DSA-ready?",
@@ -36775,7 +36781,7 @@
                 "AI_ASSISTANT_SUBTITLE": "Describe what you want. I will adjust the form for you.",
                 "AI_ASSISTANT_SEND": "Send",
                 "AI_ASSISTANT_INPUT_PLACEHOLDER": "Talk to the agent...",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
                 "AI_ASSISTANT_DISABLE_YES": "Hide permanently",
                 "AI_ASSISTANT_DISABLE_NO": "Just minimize",
@@ -38271,7 +38277,8 @@
                 "LLM_MODEL_GLM": "GLM 5.2 (DeepInfra)",
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -40313,7 +40320,7 @@
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_CTA_GITHUB": "View on GitHub",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
@@ -42050,7 +42057,8 @@
                 "RUN_TABLE_UNKNOWN_USER": "Unknown user",
                 "RUN_TABLE_COMMENT_DELETED": "Comment deleted",
                 "RUN_TABLE_AVATAR_ALT": "Commenter avatar",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "block-confirm": {
                 "UNBLOCK_CONFIRM_MESSAGE": "Are you sure you want to unblock this user?",
@@ -42280,10 +42288,10 @@
                 "FAQ_Q_DRY_RUN": "How does dry-run mode work?",
                 "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
                 "FAQ_Q_BUDGET": "How do budget caps work?",
-                "FAQ_Q_MODELS": "Which models can I choose?",
+                "FAQ_Q_MODELS": "Which model do agents use?",
                 "FAQ_Q_REPLAY": "Can I test an agent before turning it on?",
                 "FAQ_A_EU_DSA": "EU DSA Article 17 requires human review of user suspensions. In the EU region, the 'ban' tool is locked behind the approval queue and cannot be fully automated. It's a platform-level rule we enforce, not a setting you can disable. Every action is recorded with reasoning and reviewer for the audit trail.",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_A_BUDGET": "Each agent has its own daily and monthly cap, and your account has a rollup. When an agent crosses its cap, it pauses; alerts go out to billing admins at every percentage you've configured. Skipped triggers stay logged so you know exactly what was missed.",
                 "FAQ_Q_EU_DSA": "How are you DSA-ready?",
                 "FAQ_Q_PROMPT": "Can I bring my own prompt and rules?",
@@ -47676,7 +47684,7 @@
                 "AI_ASSISTANT_SEND": "Send",
                 "AI_ASSISTANT_SENDING": "Thinking...",
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_DISABLE_YES": "Hide permanently",
                 "AI_ASSISTANT_DISABLE_PROMPT_BODY": "If you choose to hide it, the assistant will not appear again on this browser until you clear your storage.",
                 "AI_ASSISTANT_DISABLE_NO": "Just minimize",
@@ -49171,7 +49179,8 @@
                 "LLM_MODEL_GLM": "GLM 5.2 (DeepInfra)",
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -51213,7 +51222,7 @@
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_CTA_GITHUB": "View on GitHub",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
@@ -52950,7 +52959,8 @@
                 "RUN_TABLE_UNKNOWN_USER": "Unknown user",
                 "RUN_TABLE_COMMENT_DELETED": "Comment deleted",
                 "RUN_TABLE_AVATAR_ALT": "Commenter avatar",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "block-confirm": {
                 "UNBLOCK_CONFIRM_MESSAGE": "Are you sure you want to unblock this user?",
@@ -53176,14 +53186,14 @@
                 "CUSTOMERS_SUBTEXT": "AI agents are part of the FastComments platform. Sign up free, switch any agent to dry-run, watch what it would do, then go live.",
                 "FAQ_Q_DRY_RUN": "How does dry-run mode work?",
                 "CUSTOMERS_BUTTON_LOGGED_IN": "Open AI Agents",
-                "FAQ_Q_MODELS": "Which models can I choose?",
+                "FAQ_Q_MODELS": "Which model do agents use?",
                 "FAQ_Q_BUDGET": "How do budget caps work?",
                 "S7_BULLET_MODELS": "Model choice per agent. Swap between cost-optimized and quality-optimized without rewriting prompts.",
                 "S7_BULLET_LOOP": "Loop prevention so one agent's reply doesn't endlessly trigger another.",
                 "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
                 "FAQ_Q_REPLAY": "Can I test an agent before turning it on?",
                 "FAQ_Q_EU_DSA": "How are you DSA-ready?",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_A_EU_DSA": "EU DSA Article 17 requires human review of user suspensions. In the EU region, the 'ban' tool is locked behind the approval queue and cannot be fully automated. It's a platform-level rule we enforce, not a setting you can disable. Every action is recorded with reasoning and reviewer for the audit trail.",
                 "FAQ_A_BUDGET": "Each agent has its own daily and monthly cap, and your account has a rollup. When an agent crosses its cap, it pauses; alerts go out to billing admins at every percentage you've configured. Skipped triggers stay logged so you know exactly what was missed.",
                 "FINAL_CTA_HEADING_BOLD": "today.",
@@ -58587,7 +58597,7 @@
                 "AI_ASSISTANT_SUBTITLE": "Describe what you want. I will adjust the form for you.",
                 "AI_ASSISTANT_INPUT_PLACEHOLDER": "Talk to the agent...",
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_DISABLE_YES": "Hide permanently",
                 "AI_ASSISTANT_DISABLE_PROMPT_BODY": "If you choose to hide it, the assistant will not appear again on this browser until you clear your storage.",
                 "AI_ASSISTANT_DISABLE_NO": "Just minimize",
@@ -60082,7 +60092,8 @@
                 "LLM_MODEL_GPT_OSS": "gpt-oss-120b (DeepInfra)",
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -62124,7 +62135,7 @@
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_CTA_GITHUB": "View on GitHub",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
@@ -63861,7 +63872,8 @@
                 "RUN_TABLE_MORE_ACTIONS": "+[count] more",
                 "RUN_TABLE_UNKNOWN_USER": "Unknown user",
                 "RUN_TABLE_AVATAR_ALT": "Commenter avatar",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "block-confirm": {
                 "BLOCK_CONFIRM_MESSAGE": "Are you sure you want to block this user?",
@@ -64088,12 +64100,12 @@
                 "S7_BULLET_MODELS": "Model choice per agent. Swap between cost-optimized and quality-optimized without rewriting prompts.",
                 "CUSTOMERS_SUBTEXT": "AI agents are part of the FastComments platform. Sign up free, switch any agent to dry-run, watch what it would do, then go live.",
                 "FAQ_Q_DRY_RUN": "How does dry-run mode work?",
-                "FAQ_Q_MODELS": "Which models can I choose?",
+                "FAQ_Q_MODELS": "Which model do agents use?",
                 "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
                 "FAQ_Q_BUDGET": "How do budget caps work?",
                 "FAQ_Q_EU_DSA": "How are you DSA-ready?",
                 "FAQ_Q_REPLAY": "Can I test an agent before turning it on?",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_A_BUDGET": "Each agent has its own daily and monthly cap, and your account has a rollup. When an agent crosses its cap, it pauses; alerts go out to billing admins at every percentage you've configured. Skipped triggers stay logged so you know exactly what was missed.",
                 "FAQ_A_REPLAY": "Yes. The replay feature runs an agent against your historical comments, up to 90 days back, and shows you matches, deltas, and disagreements vs the prior outcome. You see the cost estimate before starting and can set a hard cap that aborts the run if it overshoots.",
                 "FAQ_Q_PROMPT": "Can I bring my own prompt and rules?",
@@ -68903,7 +68915,7 @@
                 "AI_ASSISTANT_INPUT_PLACEHOLDER": "Talk to the agent...",
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
                 "AI_ASSISTANT_DISABLE_YES": "Hide permanently",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_DISABLE_PROMPT_BODY": "If you choose to hide it, the assistant will not appear again on this browser until you clear your storage.",
                 "AI_ASSISTANT_ERROR_UNAVAILABLE": "The assistant is not available right now.",
                 "AI_ASSISTANT_FIELD_UPDATED": "Updated [field].",
@@ -70163,7 +70175,8 @@
                 "LLM_MODEL_GLM": "GLM 5.2 (DeepInfra)",
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -72347,7 +72360,7 @@
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_CTA_GITHUB": "View on GitHub",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
@@ -74088,7 +74101,8 @@
                 "RUN_TABLE_NO_ACTIONS": "No actions",
                 "RUN_TABLE_UNKNOWN_USER": "Unknown user",
                 "RUN_TABLE_AVATAR_ALT": "Commenter avatar",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "block-confirm": {
                 "BLOCK_CONFIRM_MESSAGE": "Are you sure you want to block this user?",
@@ -74319,8 +74333,8 @@
                 "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
                 "FAQ_Q_EU_DSA": "How are you DSA-ready?",
                 "FAQ_Q_BUDGET": "How do budget caps work?",
-                "FAQ_Q_MODELS": "Which models can I choose?",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_Q_MODELS": "Which model do agents use?",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_Q_PROMPT": "Can I bring my own prompt and rules?",
                 "FAQ_Q_REPLAY": "Can I test an agent before turning it on?",
                 "FAQ_A_BUDGET": "Each agent has its own daily and monthly cap, and your account has a rollup. When an agent crosses its cap, it pauses; alerts go out to billing admins at every percentage you've configured. Skipped triggers stay logged so you know exactly what was missed.",
@@ -79722,7 +79736,7 @@
                 "AI_ASSISTANT_SUBTITLE": "Describe what you want. I will adjust the form for you.",
                 "AI_ASSISTANT_SENDING": "Thinking...",
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_ERROR_TOKEN_BUDGET": "You have reached today's usage limit for the assistant. Please try again tomorrow.",
                 "AI_ASSISTANT_DISABLE_PROMPT_BODY": "If you choose to hide it, the assistant will not appear again on this browser until you clear your storage.",
                 "AI_ASSISTANT_FIELD_UPDATED": "Updated [field].",
@@ -81217,7 +81231,8 @@
                 "LLM_MODEL_GLM": "GLM 5.2 (DeepInfra)",
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -83259,7 +83274,7 @@
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_CTA_GITHUB": "View on GitHub",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
@@ -84996,7 +85011,8 @@
                 "RUN_TABLE_COMMENT_DELETED": "Comment deleted",
                 "RUN_TABLE_UNKNOWN_USER": "Unknown user",
                 "RUN_TABLE_AVATAR_ALT": "Commenter avatar",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "block-confirm": {
                 "BLOCK_CONFIRM_MESSAGE": "Are you sure you want to block this user?",
@@ -85223,9 +85239,9 @@
                 "CUSTOMERS_BUTTON_LOGGED_IN": "Open AI Agents",
                 "FAQ_Q_DRY_RUN": "How does dry-run mode work?",
                 "CUSTOMERS_BUTTON_LOGGED_OUT": "Sign up free",
-                "FAQ_Q_MODELS": "Which models can I choose?",
+                "FAQ_Q_MODELS": "Which model do agents use?",
                 "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_Q_EU_DSA": "How are you DSA-ready?",
                 "FAQ_Q_BUDGET": "How do budget caps work?",
                 "FAQ_A_BUDGET": "Each agent has its own daily and monthly cap, and your account has a rollup. When an agent crosses its cap, it pauses; alerts go out to billing admins at every percentage you've configured. Skipped triggers stay logged so you know exactly what was missed.",
@@ -90626,7 +90642,7 @@
                 "AI_ASSISTANT_SUBTITLE": "Describe what you want. I will adjust the form for you.",
                 "AI_ASSISTANT_OPEN_LABEL": "Open assistant",
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_DISABLE_PROMPT_BODY": "If you choose to hide it, the assistant will not appear again on this browser until you clear your storage.",
                 "AI_ASSISTANT_DISABLE_YES": "Hide permanently",
                 "AI_ASSISTANT_ERROR_UNAVAILABLE": "The assistant is not available right now.",
@@ -92121,7 +92137,8 @@
                 "LLM_MODEL_GLM": "GLM 5.2 (DeepInfra)",
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -94163,7 +94180,7 @@
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_CTA_GITHUB": "View on GitHub",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
@@ -95900,7 +95917,8 @@
                 "RUN_TABLE_MORE_ACTIONS": "+[count] more",
                 "RUN_TABLE_NO_ACTIONS": "No actions",
                 "RUN_TABLE_AVATAR_ALT": "Commenter avatar",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "block-confirm": {
                 "BLOCK_CONFIRM_MESSAGE": "Are you sure you want to block this user?",
@@ -96128,9 +96146,9 @@
                 "CUSTOMERS_BUTTON_LOGGED_IN": "Open AI Agents",
                 "CUSTOMERS_BUTTON_LOGGED_OUT": "Sign up free",
                 "FAQ_Q_DRY_RUN": "How does dry-run mode work?",
-                "FAQ_Q_MODELS": "Which models can I choose?",
+                "FAQ_Q_MODELS": "Which model do agents use?",
                 "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_Q_EU_DSA": "How are you DSA-ready?",
                 "FAQ_Q_BUDGET": "How do budget caps work?",
                 "FAQ_Q_REPLAY": "Can I test an agent before turning it on?",
@@ -101529,7 +101547,7 @@
                 "AI_ASSISTANT_SUBTITLE": "Describe what you want. I will adjust the form for you.",
                 "AI_ASSISTANT_SENDING": "Thinking...",
                 "AI_ASSISTANT_DISABLE_YES": "Hide permanently",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_DISABLE_PROMPT_BODY": "If you choose to hide it, the assistant will not appear again on this browser until you clear your storage.",
                 "AI_ASSISTANT_ERROR_TOKEN_BUDGET": "You have reached today's usage limit for the assistant. Please try again tomorrow.",
                 "AI_ASSISTANT_FIELD_UPDATED": "Updated [field].",
@@ -103024,7 +103042,8 @@
                 "LLM_MODEL_GLM": "GLM 5.2 (DeepInfra)",
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -105066,7 +105085,7 @@
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_CTA_GITHUB": "View on GitHub",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
@@ -106803,7 +106822,8 @@
                 "RUN_TABLE_COMMENT_DELETED": "Comment deleted",
                 "RUN_TABLE_UNKNOWN_USER": "Unknown user",
                 "RUN_TABLE_AVATAR_ALT": "Commenter avatar",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "block-confirm": {
                 "UNBLOCK_CONFIRM_MESSAGE": "Are you sure you want to unblock this user?",
@@ -107032,9 +107052,9 @@
                 "CUSTOMERS_BUTTON_LOGGED_IN": "Open AI Agents",
                 "FAQ_Q_DRY_RUN": "How does dry-run mode work?",
                 "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
-                "FAQ_Q_MODELS": "Which models can I choose?",
+                "FAQ_Q_MODELS": "Which model do agents use?",
                 "FAQ_A_EU_DSA": "EU DSA Article 17 requires human review of user suspensions. In the EU region, the 'ban' tool is locked behind the approval queue and cannot be fully automated. It's a platform-level rule we enforce, not a setting you can disable. Every action is recorded with reasoning and reviewer for the audit trail.",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_Q_REPLAY": "Can I test an agent before turning it on?",
                 "FAQ_Q_EU_DSA": "How are you DSA-ready?",
                 "FAQ_Q_BUDGET": "How do budget caps work?",
@@ -112431,7 +112451,7 @@
                 "AI_ASSISTANT_SUBTITLE": "Describe what you want. I will adjust the form for you.",
                 "AI_ASSISTANT_SENDING": "Thinking...",
                 "AI_ASSISTANT_DISABLE_YES": "Hide permanently",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
                 "AI_ASSISTANT_ERROR_GENERIC": "Sorry, something went wrong. Please try again in a moment.",
                 "AI_ASSISTANT_DISABLE_PROMPT_BODY": "If you choose to hide it, the assistant will not appear again on this browser until you clear your storage.",
@@ -113926,7 +113946,8 @@
                 "LLM_MODEL_GPT_OSS": "gpt-oss-120b (DeepInfra)",
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -115968,7 +115989,7 @@
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_CTA_GITHUB": "View on GitHub",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
@@ -117705,7 +117726,8 @@
                 "RUN_TABLE_MORE_ACTIONS": "+[count] more",
                 "RUN_TABLE_UNKNOWN_USER": "Unknown user",
                 "RUN_TABLE_AVATAR_ALT": "Commenter avatar",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "block-confirm": {
                 "UNBLOCK_CONFIRM_MESSAGE": "Are you sure you want to unblock this user?",
@@ -117933,11 +117955,11 @@
                 "CUSTOMERS_BUTTON_LOGGED_IN": "Open AI Agents",
                 "CUSTOMERS_BUTTON_LOGGED_OUT": "Sign up free",
                 "FAQ_Q_DRY_RUN": "How does dry-run mode work?",
-                "FAQ_Q_MODELS": "Which models can I choose?",
+                "FAQ_Q_MODELS": "Which model do agents use?",
                 "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
                 "FAQ_Q_BUDGET": "How do budget caps work?",
                 "FAQ_Q_REPLAY": "Can I test an agent before turning it on?",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_A_EU_DSA": "EU DSA Article 17 requires human review of user suspensions. In the EU region, the 'ban' tool is locked behind the approval queue and cannot be fully automated. It's a platform-level rule we enforce, not a setting you can disable. Every action is recorded with reasoning and reviewer for the audit trail.",
                 "FAQ_Q_EU_DSA": "How are you DSA-ready?",
                 "FAQ_A_BUDGET": "Each agent has its own daily and monthly cap, and your account has a rollup. When an agent crosses its cap, it pauses; alerts go out to billing admins at every percentage you've configured. Skipped triggers stay logged so you know exactly what was missed.",
@@ -123332,7 +123354,7 @@
                 "AI_ASSISTANT_CLOSE_LABEL": "Close assistant",
                 "AI_ASSISTANT_INPUT_PLACEHOLDER": "Talk to the agent...",
                 "AI_ASSISTANT_DISABLE_YES": "Hide permanently",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
                 "AI_ASSISTANT_ERROR_GENERIC": "Sorry, something went wrong. Please try again in a moment.",
                 "AI_ASSISTANT_DISABLE_NO": "Just minimize",
@@ -124827,7 +124849,8 @@
                 "LLM_MODEL_GPT_OSS": "gpt-oss-120b (DeepInfra)",
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -126869,7 +126892,7 @@
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_CTA_GITHUB": "View on GitHub",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
@@ -128606,7 +128629,8 @@
                 "RUN_TABLE_MORE_ACTIONS": "+[count] more",
                 "RUN_TABLE_NO_ACTIONS": "No actions",
                 "RUN_TABLE_AVATAR_ALT": "Commenter avatar",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "block-confirm": {
                 "UNBLOCK": "Unblock",
@@ -128838,8 +128862,8 @@
                 "FAQ_Q_BUDGET": "How do budget caps work?",
                 "FAQ_A_BUDGET": "Each agent has its own daily and monthly cap, and your account has a rollup. When an agent crosses its cap, it pauses; alerts go out to billing admins at every percentage you've configured. Skipped triggers stay logged so you know exactly what was missed.",
                 "FAQ_Q_REPLAY": "Can I test an agent before turning it on?",
-                "FAQ_Q_MODELS": "Which models can I choose?",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_Q_MODELS": "Which model do agents use?",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_A_REPLAY": "Yes. The replay feature runs an agent against your historical comments, up to 90 days back, and shows you matches, deltas, and disagreements vs the prior outcome. You see the cost estimate before starting and can set a hard cap that aborts the run if it overshoots.",
                 "FAQ_A_EU_DSA": "EU DSA Article 17 requires human review of user suspensions. In the EU region, the 'ban' tool is locked behind the approval queue and cannot be fully automated. It's a platform-level rule we enforce, not a setting you can disable. Every action is recorded with reasoning and reviewer for the audit trail.",
                 "FINAL_CTA_HEADING_BOLD": "today.",
@@ -134233,7 +134257,7 @@
                 "AI_ASSISTANT_SEND": "Send",
                 "AI_ASSISTANT_SENDING": "Thinking...",
                 "AI_ASSISTANT_ERROR_UNAVAILABLE": "The assistant is not available right now.",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_DISABLE_YES": "Hide permanently",
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
                 "AI_ASSISTANT_DISABLE_NO": "Just minimize",
@@ -135728,7 +135752,8 @@
                 "LLM_MODEL_GPT_OSS": "gpt-oss-120b (DeepInfra)",
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -137770,7 +137795,7 @@
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_CTA_GITHUB": "View on GitHub",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
@@ -139507,7 +139532,8 @@
                 "RUN_TABLE_NO_ACTIONS": "No actions",
                 "RUN_TABLE_AVATAR_ALT": "Commenter avatar",
                 "RUN_TABLE_UNKNOWN_USER": "Unknown user",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "block-confirm": {
                 "BLOCK": "Block",
@@ -139736,12 +139762,12 @@
                 "CUSTOMERS_SUBTEXT": "AI agents are part of the FastComments platform. Sign up free, switch any agent to dry-run, watch what it would do, then go live.",
                 "FAQ_Q_DRY_RUN": "How does dry-run mode work?",
                 "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
-                "FAQ_Q_MODELS": "Which models can I choose?",
+                "FAQ_Q_MODELS": "Which model do agents use?",
                 "FAQ_Q_REPLAY": "Can I test an agent before turning it on?",
                 "FAQ_Q_BUDGET": "How do budget caps work?",
                 "FAQ_Q_EU_DSA": "How are you DSA-ready?",
                 "FAQ_A_BUDGET": "Each agent has its own daily and monthly cap, and your account has a rollup. When an agent crosses its cap, it pauses; alerts go out to billing admins at every percentage you've configured. Skipped triggers stay logged so you know exactly what was missed.",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_Q_PROMPT": "Can I bring my own prompt and rules?",
                 "FAQ_A_EU_DSA": "EU DSA Article 17 requires human review of user suspensions. In the EU region, the 'ban' tool is locked behind the approval queue and cannot be fully automated. It's a platform-level rule we enforce, not a setting you can disable. Every action is recorded with reasoning and reviewer for the audit trail.",
                 "FAQ_A_REPLAY": "Yes. The replay feature runs an agent against your historical comments, up to 90 days back, and shows you matches, deltas, and disagreements vs the prior outcome. You see the cost estimate before starting and can set a hard cap that aborts the run if it overshoots.",
@@ -145134,7 +145160,7 @@
                 "AI_ASSISTANT_CLOSE_LABEL": "Close assistant",
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
                 "AI_ASSISTANT_INPUT_PLACEHOLDER": "Talk to the agent...",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_DISABLE_YES": "Hide permanently",
                 "AI_ASSISTANT_ERROR_UNAVAILABLE": "The assistant is not available right now.",
                 "AI_ASSISTANT_DISABLE_NO": "Just minimize",
@@ -146629,7 +146655,8 @@
                 "LLM_MODEL_GLM": "GLM 5.2 (DeepInfra)",
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -148671,7 +148698,7 @@
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_CTA_GITHUB": "View on GitHub",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
@@ -150408,7 +150435,8 @@
                 "RUN_TABLE_UNKNOWN_USER": "Unknown user",
                 "RUN_TABLE_COMMENT_DELETED": "Comment deleted",
                 "RUN_TABLE_AVATAR_ALT": "Commenter avatar",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "block-confirm": {
                 "UNBLOCK": "Unblock",
@@ -150640,9 +150668,9 @@
                 "FAQ_Q_BUDGET": "How do budget caps work?",
                 "FAQ_Q_EU_DSA": "How are you DSA-ready?",
                 "FAQ_Q_REPLAY": "Can I test an agent before turning it on?",
-                "FAQ_Q_MODELS": "Which models can I choose?",
+                "FAQ_Q_MODELS": "Which model do agents use?",
                 "FAQ_A_EU_DSA": "EU DSA Article 17 requires human review of user suspensions. In the EU region, the 'ban' tool is locked behind the approval queue and cannot be fully automated. It's a platform-level rule we enforce, not a setting you can disable. Every action is recorded with reasoning and reviewer for the audit trail.",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_A_BUDGET": "Each agent has its own daily and monthly cap, and your account has a rollup. When an agent crosses its cap, it pauses; alerts go out to billing admins at every percentage you've configured. Skipped triggers stay logged so you know exactly what was missed.",
                 "FAQ_A_REPLAY": "Yes. The replay feature runs an agent against your historical comments, up to 90 days back, and shows you matches, deltas, and disagreements vs the prior outcome. You see the cost estimate before starting and can set a hard cap that aborts the run if it overshoots.",
                 "FAQ_Q_PROMPT": "Can I bring my own prompt and rules?",
@@ -156034,7 +156062,7 @@
                 "AI_ASSISTANT_CLOSE_LABEL": "Close assistant",
                 "AI_ASSISTANT_MINIMIZE_LABEL": "Minimize",
                 "AI_ASSISTANT_SENDING": "Thinking...",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_DISABLE_YES": "Hide permanently",
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
                 "AI_ASSISTANT_DISABLE_PROMPT_BODY": "If you choose to hide it, the assistant will not appear again on this browser until you clear your storage.",
@@ -157530,7 +157558,8 @@
                 "LLM_MODEL_GPT_OSS": "gpt-oss-120b (DeepInfra)",
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -159572,7 +159601,7 @@
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_CTA_GITHUB": "View on GitHub",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
@@ -161309,7 +161338,8 @@
                 "RUN_TABLE_COMMENT_DELETED": "Comment deleted",
                 "RUN_TABLE_UNKNOWN_USER": "Unknown user",
                 "RUN_TABLE_AVATAR_ALT": "Commenter avatar",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "block-confirm": {
                 "UNBLOCK": "Unblock",
@@ -161534,13 +161564,13 @@
                 "CUSTOMERS_BUTTON_LOGGED_IN": "Open AI Agents",
                 "FAQ_Q_DRY_RUN": "How does dry-run mode work?",
                 "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_A_BUDGET": "Each agent has its own daily and monthly cap, and your account has a rollup. When an agent crosses its cap, it pauses; alerts go out to billing admins at every percentage you've configured. Skipped triggers stay logged so you know exactly what was missed.",
                 "FAQ_A_REPLAY": "Yes. The replay feature runs an agent against your historical comments, up to 90 days back, and shows you matches, deltas, and disagreements vs the prior outcome. You see the cost estimate before starting and can set a hard cap that aborts the run if it overshoots.",
                 "FAQ_Q_EU_DSA": "How are you DSA-ready?",
                 "FAQ_A_EU_DSA": "EU DSA Article 17 requires human review of user suspensions. In the EU region, the 'ban' tool is locked behind the approval queue and cannot be fully automated. It's a platform-level rule we enforce, not a setting you can disable. Every action is recorded with reasoning and reviewer for the audit trail.",
                 "FAQ_Q_BUDGET": "How do budget caps work?",
-                "FAQ_Q_MODELS": "Which models can I choose?",
+                "FAQ_Q_MODELS": "Which model do agents use?",
                 "FAQ_A_PROMPT": "Each agent has an initial prompt that defines its personality and goals. You can also paste your community guidelines into the agent's context, and FastComments prepends them to every run so the agent applies your rules consistently.",
                 "FAQ_Q_PROMPT": "Can I bring my own prompt and rules?",
                 "FINAL_CTA_HEADING_BOLD": "today.",
@@ -166936,7 +166966,7 @@
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
                 "AI_ASSISTANT_CLOSE_LABEL": "Close assistant",
                 "AI_ASSISTANT_INPUT_PLACEHOLDER": "Talk to the agent...",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_DISABLE_NO": "Just minimize",
                 "AI_ASSISTANT_DISABLE_YES": "Hide permanently",
                 "AI_ASSISTANT_ERROR_UNAVAILABLE": "The assistant is not available right now.",
@@ -168431,7 +168461,8 @@
                 "LLM_MODEL_GPT_OSS": "gpt-oss-120b (DeepInfra)",
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -170473,7 +170504,7 @@
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_CTA_GITHUB": "View on GitHub",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
@@ -172210,7 +172241,8 @@
                 "RUN_TABLE_NO_ACTIONS": "No actions",
                 "RUN_TABLE_UNKNOWN_USER": "Unknown user",
                 "RUN_TABLE_AVATAR_ALT": "Commenter avatar",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "block-confirm": {
                 "BLOCK_CONFIRM_MESSAGE": "Are you sure you want to block this user?",
@@ -172440,9 +172472,9 @@
                 "CUSTOMERS_SUBTEXT": "AI agents are part of the FastComments platform. Sign up free, switch any agent to dry-run, watch what it would do, then go live.",
                 "FAQ_Q_BUDGET": "How do budget caps work?",
                 "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_A_BUDGET": "Each agent has its own daily and monthly cap, and your account has a rollup. When an agent crosses its cap, it pauses; alerts go out to billing admins at every percentage you've configured. Skipped triggers stay logged so you know exactly what was missed.",
-                "FAQ_Q_MODELS": "Which models can I choose?",
+                "FAQ_Q_MODELS": "Which model do agents use?",
                 "FAQ_Q_EU_DSA": "How are you DSA-ready?",
                 "FAQ_Q_REPLAY": "Can I test an agent before turning it on?",
                 "FAQ_A_EU_DSA": "EU DSA Article 17 requires human review of user suspensions. In the EU region, the 'ban' tool is locked behind the approval queue and cannot be fully automated. It's a platform-level rule we enforce, not a setting you can disable. Every action is recorded with reasoning and reviewer for the audit trail.",
@@ -177837,7 +177869,7 @@
                 "AI_ASSISTANT_INPUT_PLACEHOLDER": "Talk to the agent...",
                 "AI_ASSISTANT_SENDING": "Thinking...",
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_DISABLE_YES": "Hide permanently",
                 "AI_ASSISTANT_DISABLE_PROMPT_BODY": "If you choose to hide it, the assistant will not appear again on this browser until you clear your storage.",
                 "AI_ASSISTANT_DISABLE_NO": "Just minimize",
@@ -179332,7 +179364,8 @@
                 "LLM_MODEL_GLM": "GLM 5.2 (DeepInfra)",
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -181374,7 +181407,7 @@
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_CTA_GITHUB": "View on GitHub",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
@@ -183111,7 +183144,8 @@
                 "RUN_TABLE_COMMENT_DELETED": "Comment deleted",
                 "RUN_TABLE_NO_ACTIONS": "No actions",
                 "RUN_TABLE_AVATAR_ALT": "Commenter avatar",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "block-confirm": {
                 "BLOCK_CONFIRM_MESSAGE": "Are you sure you want to block this user?",
@@ -183340,9 +183374,9 @@
                 "FAQ_Q_DRY_RUN": "How does dry-run mode work?",
                 "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
                 "FAQ_Q_EU_DSA": "How are you DSA-ready?",
-                "FAQ_Q_MODELS": "Which models can I choose?",
+                "FAQ_Q_MODELS": "Which model do agents use?",
                 "FAQ_Q_BUDGET": "How do budget caps work?",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_A_EU_DSA": "EU DSA Article 17 requires human review of user suspensions. In the EU region, the 'ban' tool is locked behind the approval queue and cannot be fully automated. It's a platform-level rule we enforce, not a setting you can disable. Every action is recorded with reasoning and reviewer for the audit trail.",
                 "FAQ_A_BUDGET": "Each agent has its own daily and monthly cap, and your account has a rollup. When an agent crosses its cap, it pauses; alerts go out to billing admins at every percentage you've configured. Skipped triggers stay logged so you know exactly what was missed.",
                 "FAQ_Q_REPLAY": "Can I test an agent before turning it on?",
@@ -188724,7 +188758,7 @@
                 "AI_ASSISTANT_INPUT_PLACEHOLDER": "Talk to the agent...",
                 "AI_ASSISTANT_TITLE": "AI Configuration Assistant",
                 "AI_ASSISTANT_OPEN_LABEL": "Open assistant",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_EYEBROW": "AI Assistant",
                 "AI_ASSISTANT_SENDING": "Thinking...",
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
@@ -190222,7 +190256,8 @@
                 "LLM_MODEL_GLM": "GLM 5.2 (DeepInfra)",
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -192264,7 +192299,7 @@
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_CTA_GITHUB": "View on GitHub",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
@@ -194001,7 +194036,8 @@
                 "RUN_TABLE_COMMENT_DELETED": "Comment deleted",
                 "RUN_TABLE_MORE_ACTIONS": "+[count] more",
                 "RUN_TABLE_AVATAR_ALT": "Commenter avatar",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "block-confirm": {
                 "UNBLOCK": "Unblock",
@@ -194230,11 +194266,11 @@
                 "CUSTOMERS_SUBTEXT": "AI agents are part of the FastComments platform. Sign up free, switch any agent to dry-run, watch what it would do, then go live.",
                 "CUSTOMERS_BUTTON_LOGGED_IN": "Open AI Agents",
                 "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
-                "FAQ_Q_MODELS": "Which models can I choose?",
+                "FAQ_Q_MODELS": "Which model do agents use?",
                 "FAQ_Q_BUDGET": "How do budget caps work?",
                 "FAQ_Q_PROMPT": "Can I bring my own prompt and rules?",
                 "FAQ_Q_EU_DSA": "How are you DSA-ready?",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_A_EU_DSA": "EU DSA Article 17 requires human review of user suspensions. In the EU region, the 'ban' tool is locked behind the approval queue and cannot be fully automated. It's a platform-level rule we enforce, not a setting you can disable. Every action is recorded with reasoning and reviewer for the audit trail.",
                 "FAQ_A_BUDGET": "Each agent has its own daily and monthly cap, and your account has a rollup. When an agent crosses its cap, it pauses; alerts go out to billing admins at every percentage you've configured. Skipped triggers stay logged so you know exactly what was missed.",
                 "FAQ_Q_REPLAY": "Can I test an agent before turning it on?",
@@ -199629,7 +199665,7 @@
                 "AI_ASSISTANT_CLOSE_LABEL": "Close assistant",
                 "AI_ASSISTANT_DISABLE_PROMPT_BODY": "If you choose to hide it, the assistant will not appear again on this browser until you clear your storage.",
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_ERROR_GENERIC": "Sorry, something went wrong. Please try again in a moment.",
                 "AI_ASSISTANT_DISABLE_NO": "Just minimize",
                 "AI_ASSISTANT_ERROR_UNAVAILABLE": "The assistant is not available right now.",
@@ -201123,7 +201159,8 @@
                 "LLM_MODEL_GPT_OSS": "gpt-oss-120b (DeepInfra)",
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -203165,7 +203202,7 @@
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_CTA_GITHUB": "View on GitHub",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
@@ -204902,7 +204939,8 @@
                 "RUN_TABLE_UNKNOWN_USER": "Unknown user",
                 "RUN_TABLE_AVATAR_ALT": "Commenter avatar",
                 "RUN_TABLE_COMMENT_DELETED": "Comment deleted",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "block-confirm": {
                 "BLOCK": "Block",
@@ -205131,9 +205169,9 @@
                 "S7_BULLET_MODELS": "Model choice per agent. Swap between cost-optimized and quality-optimized without rewriting prompts.",
                 "FAQ_Q_BUDGET": "How do budget caps work?",
                 "FAQ_Q_DRY_RUN": "How does dry-run mode work?",
-                "FAQ_Q_MODELS": "Which models can I choose?",
+                "FAQ_Q_MODELS": "Which model do agents use?",
                 "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_A_BUDGET": "Each agent has its own daily and monthly cap, and your account has a rollup. When an agent crosses its cap, it pauses; alerts go out to billing admins at every percentage you've configured. Skipped triggers stay logged so you know exactly what was missed.",
                 "FAQ_Q_EU_DSA": "How are you DSA-ready?",
                 "FAQ_Q_REPLAY": "Can I test an agent before turning it on?",
@@ -210528,7 +210566,7 @@
                 "AI_ASSISTANT_SENDING": "Thinking...",
                 "AI_ASSISTANT_CLOSE_LABEL": "Close assistant",
                 "AI_ASSISTANT_INPUT_PLACEHOLDER": "Talk to the agent...",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_DISABLE_PROMPT_BODY": "If you choose to hide it, the assistant will not appear again on this browser until you clear your storage.",
                 "AI_ASSISTANT_DISABLE_NO": "Just minimize",
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
@@ -212024,7 +212062,8 @@
                 "LLM_MODEL_GPT_OSS": "gpt-oss-120b (DeepInfra)",
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -214066,7 +214105,7 @@
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_CTA_GITHUB": "View on GitHub",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
@@ -215803,7 +215842,8 @@
                 "RUN_TABLE_COMMENT_DELETED": "Comment deleted",
                 "RUN_TABLE_AVATAR_ALT": "Commenter avatar",
                 "RUN_TABLE_UNKNOWN_USER": "Unknown user",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "block-confirm": {
                 "BLOCK": "Block",
@@ -216031,11 +216071,11 @@
                 "CUSTOMERS_SUBTEXT": "AI agents are part of the FastComments platform. Sign up free, switch any agent to dry-run, watch what it would do, then go live.",
                 "FAQ_Q_DRY_RUN": "How does dry-run mode work?",
                 "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_A_EU_DSA": "EU DSA Article 17 requires human review of user suspensions. In the EU region, the 'ban' tool is locked behind the approval queue and cannot be fully automated. It's a platform-level rule we enforce, not a setting you can disable. Every action is recorded with reasoning and reviewer for the audit trail.",
                 "FAQ_A_BUDGET": "Each agent has its own daily and monthly cap, and your account has a rollup. When an agent crosses its cap, it pauses; alerts go out to billing admins at every percentage you've configured. Skipped triggers stay logged so you know exactly what was missed.",
                 "FAQ_Q_EU_DSA": "How are you DSA-ready?",
-                "FAQ_Q_MODELS": "Which models can I choose?",
+                "FAQ_Q_MODELS": "Which model do agents use?",
                 "FAQ_Q_BUDGET": "How do budget caps work?",
                 "FAQ_Q_REPLAY": "Can I test an agent before turning it on?",
                 "FAQ_Q_PROMPT": "Can I bring my own prompt and rules?",
@@ -221429,7 +221469,7 @@
                 "AI_ASSISTANT_INPUT_PLACEHOLDER": "Talk to the agent...",
                 "AI_ASSISTANT_SENDING": "Thinking...",
                 "AI_ASSISTANT_CLOSE_LABEL": "Close assistant",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_DISABLE_YES": "Hide permanently",
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
                 "AI_ASSISTANT_DISABLE_PROMPT_BODY": "If you choose to hide it, the assistant will not appear again on this browser until you clear your storage.",
@@ -222925,7 +222965,8 @@
                 "LLM_MODEL_GPT_OSS": "gpt-oss-120b (DeepInfra)",
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -224967,7 +225008,7 @@
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_CTA_GITHUB": "View on GitHub",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
@@ -226704,7 +226745,8 @@
                 "RUN_TABLE_NO_ACTIONS": "No actions",
                 "RUN_TABLE_AVATAR_ALT": "Commenter avatar",
                 "RUN_TABLE_UNKNOWN_USER": "Unknown user",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "block-confirm": {
                 "BLOCK_CONFIRM_MESSAGE": "Are you sure you want to block this user?",
@@ -226931,8 +226973,8 @@
                 "S7_BULLET_MODELS": "Model choice per agent. Swap between cost-optimized and quality-optimized without rewriting prompts.",
                 "CUSTOMERS_BUTTON_LOGGED_OUT": "Sign up free",
                 "CUSTOMERS_BUTTON_LOGGED_IN": "Open AI Agents",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
-                "FAQ_Q_MODELS": "Which models can I choose?",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
+                "FAQ_Q_MODELS": "Which model do agents use?",
                 "FAQ_Q_DRY_RUN": "How does dry-run mode work?",
                 "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
                 "FAQ_Q_BUDGET": "How do budget caps work?",
@@ -232330,7 +232372,7 @@
                 "AI_ASSISTANT_INPUT_PLACEHOLDER": "Talk to the agent...",
                 "AI_ASSISTANT_SEND": "Send",
                 "AI_ASSISTANT_SENDING": "Thinking...",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
                 "AI_ASSISTANT_DISABLE_YES": "Hide permanently",
                 "AI_ASSISTANT_DISABLE_PROMPT_BODY": "If you choose to hide it, the assistant will not appear again on this browser until you clear your storage.",
@@ -233826,7 +233868,8 @@
                 "LLM_MODEL_GLM": "GLM 5.2 (DeepInfra)",
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -235868,7 +235911,7 @@
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_CTA_GITHUB": "View on GitHub",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
@@ -237605,7 +237648,8 @@
                 "RUN_TABLE_AVATAR_ALT": "Commenter avatar",
                 "RUN_TABLE_UNKNOWN_USER": "Unknown user",
                 "RUN_TABLE_COMMENT_DELETED": "Comment deleted",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "block-confirm": {
                 "BLOCK": "Block",
@@ -237832,10 +237876,10 @@
                 "CUSTOMERS_BUTTON_LOGGED_IN": "Open AI Agents",
                 "CUSTOMERS_BUTTON_LOGGED_OUT": "Sign up free",
                 "FAQ_Q_DRY_RUN": "How does dry-run mode work?",
-                "FAQ_Q_MODELS": "Which models can I choose?",
+                "FAQ_Q_MODELS": "Which model do agents use?",
                 "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
                 "FAQ_Q_BUDGET": "How do budget caps work?",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_Q_EU_DSA": "How are you DSA-ready?",
                 "FAQ_Q_REPLAY": "Can I test an agent before turning it on?",
                 "FAQ_A_EU_DSA": "EU DSA Article 17 requires human review of user suspensions. In the EU region, the 'ban' tool is locked behind the approval queue and cannot be fully automated. It's a platform-level rule we enforce, not a setting you can disable. Every action is recorded with reasoning and reviewer for the audit trail.",
@@ -243232,7 +243276,7 @@
                 "AI_ASSISTANT_SENDING": "Thinking...",
                 "AI_ASSISTANT_INPUT_PLACEHOLDER": "Talk to the agent...",
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_DISABLE_NO": "Just minimize",
                 "AI_ASSISTANT_DISABLE_YES": "Hide permanently",
                 "AI_ASSISTANT_DISABLE_PROMPT_BODY": "If you choose to hide it, the assistant will not appear again on this browser until you clear your storage.",
@@ -244727,7 +244771,8 @@
                 "LLM_MODEL_GPT_OSS": "gpt-oss-120b (DeepInfra)",
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -246769,7 +246814,7 @@
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_CTA_GITHUB": "View on GitHub",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
@@ -248506,7 +248551,8 @@
                 "RUN_TABLE_NO_ACTIONS": "No actions",
                 "RUN_TABLE_AVATAR_ALT": "Commenter avatar",
                 "RUN_TABLE_COMMENT_DELETED": "Comment deleted",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "block-confirm": {
                 "BLOCK": "Block",
@@ -248735,8 +248781,8 @@
                 "FAQ_Q_DRY_RUN": "How does dry-run mode work?",
                 "CUSTOMERS_BUTTON_LOGGED_OUT": "Sign up free",
                 "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
-                "FAQ_Q_MODELS": "Which models can I choose?",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_Q_MODELS": "Which model do agents use?",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_Q_REPLAY": "Can I test an agent before turning it on?",
                 "FAQ_Q_EU_DSA": "How are you DSA-ready?",
                 "FAQ_Q_BUDGET": "How do budget caps work?",
@@ -254135,7 +254181,7 @@
                 "AI_ASSISTANT_DISABLE_YES": "Hide permanently",
                 "AI_ASSISTANT_DISABLE_PROMPT_BODY": "If you choose to hide it, the assistant will not appear again on this browser until you clear your storage.",
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_ERROR_UNAVAILABLE": "The assistant is not available right now.",
                 "AI_ASSISTANT_DISABLE_NO": "Just minimize",
                 "AI_ASSISTANT_ERROR_GENERIC": "Sorry, something went wrong. Please try again in a moment.",
@@ -255628,7 +255674,8 @@
                 "LLM_MODEL_GPT_OSS": "gpt-oss-120b (DeepInfra)",
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -257670,7 +257717,7 @@
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_CTA_GITHUB": "View on GitHub",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
@@ -259407,7 +259454,8 @@
                 "RUN_TABLE_UNKNOWN_USER": "Unknown user",
                 "RUN_TABLE_NO_COMMENT": "No comment",
                 "RUN_TABLE_AVATAR_ALT": "Commenter avatar",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "block-confirm": {
                 "BLOCK": "Block",
@@ -259638,8 +259686,8 @@
                 "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
                 "FAQ_Q_EU_DSA": "How are you DSA-ready?",
                 "FAQ_Q_BUDGET": "How do budget caps work?",
-                "FAQ_Q_MODELS": "Which models can I choose?",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_Q_MODELS": "Which model do agents use?",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_A_BUDGET": "Each agent has its own daily and monthly cap, and your account has a rollup. When an agent crosses its cap, it pauses; alerts go out to billing admins at every percentage you've configured. Skipped triggers stay logged so you know exactly what was missed.",
                 "FAQ_Q_REPLAY": "Can I test an agent before turning it on?",
                 "FAQ_A_REPLAY": "Yes. The replay feature runs an agent against your historical comments, up to 90 days back, and shows you matches, deltas, and disagreements vs the prior outcome. You see the cost estimate before starting and can set a hard cap that aborts the run if it overshoots.",
@@ -265014,7 +265062,7 @@
                 "AI_ASSISTANT_CLOSE_LABEL": "Close assistant",
                 "AI_ASSISTANT_EYEBROW": "AI Assistant",
                 "AI_ASSISTANT_SUBTITLE": "Describe what you want. I will adjust the form for you.",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
                 "AI_ASSISTANT_DISABLE_YES": "Hide permanently",
                 "AI_ASSISTANT_OPEN_LABEL": "Open assistant",
@@ -266511,7 +266559,8 @@
                 "LLM_MODEL_GLM": "GLM 5.2 (DeepInfra)",
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -268553,7 +268602,7 @@
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_CTA_GITHUB": "View on GitHub",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
@@ -270290,7 +270339,8 @@
                 "RUN_TABLE_COMMENT_DELETED": "Comment deleted",
                 "RUN_TABLE_MORE_ACTIONS": "+[count] more",
                 "RUN_TABLE_AVATAR_ALT": "Commenter avatar",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "block-confirm": {
                 "UNBLOCK_CONFIRM_MESSAGE": "Are you sure you want to unblock this user?",
@@ -270453,11 +270503,11 @@
                 "CUSTOMERS_SUBTEXT": "AI agents are part of the FastComments platform. Sign up free, switch any agent to dry-run, watch what it would do, then go live.",
                 "FAQ_Q_DRY_RUN": "How does dry-run mode work?",
                 "CUSTOMERS_BUTTON_LOGGED_OUT": "Sign up free",
-                "FAQ_Q_MODELS": "Which models can I choose?",
+                "FAQ_Q_MODELS": "Which model do agents use?",
                 "FAQ_Q_BUDGET": "How do budget caps work?",
                 "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
                 "FAQ_Q_EU_DSA": "How are you DSA-ready?",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_Q_REPLAY": "Can I test an agent before turning it on?",
                 "FAQ_Q_PROMPT": "Can I bring my own prompt and rules?",
                 "FAQ_A_BUDGET": "Each agent has its own daily and monthly cap, and your account has a rollup. When an agent crosses its cap, it pauses; alerts go out to billing admins at every percentage you've configured. Skipped triggers stay logged so you know exactly what was missed.",
@@ -275915,7 +275965,7 @@
                 "AI_ASSISTANT_CLOSE_LABEL": "Close assistant",
                 "AI_ASSISTANT_SENDING": "Thinking...",
                 "AI_ASSISTANT_SEND": "Send",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_DISABLE_YES": "Hide permanently",
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
                 "AI_ASSISTANT_DISABLE_PROMPT_BODY": "If you choose to hide it, the assistant will not appear again on this browser until you clear your storage.",
@@ -277411,7 +277461,8 @@
                 "LLM_MODEL_GLM": "GLM 5.2 (DeepInfra)",
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -279453,7 +279504,7 @@
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_CTA_GITHUB": "View on GitHub",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
@@ -281190,7 +281241,8 @@
                 "RUN_TABLE_UNKNOWN_USER": "Unknown user",
                 "RUN_TABLE_AVATAR_ALT": "Commenter avatar",
                 "RUN_TABLE_COMMENT_DELETED": "Comment deleted",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "block-confirm": {
                 "BLOCK": "Block",
@@ -281418,8 +281470,8 @@
                 "S7_BULLET_RETRIES": "Failed runs retry with bounded attempts before being marked errored. Never lost.",
                 "CUSTOMERS_SUBTEXT": "AI agents are part of the FastComments platform. Sign up free, switch any agent to dry-run, watch what it would do, then go live.",
                 "FAQ_Q_DRY_RUN": "How does dry-run mode work?",
-                "FAQ_Q_MODELS": "Which models can I choose?",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_Q_MODELS": "Which model do agents use?",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_A_BUDGET": "Each agent has its own daily and monthly cap, and your account has a rollup. When an agent crosses its cap, it pauses; alerts go out to billing admins at every percentage you've configured. Skipped triggers stay logged so you know exactly what was missed.",
                 "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
                 "FAQ_Q_EU_DSA": "How are you DSA-ready?",
@@ -285337,10 +285389,10 @@
                 "CUSTOMERS_BUTTON_LOGGED_IN": "Open AI Agents",
                 "S7_BULLET_MODELS": "Model choice per agent. Swap between cost-optimized and quality-optimized without rewriting prompts.",
                 "FAQ_Q_DRY_RUN": "How does dry-run mode work?",
-                "FAQ_Q_MODELS": "Which models can I choose?",
+                "FAQ_Q_MODELS": "Which model do agents use?",
                 "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
                 "FAQ_Q_BUDGET": "How do budget caps work?",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_A_BUDGET": "Each agent has its own daily and monthly cap, and your account has a rollup. When an agent crosses its cap, it pauses; alerts go out to billing admins at every percentage you've configured. Skipped triggers stay logged so you know exactly what was missed.",
                 "FAQ_Q_REPLAY": "Can I test an agent before turning it on?",
                 "FAQ_Q_EU_DSA": "How are you DSA-ready?",
@@ -287666,7 +287718,7 @@
                 "HERO_CTA_FREE_TRIAL": "Start Free Trial",
                 "HERO_TITLE": "Comments & Collaboration for Moodle LMS",
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "META_DESCRIPTION": "Add live threaded comments and collaborative chat to your Moodle LMS with FastComments. GDPR compliant, EU CDN. Free trial.",
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "HERO_CTA_GITHUB": "View on GitHub",
@@ -288409,7 +288461,8 @@
                 "REPLAY_ERROR_BILLING_INVALID": "Billing information is invalid. Update payment details to run replays.",
                 "REPLAY_ERROR_PACKAGE_NO_AGENTS": "Your current plan does not include AI agents. Upgrade to enable replays.",
                 "REPLAY_ERROR_UNKNOWN": "The replay failed unexpectedly. See details below.",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-analytics": {
                 "HEADING_ANALYTICS": "Analytics",
@@ -289482,7 +289535,7 @@
                 "AI_ASSISTANT_INPUT_PLACEHOLDER": "Talk to the agent...",
                 "AI_ASSISTANT_SEND": "Send",
                 "AI_ASSISTANT_SENDING": "Thinking...",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
                 "AI_ASSISTANT_DISABLE_YES": "Hide permanently",
                 "AI_ASSISTANT_DISABLE_NO": "Just minimize",
@@ -291099,7 +291152,8 @@
                 "COPY_TO_SUB_TENANTS_DESCRIPTION": "Checking this will copy the settings to all sub tenants.",
                 "SPAM_PROFANITY_BLOG_LINK": "Read more about FastComments Spam and Profanity filtering <a href=\"https://blog.fastcomments.com/(1-28-2020)-how-to-prevent-spam-in-your-comments.html\" target=\"_blank\">here</a>.",
                 "COPY_TO_SUB_TENANTS_LABEL": "Copy to Sub Tenants",
-                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines."
+                "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -296961,12 +297015,12 @@
                 "CUSTOMERS_SUBTEXT": "AI agents are part of the FastComments platform. Sign up free, switch any agent to dry-run, watch what it would do, then go live.",
                 "CUSTOMERS_BUTTON_LOGGED_IN": "Open AI Agents",
                 "FAQ_Q_DRY_RUN": "How does dry-run mode work?",
-                "FAQ_Q_MODELS": "Which models can I choose?",
+                "FAQ_Q_MODELS": "Which model do agents use?",
                 "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
                 "FAQ_Q_EU_DSA": "How are you DSA-ready?",
                 "FAQ_Q_REPLAY": "Can I test an agent before turning it on?",
                 "FAQ_Q_BUDGET": "How do budget caps work?",
-                "FAQ_A_MODELS": "Today, GLM 5.2 (smarter, slightly slower) and GPT-OSS 120B (faster). Both are hosted by providers that don't train on your data. We add new models as the price-performance frontier moves.",
+                "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
                 "FAQ_A_BUDGET": "Each agent has its own daily and monthly cap, and your account has a rollup. When an agent crosses its cap, it pauses; alerts go out to billing admins at every percentage you've configured. Skipped triggers stay logged so you know exactly what was missed.",
                 "FAQ_A_EU_DSA": "EU DSA Article 17 requires human review of user suspensions. In the EU region, the 'ban' tool is locked behind the approval queue and cannot be fully automated. It's a platform-level rule we enforce, not a setting you can disable. Every action is recorded with reasoning and reviewer for the audit trail.",
                 "FAQ_A_REPLAY": "Yes. The replay feature runs an agent against your historical comments, up to 90 days back, and shows you matches, deltas, and disagreements vs the prior outcome. You see the cost estimate before starting and can set a hard cap that aborts the run if it overshoots.",
@@ -299518,7 +299572,7 @@
                 "HERO_BADGE": "Moodle 4.1+ Plugin",
                 "HEAD_KEYWORDS": "moodle comments plugin, moodle commenting system, moodle discussion plugin, fastcomments moodle, moodle lms comments, moodle course comments, moodle sso comments",
                 "META_DESCRIPTION": "Add live threaded comments and collaborative chat to your Moodle LMS with FastComments. GDPR compliant, EU CDN. Free trial.",
-                "HERO_DESCRIPTION": "Add threaded discussions, real-time collaborative chat, and automatic SSO to every Moodle course and page. Rich text, notifications, GDPR compliance - all in one lightweight plugin.",
+                "HERO_DESCRIPTION": "Add threaded discussions and real-time collaborative chat to courses and pages. Rich text, notifications, GDPR compliance included.",
                 "STYLES_TITLE": "Three Ways to Engage Your Learners",
                 "STYLES_SUBTITLE": "FastComments brings flexible commenting styles to Moodle - choose what fits each course.",
                 "STYLE_2_TITLE": "Real-Time Collaborative Chat",
@@ -300283,7 +300337,8 @@
                 "REPLAY_ERROR_BILLING_INVALID": "Billing information is invalid. Update payment details to run replays.",
                 "REPLAY_ERROR_TENANT_NOT_FOUND": "The site backing this replay could not be found.",
                 "REPLAY_ERROR_PACKAGE_NO_AGENTS": "Your current plan does not include AI agents. Upgrade to enable replays.",
-                "REPLAY_ERROR_UNKNOWN": "The replay failed unexpectedly. See details below."
+                "REPLAY_ERROR_UNKNOWN": "The replay failed unexpectedly. See details below.",
+                "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-analytics": {
                 "HEADING_ANALYTICS": "Analytics",
@@ -301402,7 +301457,7 @@
                 "AI_ASSISTANT_INPUT_PLACEHOLDER": "Talk to the agent...",
                 "AI_ASSISTANT_CLOSE_LABEL": "Close assistant",
                 "AI_ASSISTANT_DISABLE_PROMPT_TITLE": "Hide the assistant on this device?",
-                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra, and we will not train on your data.",
+                "AI_ASSISTANT_GREETING": "Hi. Tell me what you want to change about this widget and I'll update the page. I can change settings and the widget appearance. Ask me about a setting if you are not sure what it does. Chat is sent to our AI provider, DeepInfra. Neither we nor DeepInfra will train AI models on your data.",
                 "AI_ASSISTANT_DISABLE_YES": "Hide permanently",
                 "AI_ASSISTANT_DISABLE_PROMPT_BODY": "If you choose to hide it, the assistant will not appear again on this browser until you clear your storage.",
                 "AI_ASSISTANT_ERROR_UNAVAILABLE": "The assistant is not available right now.",
@@ -303024,7 +303079,8 @@
                 "SAVE_BUTTON": "Save",
                 "SPAM_PROFANITY_BLOG_LINK": "Read more about FastComments Spam and Profanity filtering <a href=\"https://blog.fastcomments.com/(1-28-2020)-how-to-prevent-spam-in-your-comments.html\" target=\"_blank\">here</a>.",
                 "COPY_TO_SUB_TENANTS_DESCRIPTION": "Checking this will copy the settings to all sub tenants.",
-                "AUTO_REMOVE_UNVERIFIED_LABEL": "Automatically Remove Unverified Comments"
+                "AUTO_REMOVE_UNVERIFIED_LABEL": "Automatically Remove Unverified Comments",
+                "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)"
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",

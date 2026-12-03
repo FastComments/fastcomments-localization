@@ -228,7 +228,7 @@
         "my-account-moderate-comments-moderator-edit": 18,
         "my-account-moderate-comments-moderator-select-tenant": 7,
         "my-account-moderate-comments-moderators": 29,
-        "my-account-moderate-comments-settings": 65,
+        "my-account-moderate-comments-settings": 66,
         "my-account-moderate-comments-settings-update-failure": 5,
         "my-account-moderate-comments-settings-update-success": 4,
         "my-account-moderate-comments-thread": 4,
@@ -383,7 +383,7 @@
         "my-account-ai-agent-templates": 30,
         "my-account-ai-agent-webhooks": 62,
         "my-account-ai-agent-webhooks-logs": 19,
-        "my-account-ai-agents": 464,
+        "my-account-ai-agents": 465,
         "block-confirm": 4,
         "feed-ui": 51,
         "agent-notification": 2,
@@ -6473,7 +6473,8 @@
         "t62": "LLM_MODEL_GLM",
         "t63": "REPEAT_COMMENT_MIN_LENGTH_LABEL",
         "t64": "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION",
-        "t65": "HUMAN_MODERATION_NOTE"
+        "t65": "HUMAN_MODERATION_NOTE",
+        "t66": "LLM_MODEL_GLM_LATEST"
     },
     "my-account-moderate-comments-settings-update-failure": {
         "t1": "PAGE_TITLE",
@@ -11358,7 +11359,8 @@
         "t461": "REPLAY_CAPPED_AT_LIMIT_F",
         "t462": "REPLAY_CAPPED_AT_LIMIT_M",
         "t463": "REPLAY_ERRORS_BANNER_M",
-        "t464": "HUMAN_MODERATION_NOTE"
+        "t464": "HUMAN_MODERATION_NOTE",
+        "t465": "MODEL_OPTION_GLM_LATEST"
     },
     "block-confirm": {
         "t1": "BLOCK_CONFIRM_MESSAGE",
