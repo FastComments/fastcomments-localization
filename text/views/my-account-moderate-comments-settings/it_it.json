@@ -56,9 +56,8 @@
     "LLM_CONTEXT_DESCRIPTION": "Fornisci ulteriori informazioni contestuali per aiutare il sistema LLM a prendere decisioni più efficaci in materia di rilevamento dello spam per il tuo sito.",
     "LLM_CONTEXT_LABEL": "Contesto aggiuntivo del LLM (facoltativo)",
     "TRY_AI_AGENTS_MESSAGE": "Prova a utilizzare gli <a href=\"/auth/my-account/ai-agents\">agenti AI</a> per la moderazione, che possono offrire un'esperienza migliore.",
-    "LLM_MODEL_GPT_OSS": "gpt-oss-120b (DeepInfra)",
-    "LLM_MODEL_GLM": "GLM 5.2 (DeepInfra)",
     "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Lunghezza minima per il controllo dei commenti ripetuti",
     "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "I commenti più corti di questo numero di caratteri non vengono controllati per individuare eventuali ripetizioni. Lascia 0 per controllare ogni commento (consigliato, in quanto intercetta lo spam, come la ripetizione di singoli caratteri). Aumenta questo valore (ad esempio a 10) se organizzi webinar o sessioni di domande e risposte in cui sono previsti commenti brevi e ripetuti come \"sì\" o \"no\".",
-    "HUMAN_MODERATION_NOTE": "Hai bisogno di persone sulla coda? FastComments offre anche i <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Servizi di moderazione umana</a>: i nostri moderatori lavorano a fianco dei tuoi agenti IA seguendo le tue linee guida."
+    "HUMAN_MODERATION_NOTE": "Hai bisogno di persone sulla coda? FastComments offre anche i <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Servizi di moderazione umana</a>: i nostri moderatori lavorano a fianco dei tuoi agenti IA seguendo le tue linee guida.",
+    "LLM_MODEL_GLM_LATEST": "z.ai GLM (ultima versione)"
 }

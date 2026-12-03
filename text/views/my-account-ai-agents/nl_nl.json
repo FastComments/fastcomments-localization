@@ -80,8 +80,6 @@
     "STATUS_OPTION_ENABLED_HINT": "De agent onderneemt daadwerkelijk actie naar aanleiding van reacties en gebruikers.",
     "STATUS_OPTION_DRY_RUN_HINT": "De agent wordt uitgevoerd en registreert wat hij zou doen, maar onderneemt geen daadwerkelijke actie. Gebruik dit om de prompt aan te passen voordat je live gaat.",
     "MODEL_LABEL": "LLM-model",
-    "MODEL_HINT": "Kies het model dat deze agent moet gebruiken.",
-    "MODEL_OPTION_GPT_OSS": "GPT-OSS 120B Turbo (DeepInfra) - Sneller",
     "BUDGET_HINT": "Bepaalt de limiet voor het bedrag dat deze agent kan uitgeven voordat hij stopt met het verzenden van opdrachten. Weergegeven in de valuta van je account.",
     "DAILY_BUDGET_HINT": "Laat dit veld leeg als er geen dagelijkse limiet is. De agent pauzeert tot middernacht UTC zodra deze limiet is bereikt.",
     "MONTHLY_BUDGET_LABEL": "Maandelijks budget",
@@ -437,7 +435,6 @@
     "ACTION_SHOW_RELATED_COMMENT": "Gerelateerde reactie weergeven",
     "TOOL_GET_LOCKED_COMMENTS": "Toon vergrendelde reacties op de huidige pagina",
     "TOOL_GET_PINNED_COMMENTS": "Vastgezette reacties op de huidige pagina weergeven",
-    "MODEL_OPTION_GLM_5_2": "GLM 5.2 (DeepInfra) - Slimmer, maar iets trager",
     "RUN_TABLE_TRIGGER": "Trigger",
     "RUN_TABLE_USER": "Gebruiker",
     "RUN_TABLE_COMMENT": "Reactie",
@@ -449,5 +446,6 @@
     "RUN_TABLE_UNKNOWN_USER": "Onbekende gebruiker",
     "RUN_TABLE_AVATAR_ALT": "Avatar van de reageerder",
     "RUN_TABLE_COMMENT_DELETED": "Reactie verwijderd",
-    "HUMAN_MODERATION_NOTE": "Heb je mensen nodig die de wachtrij beheren? FastComments biedt ook <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">menselijke moderatiediensten</a> aan: onze moderators werken samen met je AI-agenten volgens jouw richtlijnen."
+    "HUMAN_MODERATION_NOTE": "Heb je mensen nodig die de wachtrij beheren? FastComments biedt ook <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">menselijke moderatiediensten</a> aan: onze moderators werken samen met je AI-agenten volgens jouw richtlijnen.",
+    "MODEL_OPTION_GLM_LATEST": "z.ai GLM (nieuwste versie)"
 }

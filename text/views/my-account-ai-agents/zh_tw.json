@@ -81,9 +81,7 @@
     "BUDGET_HEADING": "預算",
     "MODEL_LABEL": "LLM模型",
     "DAILY_BUDGET_LABEL": "每日預算",
-    "MODEL_HINT": "選擇該代理人應使用的模型。",
     "MONTHLY_BUDGET_LABEL": "每月預算",
-    "MODEL_OPTION_GPT_OSS": "GPT-OSS 120B Turbo（DeepInfra）- 更快",
     "BUDGET_HINT": "設定此代理人的消費上限，超過上限後代理人將停止派單。顯示金額以您的帳戶貨幣為準。",
     "PROMPT_HEADING": "性格",
     "DAILY_BUDGET_HINT": "留空表示無每日上限。代理會在達到世界協調時 (UTC) 午夜後暫停運行。",
@@ -433,7 +431,6 @@
     "ACTION_HIDE_RELATED_COMMENT": "隱藏相關評論",
     "TOOL_GET_PINNED_COMMENTS": "列出目前頁面上的置頂評論",
     "TOOL_GET_LOCKED_COMMENTS": "列出目前頁面上的已鎖定評論",
-    "MODEL_OPTION_GLM_5_2": "GLM 5.2（DeepInfra）－更智能，但速度稍慢",
     "RUN_TABLE_TRIGGER": "觸發器",
     "RUN_TABLE_USER": "使用者",
     "RUN_TABLE_COMMENT": "評論",
@@ -445,5 +442,6 @@
     "RUN_TABLE_MORE_ACTIONS": "+[count] 項",
     "RUN_TABLE_NO_ACTIONS": "無任何操作",
     "RUN_TABLE_AVATAR_ALT": "評論者頭像",
-    "HUMAN_MODERATION_NOTE": "需要人工審核嗎？FastComments 也提供<a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">人工審核服務</a>：我們的版主將依照您的準則與您的 AI 代理協同運作。"
+    "HUMAN_MODERATION_NOTE": "需要人工審核嗎？FastComments 也提供<a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">人工審核服務</a>：我們的版主將依照您的準則與您的 AI 代理協同運作。",
+    "MODEL_OPTION_GLM_LATEST": "z.ai GLM（最新版）"
 }

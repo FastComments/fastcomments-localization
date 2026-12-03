@@ -78,9 +78,7 @@
     "MODEL_HEADING": "דגם",
     "STATUS_OPTION_ENABLED_HINT": "הסוכן מבצע פעולות אמיתיות על תגובות ומשתמשים.",
     "STATUS_OPTION_DRY_RUN_HINT": "הסוכן רץ ורושם את מה שהיה עושה, אך לא מבצע פעולה ממשית. השתמש בזה כדי לכוונן את ההנחיה לפני שהיא עולה לאוויר.",
-    "MODEL_HINT": "בחר את המודל שהסוכן הזה צריך להשתמש בו.",
     "MODEL_LABEL": "מודל LLM",
-    "MODEL_OPTION_GPT_OSS": "GPT-OSS 120B טורבו (DeepInfra) - מהיר יותר",
     "BUDGET_HEADING": "תקציב",
     "BUDGET_HINT": "מגבלה של הסכום שהסוכן הזה יכול להוציא לפני שהוא מפסיק לשלוח. מוצג במטבע החשבון שלך.",
     "DAILY_BUDGET_LABEL": "תקציב יומי",
@@ -437,7 +435,6 @@
     "ACTION_SHOW_RELATED_COMMENT": "הצג תגובה קשורה",
     "TOOL_GET_LOCKED_COMMENTS": "רשימת תגובות נעולות בדף הנוכחי",
     "TOOL_GET_PINNED_COMMENTS": "רשימת תגובות מוצמדות בדף הנוכחי",
-    "MODEL_OPTION_GLM_5_2": "GLM 5.2 (DeepInfra) - חכם יותר, קצת יותר איטי",
     "RUN_TABLE_TRIGGER": "טריגר",
     "RUN_TABLE_USER": "משתמש",
     "TRIGGER_REPLAY": "ריצת ניסיון משחזרת תגובה קודמת",
@@ -449,5 +446,6 @@
     "RUN_TABLE_NO_ACTIONS": "אין פעולות",
     "RUN_TABLE_AVATAR_ALT": "אווטאר של מגיב",
     "RUN_TABLE_UNKNOWN_USER": "משתמש לא ידוע",
-    "HUMAN_MODERATION_NOTE": "צריכים אנשים על התור? FastComments מציעה גם <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">שירותי מודרציה אנושית</a>: המודרטורים שלנו עובדים לצד סוכני הבינה המלאכותית שלכם, לפי ההנחיות שלכם."
+    "HUMAN_MODERATION_NOTE": "צריכים אנשים על התור? FastComments מציעה גם <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">שירותי מודרציה אנושית</a>: המודרטורים שלנו עובדים לצד סוכני הבינה המלאכותית שלכם, לפי ההנחיות שלכם.",
+    "MODEL_OPTION_GLM_LATEST": "z.ai GLM (העדכני ביותר)"
 }

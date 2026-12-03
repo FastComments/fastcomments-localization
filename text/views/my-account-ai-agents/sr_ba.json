@@ -80,8 +80,6 @@
     "MODEL_LABEL": "LLM модел",
     "BUDGET_HEADING": "Буџет",
     "STATUS_OPTION_ENABLED_HINT": "Агент предузима стварне акције на основу коментара и корисника.",
-    "MODEL_HINT": "Изаберите модел који овај агент треба да користи.",
-    "MODEL_OPTION_GPT_OSS": "GPT-OSS 120B Turbo (DeepInfra) - Бржи",
     "BUDGET_HINT": "Ограничава колико овај агент може да потроши пре него што престане са отпремом. Приказано је у валути вашег налога.",
     "DAILY_BUDGET_HINT": "Оставите празно ако нема дневног ограничења. Агент паузира до поноћи UTC када се достигне.",
     "MONTHLY_BUDGET_LABEL": "Месечни буџет",
@@ -436,7 +434,6 @@
     "ACTION_HIDE_RELATED_COMMENT": "Сакриј повезани коментар",
     "TOOL_GET_PINNED_COMMENTS": "Листа закачених коментара на тренутној страници",
     "TOOL_GET_LOCKED_COMMENTS": "Прикажи закључане коментаре на тренутној страници",
-    "MODEL_OPTION_GLM_5_2": "GLM 5.2 (DeepInfra) - Паметнији, мало спорији",
     "RUN_TABLE_USER": "Корисник",
     "RUN_TABLE_TRIGGER": "Окидач",
     "TRIGGER_REPLAY": "Пробно покретање понавља претходни коментар",
@@ -448,5 +445,6 @@
     "RUN_TABLE_NO_ACTIONS": "Нема акција",
     "RUN_TABLE_AVATAR_ALT": "Аватар коментатора",
     "RUN_TABLE_UNKNOWN_USER": "Непознати корисник",
-    "HUMAN_MODERATION_NOTE": "Потребни су вам људи за ред чекања? FastComments такође нуди <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Услуге људске модерације</a>: наши модератори раде заједно са вашим AI агентима према вашим смерницама."
+    "HUMAN_MODERATION_NOTE": "Потребни су вам људи за ред чекања? FastComments такође нуди <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Услуге људске модерације</a>: наши модератори раде заједно са вашим AI агентима према вашим смерницама.",
+    "MODEL_OPTION_GLM_LATEST": "z.ai GLM (најновији)"
 }

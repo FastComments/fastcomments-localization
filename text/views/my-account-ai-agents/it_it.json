@@ -76,11 +76,9 @@
     "STATUS_OPTION_DISABLED_HINT": "L'agente è spento e non verrà eseguito.",
     "MODEL_HEADING": "Modello",
     "STATUS_OPTION_DRY_RUN_HINT": "L'agente viene eseguito e registra le sue azioni, ma non intraprende alcuna azione reale. Utilizzalo per configurare il prompt prima di andare in produzione.",
-    "MODEL_HINT": "Seleziona il modello che questo agente dovrebbe utilizzare.",
     "STATUS_OPTION_ENABLED_HINT": "L'agente interviene concretamente sui commenti e sugli utenti.",
     "MODEL_LABEL": "Modello LLM",
     "STATUS_OPTION_DRY_RUN": "Prova generale (solo osservazione)",
-    "MODEL_OPTION_GPT_OSS": "GPT-OSS 120B Turbo (DeepInfra) - Più veloce",
     "BUDGET_HEADING": "Budget",
     "MONTHLY_BUDGET_LABEL": "Budget mensile",
     "PROMPT_HEADING": "Personalità",
@@ -437,7 +435,6 @@
     "ACTION_SHOW_RELATED_COMMENT": "Mostra il commento correlato",
     "TOOL_GET_PINNED_COMMENTS": "Elenco dei commenti fissati sulla pagina corrente",
     "TOOL_GET_LOCKED_COMMENTS": "Elenco dei commenti chiusi sulla pagina corrente",
-    "MODEL_OPTION_GLM_5_2": "GLM 5.2 (DeepInfra) - Più intelligente, un po' più lento",
     "RUN_TABLE_TRIGGER": "Trigger",
     "RUN_TABLE_USER": "Utente",
     "TRIGGER_REPLAY": "Una prova riproduce un commento precedente",
@@ -449,5 +446,6 @@
     "RUN_TABLE_UNKNOWN_USER": "Utente sconosciuto",
     "RUN_TABLE_COMMENT_DELETED": "Commento eliminato",
     "RUN_TABLE_AVATAR_ALT": "Avatar del commentatore",
-    "HUMAN_MODERATION_NOTE": "Hai bisogno di persone sulla coda? FastComments offre anche i <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Servizi di moderazione umana</a>: i nostri moderatori lavorano a fianco dei tuoi agenti IA seguendo le tue linee guida."
+    "HUMAN_MODERATION_NOTE": "Hai bisogno di persone sulla coda? FastComments offre anche i <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Servizi di moderazione umana</a>: i nostri moderatori lavorano a fianco dei tuoi agenti IA seguendo le tue linee guida.",
+    "MODEL_OPTION_GLM_LATEST": "z.ai GLM (ultima versione)"
 }

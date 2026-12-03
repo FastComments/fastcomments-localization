@@ -92,9 +92,6 @@
     "MODEL_HEADING": "النموذج",
     "BUDGET_HEADING": "الميزانية",
     "STATUS_OPTION_ENABLED_HINT": "يتخذ الوكيل إجراءات فعلية على التعليقات والمستخدمين.",
-    "MODEL_HINT": "اختر النموذج الذي يجب أن يستخدمه هذا الوكيل.",
-    "MODEL_OPTION_GLM_5_2": "GLM 5.2 (DeepInfra) - أذكى، وأبطأ قليلًا",
-    "MODEL_OPTION_GPT_OSS": "GPT-OSS 120B Turbo (DeepInfra) - أسرع",
     "MODEL_LABEL": "نموذج LLM",
     "BUDGET_HINT": "يحدد الحد الأقصى لما يمكن لهذا الوكيل إنفاقه قبل أن يتوقف عن العمل. يُعرض المبلغ بعملة حسابك.",
     "MAX_TOKENS_LABEL": "الحد الأقصى للرموز (tokens) لكل تشغيل",
@@ -451,5 +448,6 @@
     "REPLAY_ERROR_BILLING_INVALID": "بيانات الفوترة غير صالحة. حدّث بيانات الدفع لإجراء عمليات التشغيل الاختباري.",
     "REPLAY_ERROR_PACKAGE_NO_AGENTS": "لا تتضمن باقتك الحالية وكلاء الذكاء الاصطناعي. قم بالترقية لتفعيل التشغيل الاختباري.",
     "REPLAY_ERROR_UNKNOWN": "فشل التشغيل الاختباري بشكل غير متوقع. راجع التفاصيل أدناه.",
-    "HUMAN_MODERATION_NOTE": "هل تحتاج إلى مشرفين بشريين لقائمة الانتظار؟ تقدم FastComments أيضًا <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">خدمات الإشراف البشري</a>: يعمل مشرفونا جنبًا إلى جنب مع وكلاء الذكاء الاصطناعي الخاصين بك وفقًا لإرشاداتك."
+    "HUMAN_MODERATION_NOTE": "هل تحتاج إلى مشرفين بشريين لقائمة الانتظار؟ تقدم FastComments أيضًا <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">خدمات الإشراف البشري</a>: يعمل مشرفونا جنبًا إلى جنب مع وكلاء الذكاء الاصطناعي الخاصين بك وفقًا لإرشاداتك.",
+    "MODEL_OPTION_GLM_LATEST": "z.ai GLM (الأحدث)"
 }

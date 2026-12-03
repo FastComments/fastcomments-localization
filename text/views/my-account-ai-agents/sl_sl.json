@@ -80,8 +80,6 @@
     "MODEL_LABEL": "Model LLM",
     "MODEL_HEADING": "Model",
     "BUDGET_HEADING": "Proračun",
-    "MODEL_HINT": "Izberite model, ki ga naj ta agent uporabi.",
-    "MODEL_OPTION_GPT_OSS": "GPT-OSS 120B Turbo (DeepInfra) - Hitrejši",
     "DAILY_BUDGET_HINT": "Pustite prazno, če ni dnevne omejitve. Agent se ustavi do polnoči UTC, ko je dosežena.",
     "DAILY_BUDGET_LABEL": "Dnevni proračun",
     "BUDGET_HINT": "Omejuje, koliko lahko ta agent porabi, preden preneha z odpošiljanjem. Prikazano v valuti vašega računa.",
@@ -440,7 +438,6 @@
     "ACTION_HIDE_RELATED_COMMENT": "Skrij povezan komentar",
     "TOOL_GET_PINNED_COMMENTS": "Prikaži pripete komentarje na trenutni strani",
     "TOOL_GET_LOCKED_COMMENTS": "Prikaži zaklenjene komentarje na trenutni strani",
-    "MODEL_OPTION_GLM_5_2": "GLM 5.2 (DeepInfra) - Pametnejši, nekoliko počasnejši",
     "TRIGGER_REPLAY": "Testni zagon ponovi pretekli komentar",
     "RUN_TABLE_USER": "Uporabnik",
     "RUN_TABLE_COMMENT": "Komentar",
@@ -452,5 +449,6 @@
     "RUN_TABLE_UNKNOWN_USER": "Neznan uporabnik",
     "RUN_TABLE_NO_COMMENT": "Ni komentarja",
     "RUN_TABLE_AVATAR_ALT": "Avatar komentatorja",
-    "HUMAN_MODERATION_NOTE": "Potrebujete ljudi za čakalno vrsto? FastComments ponuja tudi <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Storitve človeškega moderiranja</a>: naši moderatorji delajo skupaj z vašimi agenti umetne inteligence v skladu z vašimi smernicami."
+    "HUMAN_MODERATION_NOTE": "Potrebujete ljudi za čakalno vrsto? FastComments ponuja tudi <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Storitve človeškega moderiranja</a>: naši moderatorji delajo skupaj z vašimi agenti umetne inteligence v skladu z vašimi smernicami.",
+    "MODEL_OPTION_GLM_LATEST": "z.ai GLM (najnovejši)"
 }

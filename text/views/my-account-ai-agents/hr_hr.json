@@ -78,8 +78,6 @@
     "STATUS_OPTION_DRY_RUN": "Probni rad (samo promatranje)",
     "STATUS_OPTION_ENABLED_HINT": "Agent poduzima stvarne radnje na temelju komentara i korisnika.",
     "STATUS_OPTION_DRY_RUN_HINT": "Agent se pokreće i bilježi što bi učinio, ali ne poduzima nikakvu stvarnu akciju. Koristite ovo za podešavanje upita prije objavljivanja.",
-    "MODEL_OPTION_GPT_OSS": "GPT-OSS 120B Turbo (DeepInfra) - Brži",
-    "MODEL_HINT": "Odaberite model koji ovaj agent treba koristiti.",
     "MODEL_LABEL": "LLM model",
     "BUDGET_HEADING": "Proračun",
     "DAILY_BUDGET_LABEL": "Dnevni proračun",
@@ -436,7 +434,6 @@
     "ACTION_HIDE_RELATED_COMMENT": "Sakrij povezani komentar",
     "TOOL_GET_PINNED_COMMENTS": "Popis prikvačenih komentara na trenutnoj stranici",
     "TOOL_GET_LOCKED_COMMENTS": "Popis zaključanih komentara na trenutnoj stranici",
-    "MODEL_OPTION_GLM_5_2": "GLM 5.2 (DeepInfra) - Pametniji, malo sporiji",
     "RUN_TABLE_TRIGGER": "Okidač",
     "RUN_TABLE_USER": "Korisnik",
     "TRIGGER_REPLAY": "Probno pokretanje ponavlja prošli komentar",
@@ -448,5 +445,6 @@
     "RUN_TABLE_UNKNOWN_USER": "Nepoznati korisnik",
     "RUN_TABLE_COMMENT_DELETED": "Komentar izbrisan",
     "RUN_TABLE_AVATAR_ALT": "Avatar komentatora",
-    "HUMAN_MODERATION_NOTE": "Trebate ljude za red čekanja? FastComments također nudi <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Usluge ljudske moderacije</a>: naši moderatori rade uz vaše AI agente prema vašim smjernicama."
+    "HUMAN_MODERATION_NOTE": "Trebate ljude za red čekanja? FastComments također nudi <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Usluge ljudske moderacije</a>: naši moderatori rade uz vaše AI agente prema vašim smjernicama.",
+    "MODEL_OPTION_GLM_LATEST": "z.ai GLM (najnoviji)"
 }

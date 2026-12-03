@@ -78,11 +78,9 @@
     "STATUS_OPTION_DRY_RUN": "试运行（仅供观察）",
     "STATUS_OPTION_ENABLED_HINT": "该代理会对评论和用户采取实际行动。",
     "MODEL_HEADING": "模型",
-    "MODEL_HINT": "选择该代理应使用的模型。",
     "MODEL_LABEL": "LLM模型",
     "BUDGET_HEADING": "预算",
     "DAILY_BUDGET_LABEL": "每日预算",
-    "MODEL_OPTION_GPT_OSS": "GPT-OSS 120B Turbo（DeepInfra）- 更快",
     "DAILY_BUDGET_HINT": "留空表示无每日上限。代理会在达到世界协调时 (UTC) 午夜后暂停运行。",
     "BUDGET_HINT": "设置此代理的消费上限，超过上限后代理将停止派单。显示金额以您的账户货币为准。",
     "MONTHLY_BUDGET_LABEL": "每月预算",
@@ -433,7 +431,6 @@
     "ACTION_HIDE_RELATED_COMMENT": "隐藏相关评论",
     "TOOL_GET_LOCKED_COMMENTS": "列出当前页面上的已锁定评论",
     "TOOL_GET_PINNED_COMMENTS": "列出当前页面上的置顶评论",
-    "MODEL_OPTION_GLM_5_2": "GLM 5.2（DeepInfra），更智能，但速度稍慢",
     "RUN_TABLE_TRIGGER": "触发器",
     "RUN_TABLE_USER": "用户",
     "RUN_TABLE_COMMENT": "评论",
@@ -445,5 +442,6 @@
     "RUN_TABLE_COMMENT_DELETED": "评论已删除",
     "RUN_TABLE_UNKNOWN_USER": "未知用户",
     "RUN_TABLE_AVATAR_ALT": "评论者头像",
-    "HUMAN_MODERATION_NOTE": "需要人工审核吗？FastComments 还提供<a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">人工审核服务</a>：我们的版主将按照您的准则与您的 AI 代理协同工作。"
+    "HUMAN_MODERATION_NOTE": "需要人工审核吗？FastComments 还提供<a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">人工审核服务</a>：我们的版主将按照您的准则与您的 AI 代理协同工作。",
+    "MODEL_OPTION_GLM_LATEST": "z.ai GLM（最新版）"
 }

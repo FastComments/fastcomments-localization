@@ -79,9 +79,7 @@
     "STATUS_OPTION_DRY_RUN_HINT": "Агентът се изпълнява и записва какво би направил, но не предприема реални действия. Използвайте това, за да настроите подканата, преди да бъде пуснат в действие.",
     "STATUS_OPTION_ENABLED_HINT": "Агентът предприема реални действия по отношение на коментарите и потребителите.",
     "BUDGET_HEADING": "Бюджет",
-    "MODEL_HINT": "Изберете модела, който този агент трябва да използва.",
     "MODEL_LABEL": "Модел на LLM",
-    "MODEL_OPTION_GPT_OSS": "GPT-OSS 120B Turbo (DeepInfra) - По-бърз",
     "BUDGET_HINT": "Ограничава колко този агент може да похарчи, преди да спре да изпраща. Показва се във валутата на вашата сметка.",
     "MONTHLY_BUDGET_LABEL": "Месечен бюджет",
     "DAILY_BUDGET_HINT": "Оставете празно, ако няма дневно ограничение. Агентът спира до полунощ UTC, след като бъде достигнато.",
@@ -437,7 +435,6 @@
     "ACTION_HIDE_RELATED_COMMENT": "Скриване на свързан коментар",
     "TOOL_GET_PINNED_COMMENTS": "Списък с закачени коментари на текущата страница",
     "TOOL_GET_LOCKED_COMMENTS": "Списък с заключени коментари на текущата страница",
-    "MODEL_OPTION_GLM_5_2": "GLM 5.2 (DeepInfra) - По-интелигентен, малко по-бавен",
     "RUN_TABLE_UNKNOWN_TRIGGER": "Неизвестен тригер",
     "RUN_TABLE_COMMENT": "Коментар",
     "RUN_TABLE_NO_COMMENT": "Няма коментар",
@@ -449,5 +446,6 @@
     "RUN_TABLE_COMMENT_DELETED": "Коментарът е изтрит",
     "RUN_TABLE_MORE_ACTIONS": "още [count]",
     "RUN_TABLE_AVATAR_ALT": "Аватар на коментатора",
-    "HUMAN_MODERATION_NOTE": "Нуждаете се от хора на опашката? FastComments предлага и <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">услуги за човешка модерация</a>: нашите модератори работят заедно с вашите AI агенти съгласно вашите указания."
+    "HUMAN_MODERATION_NOTE": "Нуждаете се от хора на опашката? FastComments предлага и <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">услуги за човешка модерация</a>: нашите модератори работят заедно с вашите AI агенти съгласно вашите указания.",
+    "MODEL_OPTION_GLM_LATEST": "z.ai GLM (най-нова версия)"
 }

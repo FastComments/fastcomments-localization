@@ -56,9 +56,8 @@
     "LLM_CONTEXT_PLACEHOLDER": "F.eks. \"Vi er et spilforum, referencer til vold er normalt diskussioner i spillet\"",
     "LLM_CONTEXT_CHAR_COUNT": "/1000 tegn",
     "TRY_AI_AGENTS_MESSAGE": "Prøv at bruge <a href=\"/auth/my-account/ai-agents\">AI-agenter</a> til moderation, hvilket kan give en bedre oplevelse.",
-    "LLM_MODEL_GLM": "GLM 5.2 (DeepInfra)",
-    "LLM_MODEL_GPT_OSS": "gpt-oss-120b (DeepInfra)",
     "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimumslængde for gentagelsestjek",
     "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Kommentarer, der er kortere end dette antal tegn, kontrolleres ikke for gentagelser. Lad værdien stå på 0 for at kontrollere alle kommentarer (anbefales, fanger spam som gentagne enkelttegn). Øg værdien (f.eks. til 10), hvis du afholder webinarer eller spørgerunder, hvor korte gentagne kommentarer som \"ja\" eller \"nej\" må forventes.",
-    "HUMAN_MODERATION_NOTE": "Har du brug for mennesker til køen? FastComments tilbyder også <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">menneskelige moderationstjenester</a>: vores moderatorer arbejder sammen med dine AI-agenter efter dine retningslinjer."
+    "HUMAN_MODERATION_NOTE": "Har du brug for mennesker til køen? FastComments tilbyder også <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">menneskelige moderationstjenester</a>: vores moderatorer arbejder sammen med dine AI-agenter efter dine retningslinjer.",
+    "LLM_MODEL_GLM_LATEST": "z.ai GLM (nyeste version)"
 }

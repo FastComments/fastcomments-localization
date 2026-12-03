@@ -39,11 +39,9 @@
     "INTERNAL_NAME_HINT": "Kratki identifikator koji se koristi u administratorskim kontrolama.",
     "STATUS_OPTION_DISABLED_HINT": "Agent je isključen i neće pokrenuti.",
     "MODEL_HEADING": "Model",
-    "MODEL_HINT": "Izaberite model koji ovaj agent treba da koristi.",
     "MODEL_LABEL": "LLM model",
     "BUDGET_HEADING": "Budžet",
     "DAILY_BUDGET_LABEL": "Dnevni budžet",
-    "MODEL_OPTION_GPT_OSS": "GPT-OSS 120B Turbo (DeepInfra) - Brži",
     "MONTHLY_BUDGET_LABEL": "Mesečni budžet",
     "BUDGET_HINT": "Ograničava koliko ovaj agent može potrošiti pre nego što prestane da otprema. Prikazano u valuti vašeg računa.",
     "DAILY_BUDGET_HINT": "Ostavite prazno za bez dnevnog ograničenja. Agent pauzira do ponoći po UTC vremenu kada se ono dostigne.",
@@ -436,7 +434,6 @@
     "ACTION_HIDE_RELATED_COMMENT": "Sakrij povezani komentar",
     "TOOL_GET_LOCKED_COMMENTS": "Spisak zaključanih komentara na trenutnoj stranici",
     "TOOL_GET_PINNED_COMMENTS": "Navedite zakačene komentare na trenutnoj stranici",
-    "MODEL_OPTION_GLM_5_2": "GLM 5.2 (DeepInfra) - Pametniji, malo sporiji",
     "RUN_TABLE_COMMENT": "Komentar",
     "RUN_TABLE_TRIGGER": "Okidač",
     "RUN_TABLE_UNKNOWN_TRIGGER": "Nepoznato",
@@ -448,5 +445,6 @@
     "RUN_TABLE_COMMENT_DELETED": "Komentar izbrisan",
     "RUN_TABLE_MORE_ACTIONS": "+[count] više",
     "RUN_TABLE_AVATAR_ALT": "Avatar komentatora",
-    "HUMAN_MODERATION_NOTE": "Potrebni su vam ljudi za red čekanja? FastComments takođe nudi <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Usluge ljudske moderacije</a>: naši moderatori rade zajedno sa vašim AI agentima prema vašim smernicama."
+    "HUMAN_MODERATION_NOTE": "Potrebni su vam ljudi za red čekanja? FastComments takođe nudi <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Usluge ljudske moderacije</a>: naši moderatori rade zajedno sa vašim AI agentima prema vašim smernicama.",
+    "MODEL_OPTION_GLM_LATEST": "z.ai GLM (najnoviji)"
 }

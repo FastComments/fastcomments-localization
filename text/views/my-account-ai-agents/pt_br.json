@@ -76,12 +76,10 @@
     "STATUS_OPTION_DRY_RUN": "Modo de teste (apenas observação)",
     "MODEL_HEADING": "Modelo",
     "STATUS_OPTION_ENABLED": "Habilitado",
-    "MODEL_HINT": "Selecione o modelo que este agente deve usar.",
     "MODEL_LABEL": "Modelo LLM",
     "STATUS_OPTION_DRY_RUN_HINT": "O agente é executado e registra o que faria, mas não toma nenhuma ação efetiva. Use isso para ajustar o prompt antes de entrar em produção.",
     "BUDGET_HEADING": "Orçamento",
     "STATUS_OPTION_ENABLED_HINT": "O agente toma medidas concretas com base em comentários e usuários.",
-    "MODEL_OPTION_GPT_OSS": "GPT-OSS 120B Turbo (DeepInfra) - Mais rápido",
     "DAILY_BUDGET_LABEL": "Orçamento diário",
     "MONTHLY_BUDGET_LABEL": "Orçamento mensal",
     "DAILY_BUDGET_HINT": "Deixe em branco se não houver limite diário. O agente ficará em pausa até meia-noite UTC após atingir o limite.",
@@ -437,7 +435,6 @@
     "ACTION_HIDE_RELATED_COMMENT": "Ocultar comentário relacionado",
     "TOOL_GET_PINNED_COMMENTS": "Listar comentários fixados na página atual",
     "TOOL_GET_LOCKED_COMMENTS": "Listar comentários trancados na página atual",
-    "MODEL_OPTION_GLM_5_2": "GLM 5.2 (DeepInfra) - Mais inteligente, um pouco mais lento",
     "TRIGGER_REPLAY": "Um teste reproduz um comentário anterior",
     "RUN_TABLE_TRIGGER": "Gatilho",
     "RUN_TABLE_USER": "Usuário",
@@ -449,5 +446,6 @@
     "RUN_TABLE_NO_ACTIONS": "Nenhuma ação",
     "RUN_TABLE_UNKNOWN_USER": "Usuário desconhecido",
     "RUN_TABLE_AVATAR_ALT": "Avatar do comentarista",
-    "HUMAN_MODERATION_NOTE": "Precisa de pessoas na fila? A FastComments também oferece <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Serviços de Moderação Humana</a>: nossos moderadores trabalham em conjunto com seus agentes de IA, seguindo suas diretrizes."
+    "HUMAN_MODERATION_NOTE": "Precisa de pessoas na fila? A FastComments também oferece <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Serviços de Moderação Humana</a>: nossos moderadores trabalham em conjunto com seus agentes de IA, seguindo suas diretrizes.",
+    "MODEL_OPTION_GLM_LATEST": "z.ai GLM (mais recente)"
 }

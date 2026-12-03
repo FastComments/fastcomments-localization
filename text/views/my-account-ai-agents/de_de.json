@@ -79,8 +79,6 @@
     "STATUS_OPTION_ENABLED_HINT": "Der Agent ergreift konkrete Maßnahmen aufgrund von Kommentaren und Benutzern.",
     "STATUS_OPTION_DRY_RUN_HINT": "Der Agent wird ausgeführt und protokolliert sein Verhalten, führt aber keine tatsächlichen Aktionen aus. Nutzen Sie dies, um die Eingabeaufforderung vor der Live-Schaltung anzupassen.",
     "MODEL_LABEL": "LLM-Modell",
-    "MODEL_HINT": "Wählen Sie das Modell aus, das dieser Agent verwenden soll.",
-    "MODEL_OPTION_GPT_OSS": "GPT-OSS 120B Turbo (DeepInfra) - Schneller",
     "DAILY_BUDGET_LABEL": "Tagesbudget",
     "BUDGET_HEADING": "Budget",
     "MONTHLY_BUDGET_LABEL": "Monatliches Budget",
@@ -437,7 +435,6 @@
     "ACTION_HIDE_RELATED_COMMENT": "Zugehörigen Kommentar ausblenden",
     "TOOL_GET_PINNED_COMMENTS": "Angepinnte Kommentare auf der aktuellen Seite auflisten",
     "TOOL_GET_LOCKED_COMMENTS": "Geschlossene Kommentare auf der aktuellen Seite auflisten",
-    "MODEL_OPTION_GLM_5_2": "GLM 5.2 (DeepInfra) – Intelligenter, etwas langsamer",
     "TRIGGER_REPLAY": "Ein Testlauf spielt einen früheren Kommentar wieder ab",
     "RUN_TABLE_USER": "Benutzer",
     "RUN_TABLE_TRIGGER": "Auslöser",
@@ -449,5 +446,6 @@
     "RUN_TABLE_UNKNOWN_USER": "Unbekannter Benutzer",
     "RUN_TABLE_COMMENT_DELETED": "Kommentar gelöscht",
     "RUN_TABLE_AVATAR_ALT": "Avatar des Kommentators",
-    "HUMAN_MODERATION_NOTE": "Brauchen Sie Unterstützung in der Warteschlange? FastComments bietet auch <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">menschliche Moderationsdienste</a> an: Unsere Moderatoren arbeiten gemäß Ihren Richtlinien mit Ihren KI-Agenten zusammen."
+    "HUMAN_MODERATION_NOTE": "Brauchen Sie Unterstützung in der Warteschlange? FastComments bietet auch <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">menschliche Moderationsdienste</a> an: Unsere Moderatoren arbeiten gemäß Ihren Richtlinien mit Ihren KI-Agenten zusammen.",
+    "MODEL_OPTION_GLM_LATEST": "z.ai GLM (neueste Version)"
 }

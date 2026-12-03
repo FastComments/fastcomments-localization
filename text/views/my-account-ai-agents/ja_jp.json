@@ -79,8 +79,6 @@
     "MODEL_HEADING": "モデル",
     "BUDGET_HEADING": "予算",
     "DAILY_BUDGET_LABEL": "日々の予算",
-    "MODEL_HINT": "このエージェントが使用すべきモデルを選択してください。",
-    "MODEL_OPTION_GPT_OSS": "GPT-OSS 120B Turbo (DeepInfra) - より高速",
     "STATUS_OPTION_ENABLED_HINT": "エージェントはコメントやユーザーに対して実際に行動を起こします。",
     "MODEL_LABEL": "LLMモデル",
     "BUDGET_HINT": "このエージェントが派遣を停止するまでに使用できる上限額です。アカウントの通貨で表示されます。",
@@ -433,7 +431,6 @@
     "ACTION_SHOW_RELATED_COMMENT": "関連コメントを表示",
     "TOOL_GET_PINNED_COMMENTS": "現在のページでピン留めされているコメントを一覧表示する",
     "TOOL_GET_LOCKED_COMMENTS": "現在のページにあるロックされたコメントの一覧を表示する",
-    "MODEL_OPTION_GLM_5_2": "GLM 5.2 (DeepInfra) - よりスマートに、しかし少し遅く",
     "RUN_TABLE_USER": "ユーザー",
     "RUN_TABLE_TRIGGER": "トリガー",
     "TRIGGER_REPLAY": "テスト実行で過去のコメントを再生しました",
@@ -445,5 +442,6 @@
     "RUN_TABLE_COMMENT_DELETED": "コメント削除済み",
     "RUN_TABLE_UNKNOWN_USER": "不明なユーザー",
     "RUN_TABLE_AVATAR_ALT": "コメント投稿者のアバター",
-    "HUMAN_MODERATION_NOTE": "キューに人手が必要ですか？FastCommentsは、<a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">人間によるモデレーションサービス</a>も提供しています。当社のモデレーターは、お客様のガイドラインに基づき、お客様のAIエージェントと連携して業務を行います。"
+    "HUMAN_MODERATION_NOTE": "キューに人手が必要ですか？FastCommentsは、<a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">人間によるモデレーションサービス</a>も提供しています。当社のモデレーターは、お客様のガイドラインに基づき、お客様のAIエージェントと連携して業務を行います。",
+    "MODEL_OPTION_GLM_LATEST": "z.ai GLM（最新版）"
 }

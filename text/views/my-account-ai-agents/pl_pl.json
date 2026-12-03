@@ -79,9 +79,7 @@
     "MODEL_HEADING": "Model",
     "BUDGET_HEADING": "Budżet",
     "STATUS_OPTION_ENABLED_HINT": "Agent podejmuje rzeczywiste działania w oparciu o komentarze i użytkowników.",
-    "MODEL_OPTION_GPT_OSS": "GPT-OSS 120B Turbo (DeepInfra) – szybszy",
     "MODEL_LABEL": "Model LLM",
-    "MODEL_HINT": "Wybierz model, którego powinien używać ten agent.",
     "MONTHLY_BUDGET_LABEL": "Miesięczny budżet",
     "BUDGET_HINT": "Ogranicza, ile ten agent może wydać, zanim przestanie działać. Wyświetlany w walucie Twojego konta.",
     "DAILY_BUDGET_HINT": "Pozostaw puste pole, aby nie było limitu dziennego. Agent wstrzyma działanie do północy UTC po jej osiągnięciu.",
@@ -439,7 +437,6 @@
     "ACTION_HIDE_RELATED_COMMENT": "Ukryj powiązany komentarz",
     "TOOL_GET_PINNED_COMMENTS": "Wyświetl przypięte komentarze na bieżącej stronie",
     "TOOL_GET_LOCKED_COMMENTS": "Wyświetl zamknięte komentarze na bieżącej stronie",
-    "MODEL_OPTION_GLM_5_2": "GLM 5.2 (DeepInfra) – inteligentniejszy, nieco wolniejszy",
     "RUN_TABLE_USER": "Użytkownik",
     "RUN_TABLE_TRIGGER": "Wyzwalacz",
     "TRIGGER_REPLAY": "Przebieg próbny odtwarza poprzedni komentarz",
@@ -451,5 +448,6 @@
     "RUN_TABLE_NO_ACTIONS": "Brak działań",
     "RUN_TABLE_MORE_ACTIONS": "+[count] więcej",
     "RUN_TABLE_AVATAR_ALT": "Awatar komentującego",
-    "HUMAN_MODERATION_NOTE": "Potrzebujesz ludzi do obsługi kolejki? FastComments oferuje również <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">usługi moderacji ludzkiej</a>: nasi moderatorzy współpracują z Twoimi agentami AI zgodnie z Twoimi wytycznymi."
+    "HUMAN_MODERATION_NOTE": "Potrzebujesz ludzi do obsługi kolejki? FastComments oferuje również <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">usługi moderacji ludzkiej</a>: nasi moderatorzy współpracują z Twoimi agentami AI zgodnie z Twoimi wytycznymi.",
+    "MODEL_OPTION_GLM_LATEST": "z.ai GLM (najnowszy)"
 }

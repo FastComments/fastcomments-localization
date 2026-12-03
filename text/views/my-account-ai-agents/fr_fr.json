@@ -80,8 +80,6 @@
     "STATUS_OPTION_ENABLED_HINT": "L'agent prend des mesures concrètes en fonction des commentaires et des utilisateurs.",
     "BUDGET_HEADING": "Budget",
     "MODEL_LABEL": "Modèle LLM",
-    "MODEL_OPTION_GPT_OSS": "GPT-OSS 120B Turbo (DeepInfra) - Plus rapide",
-    "MODEL_HINT": "Choisissez le modèle que cet agent doit utiliser.",
     "DAILY_BUDGET_LABEL": "budget quotidien",
     "BUDGET_HINT": "Limite les dépenses maximales autorisées pour cet agent avant l'arrêt des interventions. Affiché dans la devise de votre compte.",
     "DAILY_BUDGET_HINT": "Laisser vide pour supprimer la limite journalière. L'agent se met en pause jusqu'à minuit UTC une fois cette limite atteinte.",
@@ -437,7 +435,6 @@
     "ACTION_HIDE_RELATED_COMMENT": "Masquer le commentaire associé",
     "TOOL_GET_PINNED_COMMENTS": "Liste des commentaires épinglés sur la page actuelle",
     "TOOL_GET_LOCKED_COMMENTS": "Liste des commentaires verrouillés sur la page actuelle",
-    "MODEL_OPTION_GLM_5_2": "GLM 5.2 (DeepInfra) - Plus intelligent, un peu plus lent",
     "RUN_TABLE_TRIGGER": "Déclencheur",
     "TRIGGER_REPLAY": "Un test rejoue un commentaire précédent",
     "RUN_TABLE_COMMENT": "Commentaire",
@@ -449,5 +446,6 @@
     "RUN_TABLE_COMMENT_DELETED": "Commentaire supprimé",
     "RUN_TABLE_UNKNOWN_USER": "Utilisateur inconnu",
     "RUN_TABLE_AVATAR_ALT": "Avatar du commentateur",
-    "HUMAN_MODERATION_NOTE": "Besoin de modérateurs ? FastComments propose également les <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Services de modération humaine</a> : nos modérateurs travaillent aux côtés de vos agents IA en suivant vos directives."
+    "HUMAN_MODERATION_NOTE": "Besoin de modérateurs ? FastComments propose également les <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Services de modération humaine</a> : nos modérateurs travaillent aux côtés de vos agents IA en suivant vos directives.",
+    "MODEL_OPTION_GLM_LATEST": "z.ai GLM (dernière version)"
 }

@@ -56,9 +56,8 @@
     "LLM_CONTEXT_PLACEHOLDER": "Npr., 'Mi smo forum za igre, reference na nasilje obično su rasprave unutar igre'",
     "LLM_CONTEXT_CHAR_COUNT": "/1000 znakova",
     "TRY_AI_AGENTS_MESSAGE": "Pokušajte koristiti <a href=\"/auth/my-account/ai-agents\">AI agente</a> za moderiranje, što može pružiti bolje iskustvo.",
-    "LLM_MODEL_GPT_OSS": "gpt-oss-120b (DeepInfra)",
-    "LLM_MODEL_GLM": "GLM 5.2 (DeepInfra)",
     "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimalna duljina za provjeru ponavljanja",
     "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Komentari kraći od ovog broja znakova ne provjeravaju se na ponavljanja. Ostavite na 0 da biste provjerili svaki komentar (preporučeno, hvata spam poput ponovljenih pojedinačnih znakova). Povećajte ovo (npr. na 10) ako održavate webinare ili pitanja i odgovore gdje se očekuju kratki ponovljeni komentari poput \"da\" ili \"ne\".",
-    "HUMAN_MODERATION_NOTE": "Trebate ljude za red čekanja? FastComments također nudi <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Usluge ljudske moderacije</a>: naši moderatori rade uz vaše AI agente prema vašim smjernicama."
+    "HUMAN_MODERATION_NOTE": "Trebate ljude za red čekanja? FastComments također nudi <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Usluge ljudske moderacije</a>: naši moderatori rade uz vaše AI agente prema vašim smjernicama.",
+    "LLM_MODEL_GLM_LATEST": "z.ai GLM (najnoviji)"
 }
