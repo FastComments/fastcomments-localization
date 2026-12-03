@@ -74,7 +74,7 @@
     "GLOBAL_FAILOVER_TITLE": "自动故障转移",
     "GLOBAL_FAILOVER_DESC": "冗余节点自行进行故障转移，因此即使发生故障，流量也能持续流转。以 99.99% 的<a href=\"https://sophon.fastcomments.com/\" target=\"_blank\">正常运行时间</a>为保障。",
     "GLOBAL_REGIONS_TITLE": "区域数据驻留",
-    "GLOBAL_REGIONS_DESC": "可在 US 或 EU 运行。位于 eu.fastcomments.com 的 EU 区域将数据保留在本区域内，以满足合规要求。",
+    "GLOBAL_REGIONS_DESC": "我们的全球区域会将数据复制到多个国家。位于 eu.fastcomments.com 的欧盟区域将数据保留在欧盟境内。我们提供仅限美国境内的数据驻留，需单独签订合同。",
     "FAQ_TITLE": "评论 API 常见问题",
     "FAQ_API_NEED_WIDGET": "我必须使用 FastComments 小组件吗？",
     "FAQ_API_NEED_WIDGET_ANSWER": "不需要。小组件是可选的。你可以完全基于 REST API 和 SDK 构建整套评论体验，并自行渲染所有内容。",

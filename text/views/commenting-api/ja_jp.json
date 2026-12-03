@@ -74,7 +74,7 @@
     "GLOBAL_FAILOVER_TITLE": "自動フェイルオーバー",
     "GLOBAL_FAILOVER_DESC": "冗長化されたノードが自動でフェイルオーバーするため、障害時もトラフィックが流れ続けます。99.99%の<a href=\"https://sophon.fastcomments.com/\" target=\"_blank\">稼働率</a>に支えられています。",
     "GLOBAL_REGIONS_TITLE": "リージョン別データレジデンシー",
-    "GLOBAL_REGIONS_DESC": "USまたはEUで運用できます。eu.fastcomments.comのEUリージョンは、コンプライアンスのためデータをリージョン内に保持します。",
+    "GLOBAL_REGIONS_DESC": "グローバルリージョンでは、データを複数の国にまたがって複製します。eu.fastcomments.comのEUリージョンは、データをEU域内に保持します。米国内限定のデータ保管は、個別契約によりご利用いただけます。",
     "FAQ_TITLE": "コメントAPI よくある質問",
     "FAQ_API_NEED_WIDGET": "FastCommentsのウィジェットを必ず使う必要がありますか?",
     "FAQ_API_NEED_WIDGET_ANSWER": "いいえ。ウィジェットの利用は任意です。REST APIとSDKだけでコメント体験全体を構築し、すべて自分でレンダリングできます。",

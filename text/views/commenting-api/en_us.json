@@ -75,7 +75,7 @@
     "GLOBAL_FAILOVER_TITLE": "Automatic failover",
     "GLOBAL_FAILOVER_DESC": "Redundant nodes fail over on their own, so traffic keeps flowing through an outage. Backed by 99.99% <a href=\"https://sophon.fastcomments.com/\" target=\"_blank\">uptime</a>.",
     "GLOBAL_REGIONS_TITLE": "Regional data residency",
-    "GLOBAL_REGIONS_DESC": "Run in the US or the EU. The EU region at eu.fastcomments.com keeps data in-region for compliance.",
+    "GLOBAL_REGIONS_DESC": "Our global region replicates data across several countries. The EU region at eu.fastcomments.com keeps data in the EU. US-only data residency is available on a per-contract basis.",
     "FAQ_TITLE": "Commenting API FAQ",
     "FAQ_API_NEED_WIDGET": "Do I have to use the FastComments widget?",
     "FAQ_API_NEED_WIDGET_ANSWER": "No. The widget is optional. You can build your entire commenting experience on the REST API and SDKs and render everything yourself.",
