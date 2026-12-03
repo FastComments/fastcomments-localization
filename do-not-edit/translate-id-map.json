@@ -21,7 +21,7 @@
         "tenant-free-trial-expired-reminder": 10,
         "tenant-free-trial-half-done-reminder": 24,
         "comment-count": 6,
-        "comment-ui": 649,
+        "comment-ui": 654,
         "recent-comments": 39,
         "top-pages": 3,
         "recent-discussions": 3,
@@ -164,7 +164,7 @@
         "my-account-customize-email-templates": 17,
         "my-account-customize-widget": 14,
         "my-account-customize-widget-delete": 5,
-        "my-account-customize-widget-edit": 318,
+        "my-account-customize-widget-edit": 323,
         "my-account-delete": 17,
         "my-account-delete-failure": 4,
         "my-account-delete-success": 9,
@@ -973,7 +973,12 @@
         "t601": "NEW_COMMENTS_CLICK_SHOW_M",
         "t602": "REPLIES_COUNT_O",
         "t603": "USERS_ONLINE_O",
-        "t604": "USERS_ONLINE_M"
+        "t604": "USERS_ONLINE_M",
+        "t650": "FASTCOMMENTS_LOGIN",
+        "t651": "SOCIAL_LOGIN_GOOGLE",
+        "t652": "SOCIAL_LOGIN_GITHUB",
+        "t653": "SOCIAL_LOGIN_FACEBOOK",
+        "t654": "SOCIAL_LOGIN_X"
     },
     "recent-comments": {
         "t1": "AVATAR",
@@ -4972,7 +4977,12 @@
         "t315": "LABEL_AUTO_VERIFY_SIMPLE_SSO_COMMENTS",
         "t316": "TEXT_AUTO_VERIFY_SIMPLE_SSO_COMMENTS_NOTE",
         "t317": "LABEL_ALLOW_SIMPLE_SSO_ADMINS",
-        "t318": "TEXT_ALLOW_SIMPLE_SSO_ADMINS_NOTE"
+        "t318": "TEXT_ALLOW_SIMPLE_SSO_ADMINS_NOTE",
+        "t319": "LABEL_SOCIAL_LOGIN_GOOGLE",
+        "t320": "LABEL_SOCIAL_LOGIN_GITHUB",
+        "t321": "TEXT_SOCIAL_LOGIN_NOTE",
+        "t322": "LABEL_SOCIAL_LOGIN_FACEBOOK",
+        "t323": "LABEL_SOCIAL_LOGIN_X"
     },
     "my-account-delete": {
         "t1": "PAGE_TITLE",
