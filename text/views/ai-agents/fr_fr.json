@@ -38,7 +38,7 @@
     "S1_BULLET_DRY_RUN": "Désactivé, en test ou activé. Changez l'état sans redéployer d'invite.",
     "S1_BULLET_TOOL_ALLOWLIST": "Liste d'outils autorisés par agent. Les outils interdits sont entièrement masqués dans le modèle, et non pas seulement refusés lors de l'exécution.",
     "S1_BULLET_BAN_GRANULARITY": "Contrôle précis des bannissements. À activer séparément pour supprimer l'historique d'un utilisateur banni ou pour bannir par adresse IP.",
-    "S1_BULLET_PROVIDERS": "Modèles provenant de fournisseurs qui ne sont pas entraînés sur vos données.",
+    "S1_BULLET_PROVIDERS": "Modèles provenant de fournisseurs qui n'entraînent pas de modèles d'IA sur vos données.",
     "S1_QUEUE_REVIEWER": "Examinateur : vous",
     "S1_QUEUE_TITLE": "File d'attente d'approbation",
     "S1_QUEUE_COL_AGENT": "Agent",

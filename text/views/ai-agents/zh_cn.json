@@ -39,7 +39,7 @@
     "S1_BULLET_TOOL_ALLOWLIST": "每个代理的工具白名单。被禁止的工具会完全对模型隐藏，而不仅仅是在运行时被拒绝。",
     "S1_BULLET_BAN_GRANULARITY": "精细化的封禁权限。可单独选择是否删除被封禁用户的历史记录或按IP地址封禁。",
     "S1_BULLET_APPROVALS": "审批队列，可选择按审核人进行路由。只给合适的人发邮件，而不是整个团队。",
-    "S1_BULLET_PROVIDERS": "来自不使用您数据进行训练的服务商的模型。",
+    "S1_BULLET_PROVIDERS": "来自不使用您的数据进行训练的服务商的模型。",
     "S1_QUEUE_TITLE": "审批队列",
     "S1_QUEUE_REVIEWER": "审核人：您",
     "S1_QUEUE_COL_AGENT": "代理",
