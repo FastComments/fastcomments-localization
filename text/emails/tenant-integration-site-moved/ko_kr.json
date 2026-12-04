@@ -1,0 +1,12 @@
+{
+    "INTRO": "안녕하십니까 <%= user.username %>",
+    "SUBJECT": "WordPress 사이트가 이전되었으며, 새 도메인이 FastComments 계정에 추가되었습니다",
+    "OLD_SITE_NOTE": "이전 주소의 사이트는 더 이상 댓글이나 사용자를 계정과 동기화하지 않습니다. 해당 도메인은 여전히 계정에 등록되어 있으며, 더 이상 사용하지 않는 경우 '내 도메인'에서 삭제할 수 있습니다.",
+    "SITE_MOVED_PARAGRAPH": "WordPress 사이트 관리자가 FastComments 플러그인에서 \"사이트 이전됨\"을 선택했으므로 이제 연결은 사이트의 새 주소에 속하며, 해당 도메인을 귀하의 계정에 추가했습니다. 이 이메일은 자동 발송되었습니다.",
+    "FLEX_BILLING_NOTE": "<b>참고:</b> 귀하의 계정은 가변 가격 책정을 사용하고 있으므로 도메인을 추가할 때마다 비용이 발생하며, 첫 번째 도메인은 무료입니다. 향후 청구서의 금액은 <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">여기에서</a> 확인하세요.",
+    "SITE_MOVED_FROM_TO": "사이트가 <b><%= movedFrom %></b>에서 <b><%= movedTo %></b>(으)로 이전되었습니다.",
+    "BILLING_NOTE": "<b>참고:</b> 귀하의 계정은 가변 가격 책정을 사용하지 않으므로 계정에 등록할 수 있는 도메인 수가 제한되어 있습니다. <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">여기에서</a> 요금제 사용량을 확인하세요.",
+    "BUTTON_TEXT_REMOVE_DOMAIN": "새 도메인을 제거하십시오.",
+    "NOT_YOU_PARAGRAPH": "사이트가 이전되지 않았다면 이 작업은 사이트의 스테이징 또는 개발용 복제본에서 수행되었을 가능성이 높습니다. 아래에서 새 도메인을 제거한 다음, 실제 사이트의 WordPress 관리자 페이지에서 FastComments를 열고 \"사이트 이전됨\"을 선택하여 연결을 되찾으세요.",
+    "OUTRO": "사이트가 실제로 이전되었다면 추가 조치가 필요하지 않습니다. FastComments를 사용해 주셔서 감사합니다!"
+}

@@ -1,0 +1,12 @@
+{
+    "INTRO": "Merhaba <%= user.username %>",
+    "SUBJECT": "WordPress Siteniz Taşındı ve Yeni Alan Adı FastComments Hesabınıza Eklendi",
+    "OLD_SITE_NOTE": "Eski adresteki site artık yorumları veya kullanıcıları hesabınızla senkronize etmiyor. Bu sitenin alan adı hâlâ hesabınızda kayıtlı ve artık kullanmıyorsanız \"Alan Adlarım\" bölümünden kaldırabilirsiniz.",
+    "SITE_MOVED_FROM_TO": "Site <b><%= movedFrom %></b> adresinden <b><%= movedTo %></b> adresine taşındı.",
+    "SITE_MOVED_PARAGRAPH": "WordPress sitenizin yöneticisi FastComments eklentisinde \"Site taşındı\" seçeneğini seçtiği için bağlantı artık sitenin yeni adresine aittir ve alan adını hesabınıza ekledik. Bu otomatik bir e-postadır.",
+    "FLEX_BILLING_NOTE": "<b>Not:</b> Hesabınız esnek fiyatlandırma kullandığından, ilk alan adı ücretsiz olmak üzere eklenen alan adları ücrete tabidir. Gelecekteki faturalar için tutarı <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">buradan</a> kontrol edin.",
+    "OUTRO": "Siteniz gerçekten taşındıysa başka bir işlem yapmanız gerekmez. FastComments'ı kullandığınız için teşekkürler!",
+    "NOT_YOU_PARAGRAPH": "Siteniz taşınmadıysa, bu işlem büyük olasılıkla sitenizin bir test veya geliştirme kopyası üzerinde yapılmıştır. Aşağıdaki yeni alan adını kaldırın, ardından gerçek sitenizin WordPress yönetim panelinde FastComments'ı açın ve bağlantıyı geri almak için \"Site taşındı\" seçeneğini seçin.",
+    "BUTTON_TEXT_REMOVE_DOMAIN": "Yeni alan adını kaldırın.",
+    "BILLING_NOTE": "<b>Not:</b> Hesabınız esnek fiyatlandırma kullanmadığından, hesabınızda yalnızca belirli sayıda alan adı bulundurabilirsiniz. Planınızın kullanımını <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">buradan</a> kontrol edin."
+}

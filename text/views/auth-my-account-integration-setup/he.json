@@ -41,5 +41,9 @@
     "BUTTON_ADD_MODERATORS": "הוסף מודרטורים",
     "BUTTON_ADD_ADMINS": "הוסף מנהלים",
     "HEADING_SETUP_COMPLETED": "ההגדרה הושלמה.",
-    "SUBHEADING_SETUP_LOG": "יומן הגדרה"
+    "SUBHEADING_SETUP_LOG": "יומן הגדרה",
+    "TITLE_SITE_MISMATCH_REFUSED": "נחסם עותק של האתר שלך",
+    "DESC_SITE_MISMATCH_REFUSED": "אתר בכתובת <b>[refusedSite]</b> השתמש באינטגרציה הזו, השייכת לאתר <b>[registeredSite]</b>, ולכן לא סנכרנו איתו. בדרך כלל מדובר בעותק staging (עותק בדיקות) של האתר. אם האתר שלך עבר לכתובת זו, פתח את FastComments בממשק הניהול של WordPress באתר זה ובחר \"האתר הועבר\".",
+    "TITLE_TOKEN_DOMAIN_UPDATED": "כתובת האתר שונתה",
+    "DESC_TOKEN_DOMAIN_UPDATED": "האינטגרציה עברה מ-<b>[from]</b> ל-<b>[to]</b>."
 }

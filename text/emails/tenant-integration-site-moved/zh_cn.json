@@ -1,0 +1,12 @@
+{
+    "INTRO": "你好 <%= user.username %>",
+    "SUBJECT": "您的 WordPress 网站已迁移，其新域名已添加到您的 FastComments 账户",
+    "OLD_SITE_NOTE": "旧地址的网站已不再将评论或用户与您的账户同步。其域名仍保留在您的账户中，如果您不再使用该域名，可以在“我的域名”中将其删除。",
+    "SITE_MOVED_FROM_TO": "该网站已从 <b><%= movedFrom %></b> 迁移到 <b><%= movedTo %></b>。",
+    "FLEX_BILLING_NOTE": "<b>注意：</b>由于您的账户采用弹性定价模式，添加域名会产生费用，第一个域名免费。您可以<a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">在此处</a>查看未来账单的金额。",
+    "SITE_MOVED_PARAGRAPH": "您的 WordPress 网站管理员在 FastComments 插件中选择了“网站已迁移”，因此连接现在指向网站的新地址，我们已将该域名添加到您的账户。这是一封自动发送的电子邮件。",
+    "BILLING_NOTE": "<b>注意：</b>由于您的账户未使用弹性定价方案，因此您的账户可拥有的域名数量有限。请<a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">在此处</a>查看您的套餐使用情况。",
+    "BUTTON_TEXT_REMOVE_DOMAIN": "删除新域名。",
+    "NOT_YOU_PARAGRAPH": "如果您的网站并未迁移，则此操作很可能是在网站的测试环境或开发环境副本上执行的。请删除下方的新域名，然后在您真实网站的 WordPress 管理后台打开 FastComments，并选择“网站已迁移”以收回连接。",
+    "OUTRO": "如果您的网站确实已迁移，则无需进一步操作。感谢您使用 FastComments！"
+}

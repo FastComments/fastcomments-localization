@@ -1,0 +1,12 @@
+{
+    "INTRO": "Bonjour <%= user.username %>",
+    "OLD_SITE_NOTE": "Le site à l'ancienne adresse ne synchronise plus les commentaires ni les utilisateurs avec votre compte. Son domaine est toujours associé à votre compte ; vous pouvez le supprimer dans la section « Mes domaines » si vous ne l'utilisez plus.",
+    "SUBJECT": "Votre site WordPress a été déplacé et son nouveau domaine a été ajouté à votre compte FastComments",
+    "SITE_MOVED_PARAGRAPH": "Un administrateur de votre site WordPress a sélectionné « Le site a été déplacé » dans l'extension FastComments. La connexion est donc désormais associée à la nouvelle adresse du site et son domaine a été ajouté à votre compte. Ceci est un e-mail automatique.",
+    "SITE_MOVED_FROM_TO": "Le site a été déplacé de <b><%= movedFrom %></b> à <b><%= movedTo %></b>.",
+    "FLEX_BILLING_NOTE": "<b>Remarque :</b> étant donné que votre compte utilise la tarification flexible, les domaines ajoutés entraînent un coût, le premier étant gratuit. Vérifiez le montant de vos futures factures <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">ici</a>.",
+    "BILLING_NOTE": "<b>Remarque :</b> étant donné que votre compte n'utilise pas la tarification flexible, vous ne pouvez avoir qu'un certain nombre de domaines sur votre compte. Vérifiez l'utilisation de votre plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">ici</a>.",
+    "BUTTON_TEXT_REMOVE_DOMAIN": "Supprimez le nouveau domaine.",
+    "NOT_YOU_PARAGRAPH": "Si votre site n'a pas été déplacé, cette opération a probablement été effectuée sur une copie de test ou de développement. Supprimez le nouveau domaine ci-dessous, puis ouvrez FastComments dans l'administration WordPress de votre site principal et sélectionnez « Le site a été déplacé » pour rétablir la connexion.",
+    "OUTRO": "Si votre site a bien été déplacé, aucune autre action n'est nécessaire. Merci d'utiliser FastComments !"
+}

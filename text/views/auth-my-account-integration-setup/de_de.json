@@ -41,5 +41,9 @@
     "BUTTON_ADD_MODERATORS": "Moderatoren hinzufügen",
     "BUTTON_ADD_ADMINS": "Administratoren hinzufügen",
     "HEADING_SETUP_COMPLETED": "Einrichtung abgeschlossen.",
-    "SUBHEADING_SETUP_LOG": "Einrichtungsprotokoll"
+    "SUBHEADING_SETUP_LOG": "Einrichtungsprotokoll",
+    "TITLE_TOKEN_DOMAIN_UPDATED": "Websiteadresse geändert",
+    "TITLE_SITE_MISMATCH_REFUSED": "Eine Kopie Ihrer Website wurde blockiert",
+    "DESC_TOKEN_DOMAIN_UPDATED": "Die Integration ist von <b>[from]</b> nach <b>[to]</b> umgezogen.",
+    "DESC_SITE_MISMATCH_REFUSED": "Eine Website unter <b>[refusedSite]</b> nutzte diese Integration, die zu <b>[registeredSite]</b> gehört, daher haben wir keine Synchronisierung durchgeführt. Dies ist üblicherweise eine Testumgebung. Falls Ihre Website an diese Adresse umgezogen ist, öffnen Sie FastComments im WordPress-Adminbereich dieser Website und wählen Sie „Die Website ist umgezogen“."
 }

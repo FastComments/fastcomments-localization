@@ -39,5 +39,9 @@
     "BUTTON_ADD_MODERATORS": "إضافة مشرفين",
     "BUTTON_ADD_ADMINS": "إضافة مسؤولين",
     "HEADING_SETUP_COMPLETED": "اكتمل الإعداد.",
-    "SUBHEADING_SETUP_LOG": "سجل الإعداد"
+    "SUBHEADING_SETUP_LOG": "سجل الإعداد",
+    "TITLE_SITE_MISMATCH_REFUSED": "تم حظر نسخة من موقعك",
+    "TITLE_TOKEN_DOMAIN_UPDATED": "تم تغيير عنوان الموقع",
+    "DESC_TOKEN_DOMAIN_UPDATED": "انتقل التكامل من <b>[from]</b> إلى <b>[to]</b>.",
+    "DESC_SITE_MISMATCH_REFUSED": "استخدم موقع على العنوان <b>[refusedSite]</b> هذا التكامل، وهو تابع لـ <b>[registeredSite]</b>، لذا لم نقم بالمزامنة معه. عادةً ما تكون هذه نسخة تجريبية. إذا تم نقل موقعك إلى ذلك العنوان، فافتح FastComments في لوحة تحكم WordPress الخاصة به واختر \"تم نقل الموقع\"."
 }

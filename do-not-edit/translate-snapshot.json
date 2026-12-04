@@ -2132,7 +2132,11 @@
                 "NOSCRIPT_MESSAGE": "Please enable JavaScript to setup the integration.",
                 "UPDATE_INFO": "This page will update as the integration progresses.",
                 "SYNC_INFO": "After this is done we'll keep your comments in sync with your site so if you ever deactivate FastComments you won't lose any data.",
-                "LOGS_INFO": "These logs will be kept for two years."
+                "LOGS_INFO": "These logs will be kept for two years.",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\".",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>."
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -4897,7 +4901,9 @@
                 "CONNECT_CANVAS_DESC": "Add FastComments to Canvas assignments.",
                 "CONNECT_CANVAS": "Canvas LTI",
                 "CONNECT_ZAPIER": "Zapier",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date].",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "PAGE_TITLE": "Delete Integration Token - FastComments",
@@ -10927,6 +10933,18 @@
                 "FREQUENCY_DAILY": "Daily digest",
                 "NO_SUBSCRIPTIONS": "You don't have any subscriptions.",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days."
+            },
+            "tenant-integration-site-moved": {
+                "INTRO": "Hello <%= user.username %>",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
             }
         },
         "es_es": {
@@ -13061,7 +13079,11 @@
                 "NOSCRIPT_MESSAGE": "Please enable JavaScript to setup the integration.",
                 "UPDATE_INFO": "This page will update as the integration progresses.",
                 "SYNC_INFO": "After this is done we'll keep your comments in sync with your site so if you ever deactivate FastComments you won't lose any data.",
-                "LOGS_INFO": "These logs will be kept for two years."
+                "LOGS_INFO": "These logs will be kept for two years.",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>.",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -15826,7 +15848,9 @@
                 "CONNECT_WORDPRESS_DESC": "Install the WordPress plugin to sync comments.",
                 "CONNECT_ZENDESK_DESC": "Add FastComments to your Zendesk Guide (Help Center).",
                 "CONNECT_ZAPIER": "Zapier",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date].",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "PAGE_TITLE": "Delete Integration Token - FastComments",
@@ -21856,6 +21880,18 @@
                 "SAVE_CHANGES": "Save Changes",
                 "FREQUENCY_HOURLY": "Hourly digest",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days."
+            },
+            "tenant-integration-site-moved": {
+                "INTRO": "Hello <%= user.username %>",
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back."
             }
         },
         "pl_pl": {
@@ -23976,7 +24012,11 @@
                 "NOSCRIPT_MESSAGE": "Please enable JavaScript to setup the integration.",
                 "UPDATE_INFO": "This page will update as the integration progresses.",
                 "SYNC_INFO": "After this is done we'll keep your comments in sync with your site so if you ever deactivate FastComments you won't lose any data.",
-                "LOGS_INFO": "These logs will be kept for two years."
+                "LOGS_INFO": "These logs will be kept for two years.",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\".",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>."
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -26741,7 +26781,9 @@
                 "CONNECT_WORDPRESS_DESC": "Install the WordPress plugin to sync comments.",
                 "CONNECT_LTI_DESC": "Connect an LMS - D2L, Moodle, Blackboard, Sakai, or Schoology.",
                 "CONNECT_ZAPIER": "Zapier",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date].",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "PAGE_TITLE": "Delete Integration Token - FastComments",
@@ -32771,6 +32813,18 @@
                 "FREQUENCY_HOURLY": "Hourly digest",
                 "NO_SUBSCRIPTIONS": "You don't have any subscriptions.",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days."
+            },
+            "tenant-integration-site-moved": {
+                "INTRO": "Hello <%= user.username %>",
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back."
             }
         },
         "de_de": {
@@ -34889,7 +34943,11 @@
                 "NOSCRIPT_MESSAGE": "Please enable JavaScript to setup the integration.",
                 "UPDATE_INFO": "This page will update as the integration progresses.",
                 "SYNC_INFO": "After this is done we'll keep your comments in sync with your site so if you ever deactivate FastComments you won't lose any data.",
-                "LOGS_INFO": "These logs will be kept for two years."
+                "LOGS_INFO": "These logs will be kept for two years.",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>.",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -37654,7 +37712,9 @@
                 "CONNECT_CANVAS_DESC": "Add FastComments to Canvas assignments.",
                 "CONNECT_WORDPRESS_DESC": "Install the WordPress plugin to sync comments.",
                 "CONNECT_ZAPIER": "Zapier",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date].",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "PAGE_TITLE": "Delete Integration Token - FastComments",
@@ -43684,6 +43744,18 @@
                 "NO_SUBSCRIPTIONS": "You don't have any subscriptions.",
                 "SAVE_CHANGES": "Save Changes",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days."
+            },
+            "tenant-integration-site-moved": {
+                "INTRO": "Hello <%= user.username %>",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
             }
         },
         "it_it": {
@@ -45791,7 +45863,11 @@
                 "NOSCRIPT_MESSAGE": "Please enable JavaScript to setup the integration.",
                 "UPDATE_INFO": "This page will update as the integration progresses.",
                 "SYNC_INFO": "After this is done we'll keep your comments in sync with your site so if you ever deactivate FastComments you won't lose any data.",
-                "LOGS_INFO": "These logs will be kept for two years."
+                "LOGS_INFO": "These logs will be kept for two years.",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\".",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>."
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -48556,7 +48632,9 @@
                 "CONNECT_CANVAS": "Canvas LTI",
                 "CONNECT_WORDPRESS_DESC": "Install the WordPress plugin to sync comments.",
                 "CONNECT_ZAPIER": "Zapier",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date].",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "PAGE_TITLE": "Delete Integration Token - FastComments",
@@ -54586,6 +54664,18 @@
                 "NO_SUBSCRIPTIONS": "You don't have any subscriptions.",
                 "SAVE_CHANGES": "Save Changes",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days."
+            },
+            "tenant-integration-site-moved": {
+                "INTRO": "Hello <%= user.username %>",
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
             }
         },
         "ru_ru": {
@@ -56704,7 +56794,11 @@
                 "NOSCRIPT_MESSAGE": "Please enable JavaScript to setup the integration.",
                 "UPDATE_INFO": "This page will update as the integration progresses.",
                 "SYNC_INFO": "After this is done we'll keep your comments in sync with your site so if you ever deactivate FastComments you won't lose any data.",
-                "LOGS_INFO": "These logs will be kept for two years."
+                "LOGS_INFO": "These logs will be kept for two years.",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>.",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -59469,7 +59563,9 @@
                 "CONNECT_CANVAS_DESC": "Add FastComments to Canvas assignments.",
                 "CONNECT_WORDPRESS_DESC": "Install the WordPress plugin to sync comments.",
                 "CONNECT_ZAPIER": "Zapier",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date].",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "PAGE_TITLE": "Delete Integration Token - FastComments",
@@ -65499,6 +65595,18 @@
                 "FREQUENCY_DAILY": "Daily digest",
                 "NO_SUBSCRIPTIONS": "You don't have any subscriptions.",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days."
+            },
+            "tenant-integration-site-moved": {
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "INTRO": "Hello <%= user.username %>",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
             }
         },
         "pt_br": {
@@ -67111,7 +67219,11 @@
                 "NOSCRIPT_MESSAGE": "Please enable JavaScript to setup the integration.",
                 "UPDATE_INFO": "This page will update as the integration progresses.",
                 "SYNC_INFO": "After this is done we'll keep your comments in sync with your site so if you ever deactivate FastComments you won't lose any data.",
-                "LOGS_INFO": "These logs will be kept for two years."
+                "LOGS_INFO": "These logs will be kept for two years.",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>.",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -69578,7 +69690,9 @@
                 "CONNECT_CANVAS_DESC": "Add FastComments to Canvas assignments.",
                 "CONNECT_WORDPRESS_DESC": "Install the WordPress plugin to sync comments.",
                 "CONNECT_ZAPIER": "Zapier",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\".",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date]."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "PAGE_TITLE": "Delete Integration Token - FastComments",
@@ -75732,6 +75846,18 @@
                 "FREQUENCY_HOURLY": "Hourly digest",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days.",
                 "NO_SUBSCRIPTIONS": "You don't have any subscriptions."
+            },
+            "tenant-integration-site-moved": {
+                "INTRO": "Hello <%= user.username %>",
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>."
             }
         },
         "ja_jp": {
@@ -77843,7 +77969,11 @@
                 "NOSCRIPT_MESSAGE": "Please enable JavaScript to setup the integration.",
                 "UPDATE_INFO": "This page will update as the integration progresses.",
                 "SYNC_INFO": "After this is done we'll keep your comments in sync with your site so if you ever deactivate FastComments you won't lose any data.",
-                "LOGS_INFO": "These logs will be kept for two years."
+                "LOGS_INFO": "These logs will be kept for two years.",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\".",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>."
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -80608,7 +80738,9 @@
                 "CONNECT_LTI_DESC": "Connect an LMS - D2L, Moodle, Blackboard, Sakai, or Schoology.",
                 "CONNECT_WORDPRESS_DESC": "Install the WordPress plugin to sync comments.",
                 "CONNECT_ZAPIER": "Zapier",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date].",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "PAGE_TITLE": "Delete Integration Token - FastComments",
@@ -86638,6 +86770,18 @@
                 "NO_SUBSCRIPTIONS": "You don't have any subscriptions.",
                 "FREQUENCY_HOURLY": "Hourly digest",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days."
+            },
+            "tenant-integration-site-moved": {
+                "INTRO": "Hello <%= user.username %>",
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>."
             }
         },
         "tr_tr": {
@@ -88749,7 +88893,11 @@
                 "NOSCRIPT_MESSAGE": "Please enable JavaScript to setup the integration.",
                 "UPDATE_INFO": "This page will update as the integration progresses.",
                 "SYNC_INFO": "After this is done we'll keep your comments in sync with your site so if you ever deactivate FastComments you won't lose any data.",
-                "LOGS_INFO": "These logs will be kept for two years."
+                "LOGS_INFO": "These logs will be kept for two years.",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\".",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>."
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -91514,7 +91662,9 @@
                 "CONNECT_CANVAS_DESC": "Add FastComments to Canvas assignments.",
                 "CONNECT_WORDPRESS_DESC": "Install the WordPress plugin to sync comments.",
                 "CONNECT_ZAPIER": "Zapier",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date].",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "PAGE_TITLE": "Delete Integration Token - FastComments",
@@ -97544,6 +97694,18 @@
                 "NO_SUBSCRIPTIONS": "You don't have any subscriptions.",
                 "SAVE_CHANGES": "Save Changes",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days."
+            },
+            "tenant-integration-site-moved": {
+                "INTRO": "Hello <%= user.username %>",
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>."
             }
         },
         "zh_cn": {
@@ -99654,7 +99816,11 @@
                 "NOSCRIPT_MESSAGE": "Please enable JavaScript to setup the integration.",
                 "UPDATE_INFO": "This page will update as the integration progresses.",
                 "SYNC_INFO": "After this is done we'll keep your comments in sync with your site so if you ever deactivate FastComments you won't lose any data.",
-                "LOGS_INFO": "These logs will be kept for two years."
+                "LOGS_INFO": "These logs will be kept for two years.",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\".",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>."
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -102419,7 +102585,9 @@
                 "CONNECT_ZENDESK_DESC": "Add FastComments to your Zendesk Guide (Help Center).",
                 "CONNECT_LTI_DESC": "Connect an LMS - D2L, Moodle, Blackboard, Sakai, or Schoology.",
                 "CONNECT_ZAPIER": "Zapier",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\".",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date]."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "PAGE_TITLE": "Delete Integration Token - FastComments",
@@ -108449,6 +108617,18 @@
                 "SAVE_CHANGES": "Save Changes",
                 "NO_SUBSCRIPTIONS": "You don't have any subscriptions.",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days."
+            },
+            "tenant-integration-site-moved": {
+                "INTRO": "Hello <%= user.username %>",
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
             }
         },
         "ko_kr": {
@@ -110558,7 +110738,11 @@
                 "NOSCRIPT_MESSAGE": "Please enable JavaScript to setup the integration.",
                 "UPDATE_INFO": "This page will update as the integration progresses.",
                 "SYNC_INFO": "After this is done we'll keep your comments in sync with your site so if you ever deactivate FastComments you won't lose any data.",
-                "LOGS_INFO": "These logs will be kept for two years."
+                "LOGS_INFO": "These logs will be kept for two years.",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\".",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>."
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -113323,7 +113507,9 @@
                 "CONNECT_CANVAS_DESC": "Add FastComments to Canvas assignments.",
                 "CONNECT_WORDPRESS_DESC": "Install the WordPress plugin to sync comments.",
                 "CONNECT_ZAPIER": "Zapier",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date].",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "PAGE_TITLE": "Delete Integration Token - FastComments",
@@ -119353,6 +119539,18 @@
                 "FREQUENCY_HOURLY": "Hourly digest",
                 "FREQUENCY_DAILY": "Daily digest",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days."
+            },
+            "tenant-integration-site-moved": {
+                "INTRO": "Hello <%= user.username %>",
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
             }
         },
         "zh_tw": {
@@ -121461,7 +121659,11 @@
                 "NOSCRIPT_MESSAGE": "Please enable JavaScript to setup the integration.",
                 "UPDATE_INFO": "This page will update as the integration progresses.",
                 "SYNC_INFO": "After this is done we'll keep your comments in sync with your site so if you ever deactivate FastComments you won't lose any data.",
-                "LOGS_INFO": "These logs will be kept for two years."
+                "LOGS_INFO": "These logs will be kept for two years.",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\".",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>."
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -124226,7 +124428,9 @@
                 "CONNECT_CANVAS": "Canvas LTI",
                 "CONNECT_CANVAS_DESC": "Add FastComments to Canvas assignments.",
                 "CONNECT_ZAPIER": "Zapier",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\".",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date]."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "PAGE_TITLE": "Delete Integration Token - FastComments",
@@ -130256,6 +130460,18 @@
                 "FREQUENCY_DAILY": "Daily digest",
                 "NO_SUBSCRIPTIONS": "You don't have any subscriptions.",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days."
+            },
+            "tenant-integration-site-moved": {
+                "INTRO": "Hello <%= user.username %>",
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back."
             }
         },
         "he": {
@@ -132364,7 +132580,11 @@
                 "NOSCRIPT_MESSAGE": "Please enable JavaScript to setup the integration.",
                 "UPDATE_INFO": "This page will update as the integration progresses.",
                 "SYNC_INFO": "After this is done we'll keep your comments in sync with your site so if you ever deactivate FastComments you won't lose any data.",
-                "LOGS_INFO": "These logs will be kept for two years."
+                "LOGS_INFO": "These logs will be kept for two years.",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\".",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>."
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -135129,7 +135349,9 @@
                 "CONNECT_CANVAS": "Canvas LTI",
                 "CONNECT_LTI_DESC": "Connect an LMS - D2L, Moodle, Blackboard, Sakai, or Schoology.",
                 "CONNECT_ZAPIER": "Zapier",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date].",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "PAGE_TITLE": "Delete Integration Token - FastComments",
@@ -141159,6 +141381,18 @@
                 "FREQUENCY_DAILY": "Daily digest",
                 "NO_SUBSCRIPTIONS": "You don't have any subscriptions.",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days."
+            },
+            "tenant-integration-site-moved": {
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "INTRO": "Hello <%= user.username %>",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back."
             }
         },
         "hr_hr": {
@@ -143267,7 +143501,11 @@
                 "NOSCRIPT_MESSAGE": "Please enable JavaScript to setup the integration.",
                 "UPDATE_INFO": "This page will update as the integration progresses.",
                 "SYNC_INFO": "After this is done we'll keep your comments in sync with your site so if you ever deactivate FastComments you won't lose any data.",
-                "LOGS_INFO": "These logs will be kept for two years."
+                "LOGS_INFO": "These logs will be kept for two years.",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\".",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>."
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -146032,7 +146270,9 @@
                 "CONNECT_WORDPRESS_DESC": "Install the WordPress plugin to sync comments.",
                 "CONNECT_LTI": "LTI 1.3",
                 "CONNECT_ZAPIER": "Zapier",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date].",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "PAGE_TITLE": "Delete Integration Token - FastComments",
@@ -152062,6 +152302,18 @@
                 "FREQUENCY_DAILY": "Daily digest",
                 "FREQUENCY_HOURLY": "Hourly digest",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days."
+            },
+            "tenant-integration-site-moved": {
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "INTRO": "Hello <%= user.username %>",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
             }
         },
         "da_dk": {
@@ -154170,7 +154422,11 @@
                 "NOSCRIPT_MESSAGE": "Please enable JavaScript to setup the integration.",
                 "UPDATE_INFO": "This page will update as the integration progresses.",
                 "SYNC_INFO": "After this is done we'll keep your comments in sync with your site so if you ever deactivate FastComments you won't lose any data.",
-                "LOGS_INFO": "These logs will be kept for two years."
+                "LOGS_INFO": "These logs will be kept for two years.",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>.",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -156935,7 +157191,9 @@
                 "CONNECT_WORDPRESS": "WordPress",
                 "CONNECT_WORDPRESS_DESC": "Install the WordPress plugin to sync comments.",
                 "CONNECT_ZAPIER": "Zapier",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date].",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "PAGE_TITLE": "Delete Integration Token - FastComments",
@@ -162965,6 +163223,18 @@
                 "FREQUENCY_DAILY": "Daily digest",
                 "NO_SUBSCRIPTIONS": "You don't have any subscriptions.",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days."
+            },
+            "tenant-integration-site-moved": {
+                "INTRO": "Hello <%= user.username %>",
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
             }
         },
         "ru_ua": {
@@ -165073,7 +165343,11 @@
                 "NOSCRIPT_MESSAGE": "Please enable JavaScript to setup the integration.",
                 "UPDATE_INFO": "This page will update as the integration progresses.",
                 "SYNC_INFO": "After this is done we'll keep your comments in sync with your site so if you ever deactivate FastComments you won't lose any data.",
-                "LOGS_INFO": "These logs will be kept for two years."
+                "LOGS_INFO": "These logs will be kept for two years.",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>.",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\".",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed"
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -167838,7 +168112,9 @@
                 "CONNECT_LTI": "LTI 1.3",
                 "CONNECT_WORDPRESS_DESC": "Install the WordPress plugin to sync comments.",
                 "CONNECT_ZAPIER": "Zapier",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\".",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date]."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "PAGE_TITLE": "Delete Integration Token - FastComments",
@@ -173868,6 +174144,18 @@
                 "FREQUENCY_DAILY": "Daily digest",
                 "NO_SUBSCRIPTIONS": "You don't have any subscriptions.",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days."
+            },
+            "tenant-integration-site-moved": {
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "INTRO": "Hello <%= user.username %>",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
             }
         },
         "uk_ua": {
@@ -175976,7 +176264,11 @@
                 "NOSCRIPT_MESSAGE": "Please enable JavaScript to setup the integration.",
                 "UPDATE_INFO": "This page will update as the integration progresses.",
                 "SYNC_INFO": "After this is done we'll keep your comments in sync with your site so if you ever deactivate FastComments you won't lose any data.",
-                "LOGS_INFO": "These logs will be kept for two years."
+                "LOGS_INFO": "These logs will be kept for two years.",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\".",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>."
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -178741,7 +179033,9 @@
                 "CONNECT_WORDPRESS_DESC": "Install the WordPress plugin to sync comments.",
                 "CONNECT_LTI_DESC": "Connect an LMS - D2L, Moodle, Blackboard, Sakai, or Schoology.",
                 "CONNECT_ZAPIER": "Zapier",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\".",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date]."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "PAGE_TITLE": "Delete Integration Token - FastComments",
@@ -184771,6 +185065,18 @@
                 "SAVE_CHANGES": "Save Changes",
                 "FREQUENCY_HOURLY": "Hourly digest",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days."
+            },
+            "tenant-integration-site-moved": {
+                "INTRO": "Hello <%= user.username %>",
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
             }
         },
         "bg_bg": {
@@ -186868,7 +187174,11 @@
                 "NOSCRIPT_MESSAGE": "Please enable JavaScript to setup the integration.",
                 "UPDATE_INFO": "This page will update as the integration progresses.",
                 "SYNC_INFO": "After this is done we'll keep your comments in sync with your site so if you ever deactivate FastComments you won't lose any data.",
-                "LOGS_INFO": "These logs will be kept for two years."
+                "LOGS_INFO": "These logs will be kept for two years.",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>.",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -189633,7 +189943,9 @@
                 "CONNECT_WORDPRESS_DESC": "Install the WordPress plugin to sync comments.",
                 "CONNECT_LTI_DESC": "Connect an LMS - D2L, Moodle, Blackboard, Sakai, or Schoology.",
                 "CONNECT_ZAPIER": "Zapier",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date].",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "PAGE_TITLE": "Delete Integration Token - FastComments",
@@ -195663,6 +195975,18 @@
                 "SAVE_CHANGES": "Save Changes",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days.",
                 "NO_SUBSCRIPTIONS": "You don't have any subscriptions."
+            },
+            "tenant-integration-site-moved": {
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "INTRO": "Hello <%= user.username %>",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
             }
         },
         "el_cy": {
@@ -197771,7 +198095,11 @@
                 "NOSCRIPT_MESSAGE": "Please enable JavaScript to setup the integration.",
                 "UPDATE_INFO": "This page will update as the integration progresses.",
                 "SYNC_INFO": "After this is done we'll keep your comments in sync with your site so if you ever deactivate FastComments you won't lose any data.",
-                "LOGS_INFO": "These logs will be kept for two years."
+                "LOGS_INFO": "These logs will be kept for two years.",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>.",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -200536,7 +200864,9 @@
                 "CONNECT_WORDPRESS_DESC": "Install the WordPress plugin to sync comments.",
                 "CONNECT_CANVAS": "Canvas LTI",
                 "CONNECT_ZAPIER": "Zapier",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\".",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date]."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "PAGE_TITLE": "Delete Integration Token - FastComments",
@@ -206566,6 +206896,18 @@
                 "FREQUENCY_MINUTELY": "Every minute",
                 "FREQUENCY_DAILY": "Daily digest",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days."
+            },
+            "tenant-integration-site-moved": {
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "INTRO": "Hello <%= user.username %>",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
             }
         },
         "el_gr": {
@@ -208674,7 +209016,11 @@
                 "NOSCRIPT_MESSAGE": "Please enable JavaScript to setup the integration.",
                 "UPDATE_INFO": "This page will update as the integration progresses.",
                 "SYNC_INFO": "After this is done we'll keep your comments in sync with your site so if you ever deactivate FastComments you won't lose any data.",
-                "LOGS_INFO": "These logs will be kept for two years."
+                "LOGS_INFO": "These logs will be kept for two years.",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>.",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -211439,7 +211785,9 @@
                 "CONNECT_LTI": "LTI 1.3",
                 "CONNECT_LTI_DESC": "Connect an LMS - D2L, Moodle, Blackboard, Sakai, or Schoology.",
                 "CONNECT_ZAPIER": "Zapier",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date].",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "PAGE_TITLE": "Delete Integration Token - FastComments",
@@ -217469,6 +217817,18 @@
                 "FREQUENCY_DAILY": "Daily digest",
                 "NO_SUBSCRIPTIONS": "You don't have any subscriptions.",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days."
+            },
+            "tenant-integration-site-moved": {
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "INTRO": "Hello <%= user.username %>",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
             }
         },
         "sr_ba": {
@@ -219577,7 +219937,11 @@
                 "NOSCRIPT_MESSAGE": "Please enable JavaScript to setup the integration.",
                 "UPDATE_INFO": "This page will update as the integration progresses.",
                 "SYNC_INFO": "After this is done we'll keep your comments in sync with your site so if you ever deactivate FastComments you won't lose any data.",
-                "LOGS_INFO": "These logs will be kept for two years."
+                "LOGS_INFO": "These logs will be kept for two years.",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\".",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>.",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed"
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -222342,7 +222706,9 @@
                 "CONNECT_WORDPRESS_DESC": "Install the WordPress plugin to sync comments.",
                 "CONNECT_LTI_DESC": "Connect an LMS - D2L, Moodle, Blackboard, Sakai, or Schoology.",
                 "CONNECT_ZAPIER": "Zapier",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date].",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "PAGE_TITLE": "Delete Integration Token - FastComments",
@@ -228372,6 +228738,18 @@
                 "NO_SUBSCRIPTIONS": "You don't have any subscriptions.",
                 "SAVE_CHANGES": "Save Changes",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days."
+            },
+            "tenant-integration-site-moved": {
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "INTRO": "Hello <%= user.username %>",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>."
             }
         },
         "sr_me": {
@@ -230480,7 +230858,11 @@
                 "NOSCRIPT_MESSAGE": "Please enable JavaScript to setup the integration.",
                 "UPDATE_INFO": "This page will update as the integration progresses.",
                 "SYNC_INFO": "After this is done we'll keep your comments in sync with your site so if you ever deactivate FastComments you won't lose any data.",
-                "LOGS_INFO": "These logs will be kept for two years."
+                "LOGS_INFO": "These logs will be kept for two years.",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\".",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>."
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -233245,7 +233627,9 @@
                 "CONNECT_LTI_DESC": "Connect an LMS - D2L, Moodle, Blackboard, Sakai, or Schoology.",
                 "CONNECT_WORDPRESS_DESC": "Install the WordPress plugin to sync comments.",
                 "CONNECT_ZAPIER": "Zapier",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date].",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "PAGE_TITLE": "Delete Integration Token - FastComments",
@@ -239275,6 +239659,18 @@
                 "FREQUENCY_DAILY": "Daily digest",
                 "SAVE_CHANGES": "Save Changes",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days."
+            },
+            "tenant-integration-site-moved": {
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "INTRO": "Hello <%= user.username %>",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>."
             }
         },
         "sr_rs": {
@@ -241383,7 +241779,11 @@
                 "NOSCRIPT_MESSAGE": "Please enable JavaScript to setup the integration.",
                 "UPDATE_INFO": "This page will update as the integration progresses.",
                 "SYNC_INFO": "After this is done we'll keep your comments in sync with your site so if you ever deactivate FastComments you won't lose any data.",
-                "LOGS_INFO": "These logs will be kept for two years."
+                "LOGS_INFO": "These logs will be kept for two years.",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>.",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -244148,7 +244548,9 @@
                 "CONNECT_CANVAS_DESC": "Add FastComments to Canvas assignments.",
                 "CONNECT_CANVAS": "Canvas LTI",
                 "CONNECT_ZAPIER": "Zapier",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date].",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "PAGE_TITLE": "Delete Integration Token - FastComments",
@@ -250178,6 +250580,18 @@
                 "NO_SUBSCRIPTIONS": "You don't have any subscriptions.",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days.",
                 "FREQUENCY_DAILY": "Daily digest"
+            },
+            "tenant-integration-site-moved": {
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "INTRO": "Hello <%= user.username %>",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain."
             }
         },
         "sl_sl": {
@@ -252286,7 +252700,11 @@
                 "NOSCRIPT_MESSAGE": "Please enable JavaScript to setup the integration.",
                 "UPDATE_INFO": "This page will update as the integration progresses.",
                 "SYNC_INFO": "After this is done we'll keep your comments in sync with your site so if you ever deactivate FastComments you won't lose any data.",
-                "LOGS_INFO": "These logs will be kept for two years."
+                "LOGS_INFO": "These logs will be kept for two years.",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>.",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -255051,7 +255469,9 @@
                 "CONNECT_WORDPRESS": "WordPress",
                 "CONNECT_CANVAS_DESC": "Add FastComments to Canvas assignments.",
                 "CONNECT_ZAPIER": "Zapier",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date].",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "PAGE_TITLE": "Delete Integration Token - FastComments",
@@ -261081,6 +261501,18 @@
                 "SAVE_CHANGES": "Save Changes",
                 "NO_SUBSCRIPTIONS": "You don't have any subscriptions.",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days."
+            },
+            "tenant-integration-site-moved": {
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "INTRO": "Hello <%= user.username %>",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
             }
         },
         "sr_latn_rs": {
@@ -263171,7 +263603,11 @@
                 "NOSCRIPT_MESSAGE": "Please enable JavaScript to setup the integration.",
                 "UPDATE_INFO": "This page will update as the integration progresses.",
                 "SYNC_INFO": "After this is done we'll keep your comments in sync with your site so if you ever deactivate FastComments you won't lose any data.",
-                "LOGS_INFO": "These logs will be kept for two years."
+                "LOGS_INFO": "These logs will be kept for two years.",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>.",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -265936,7 +266372,9 @@
                 "CONNECT_LTI_DESC": "Connect an LMS - D2L, Moodle, Blackboard, Sakai, or Schoology.",
                 "CONNECT_WORDPRESS_DESC": "Install the WordPress plugin to sync comments.",
                 "CONNECT_ZAPIER": "Zapier",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date].",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "PAGE_TITLE": "Delete Integration Token - FastComments",
@@ -271966,6 +272404,18 @@
                 "CHANGES_SAVED": "Changes saved successfully.",
                 "PAGE_COLUMN": "Page",
                 "DESCRIPTION": "Choose how often you get emails about new comments on each page you subscribed to, or unsubscribe from a page."
+            },
+            "tenant-integration-site-moved": {
+                "INTRO": "Hello <%= user.username %>",
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email."
             }
         },
         "nl_nl": {
@@ -274073,7 +274523,11 @@
                 "NOSCRIPT_MESSAGE": "Please enable JavaScript to setup the integration.",
                 "UPDATE_INFO": "This page will update as the integration progresses.",
                 "SYNC_INFO": "After this is done we'll keep your comments in sync with your site so if you ever deactivate FastComments you won't lose any data.",
-                "LOGS_INFO": "These logs will be kept for two years."
+                "LOGS_INFO": "These logs will be kept for two years.",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\".",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>."
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -276838,7 +277292,9 @@
                 "CONNECT_CANVAS": "Canvas LTI",
                 "CONNECT_WORDPRESS_DESC": "Install the WordPress plugin to sync comments.",
                 "CONNECT_ZAPIER": "Zapier",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date].",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "PAGE_TITLE": "Delete Integration Token - FastComments",
@@ -282868,6 +283324,18 @@
                 "CHANGES_SAVED": "Changes saved successfully.",
                 "NO_SUBSCRIPTIONS": "You don't have any subscriptions.",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days."
+            },
+            "tenant-integration-site-moved": {
+                "INTRO": "Hello <%= user.username %>",
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
             }
         },
         "ar": {
@@ -285476,7 +285944,11 @@
                 "DESC_FETCH_EVENTS": "The integration requested the event log for the latest comments and related data.",
                 "TITLE_FETCH_EVENTS": "Sync Request",
                 "TITLE_GET_COMMENTS": "Get Comments...",
-                "DESC_GET_COMMENTS": "The integration requested comment data."
+                "DESC_GET_COMMENTS": "The integration requested comment data.",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>.",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_TITLE": "Integration Setup Failure - FastComments",
@@ -290519,7 +290991,9 @@
                 "CONNECT_ZAPIER": "Zapier",
                 "CONNECT_CANVAS_DESC": "Add FastComments to Canvas assignments.",
                 "CONNECT_WORDPRESS_DESC": "Install the WordPress plugin to sync comments.",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date].",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "DELETE_BUTTON": "Delete",
@@ -294350,6 +294824,18 @@
                 "FREQUENCY_MINUTELY": "Every minute",
                 "FREQUENCY_HOURLY": "Hourly digest",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days."
+            },
+            "tenant-integration-site-moved": {
+                "INTRO": "Hello <%= user.username %>",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!",
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>."
             }
         },
         "hi_in": {
@@ -297124,7 +297610,11 @@
                 "BUTTON_CUSTOMIZE": "Customize",
                 "HEADING_SETUP_COMPLETED": "Setup Completed.",
                 "BUTTON_ADD_ADMINS": "Add Admins",
-                "SUBHEADING_SETUP_LOG": "Setup Log"
+                "SUBHEADING_SETUP_LOG": "Setup Log",
+                "TITLE_SITE_MISMATCH_REFUSED": "Blocked a Copy of Your Site",
+                "TITLE_TOKEN_DOMAIN_UPDATED": "Site Address Changed",
+                "DESC_TOKEN_DOMAIN_UPDATED": "The integration moved from <b>[from]</b> to <b>[to]</b>.",
+                "DESC_SITE_MISMATCH_REFUSED": "A site at <b>[refusedSite]</b> used this integration, which belongs to <b>[registeredSite]</b>, so we did not sync with it. This is usually a staging copy. If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "auth-my-account-integration-setup-failure": {
                 "PAGE_HEADING": "Setup Failure",
@@ -302442,7 +302932,9 @@
                 "CONNECT_CANVAS_DESC": "Add FastComments to Canvas assignments.",
                 "CONNECT_WORDPRESS_DESC": "Install the WordPress plugin to sync comments.",
                 "CONNECT_LTI_DESC": "Connect an LMS - D2L, Moodle, Blackboard, Sakai, or Schoology.",
-                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps."
+                "CONNECT_ZAPIER_DESC": "Trigger Zaps from comments and create comments, pages, and users from other apps.",
+                "LAST_REFUSED_COPY": "We blocked a copy of this site at [site] on [date].",
+                "SITE_MOVED_HINT": "If your site moved to that address, open FastComments in its WordPress admin and choose \"The site moved\"."
             },
             "my-account-manage-data-integrations-integration-delete": {
                 "DELETE_BUTTON": "Delete",
@@ -306357,6 +306849,18 @@
                 "FREQUENCY_HOURLY": "Hourly digest",
                 "DESCRIPTION": "Choose how often you get emails about new comments on each page you subscribed to, or unsubscribe from a page.",
                 "ERROR_LINK_EXPIRED": "That link is no longer valid. These links expire after 30 days."
+            },
+            "tenant-integration-site-moved": {
+                "INTRO": "Hello <%= user.username %>",
+                "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+                "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+                "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under Configure Domains if you no longer use it.",
+                "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+                "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+                "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
+                "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+                "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!",
+                "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>."
             }
         }
     }

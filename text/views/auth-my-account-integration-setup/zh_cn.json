@@ -39,5 +39,9 @@
     "BUTTON_ADD_MODERATORS": "添加版主",
     "BUTTON_ADD_ADMINS": "添加管理员",
     "HEADING_SETUP_COMPLETED": "设置完成。",
-    "SUBHEADING_SETUP_LOG": "设置日志"
+    "SUBHEADING_SETUP_LOG": "设置日志",
+    "TITLE_SITE_MISMATCH_REFUSED": "已屏蔽您的网站副本",
+    "TITLE_TOKEN_DOMAIN_UPDATED": "网站地址已更改",
+    "DESC_SITE_MISMATCH_REFUSED": "位于 <b>[refusedSite]</b> 的网站使用了此集成，但该集成属于 <b>[registeredSite]</b>，因此我们没有与其同步。这通常是一个测试环境（staging）副本。如果您的网站已迁移到该地址，请在该网站的 WordPress 管理后台打开 FastComments，然后选择“网站已迁移”。",
+    "DESC_TOKEN_DOMAIN_UPDATED": "集成已从 <b>[from]</b> 迁移到 <b>[to]</b>。"
 }

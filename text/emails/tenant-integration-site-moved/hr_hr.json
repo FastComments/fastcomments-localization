@@ -1,0 +1,12 @@
+{
+    "SUBJECT": "Vaša WordPress web-stranica je premještena, a njezina nova domena dodana je vašem FastComments računu",
+    "SITE_MOVED_PARAGRAPH": "Administrator vaše WordPress web-stranice odabrao je „Web-stranica je premještena“ u dodatku FastComments, pa veza sada pripada novoj adresi web-stranice, a njezinu smo domenu dodali vašem računu. Ovo je automatska e-pošta.",
+    "OLD_SITE_NOTE": "Web-stranica na staroj adresi više ne sinkronizira komentare ni korisnike s vašim računom. Njezina domena i dalje je na vašem računu i možete je ukloniti u odjeljku Domene ako je više ne koristite.",
+    "SITE_MOVED_FROM_TO": "Web-stranica je premještena s <b><%= movedFrom %></b> na <b><%= movedTo %></b>.",
+    "INTRO": "Zdravo <%= user.username %>",
+    "NOT_YOU_PARAGRAPH": "Ako vaša web-stranica nije premještena, to je najvjerojatnije učinjeno na njezinoj testnoj ili razvojnoj kopiji. Uklonite novu domenu u nastavku, a zatim otvorite FastComments u WordPress administraciji vaše stvarne web-stranice i odaberite „Web-stranica je premještena“ kako biste vratili vezu.",
+    "BUTTON_TEXT_REMOVE_DOMAIN": "Uklonite novu domenu.",
+    "FLEX_BILLING_NOTE": "<b>Napomena:</b> Budući da vaš račun koristi fleksibilno određivanje cijena, dodane domene naplaćuju se, a prva je besplatna. <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">Ovdje</a> provjerite iznos za sve buduće fakture.",
+    "BILLING_NOTE": "<b>Napomena:</b> Budući da vaš račun ne koristi fleksibilno određivanje cijena, možete imati samo određeni broj domena na svom računu. <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">Ovdje</a> provjerite korištenje svog plana.",
+    "OUTRO": "Ako je vaša web-stranica doista premještena, nije potrebna nikakva daljnja radnja. Hvala što koristite FastComments!"
+}

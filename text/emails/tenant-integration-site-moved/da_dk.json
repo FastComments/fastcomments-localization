@@ -1,0 +1,12 @@
+{
+    "INTRO": "Hej <%= user.username %>",
+    "SUBJECT": "Dit WordPress-websted er flyttet, og dets nye domæne er blevet tilføjet til din FastComments-konto",
+    "SITE_MOVED_PARAGRAPH": "En administrator af dit WordPress-websted valgte \"Webstedet er flyttet\" i FastComments-pluginnet, så forbindelsen tilhører nu webstedets nye adresse, og vi har tilføjet dets domæne til din konto. Dette er en automatisk e-mail.",
+    "OLD_SITE_NOTE": "Webstedet på den gamle adresse synkroniserer ikke længere kommentarer eller brugere med din konto. Dets domæne er stadig på din konto, og du kan fjerne det under \"Mine domæner\", hvis du ikke længere bruger det.",
+    "SITE_MOVED_FROM_TO": "Webstedet er flyttet fra <b><%= movedFrom %></b> til <b><%= movedTo %></b>.",
+    "FLEX_BILLING_NOTE": "<b>Bemærk:</b> Da din konto bruger flekspriser, påløber domæner, der tilføjes, en omkostning, hvor det første er gratis. Tjek beløbet for eventuelle fremtidige fakturaer <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">her</a>.",
+    "BILLING_NOTE": "<b>Bemærk:</b> Da din konto ikke bruger flekspriser, kan du kun have et begrænset antal domæner på din konto. Tjek brugen af din plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">her</a>.",
+    "NOT_YOU_PARAGRAPH": "Hvis dit websted ikke er flyttet, blev det højst sandsynligt gjort på en staging- eller udviklingskopi af det. Fjern det nye domæne nedenfor, åbn derefter FastComments i WordPress-administrationen på dit rigtige websted, og vælg \"Webstedet er flyttet\" for at få forbindelsen tilbage.",
+    "BUTTON_TEXT_REMOVE_DOMAIN": "Fjern det nye domæne.",
+    "OUTRO": "Hvis dit websted faktisk er flyttet, er der ikke behov for yderligere handling. Tak fordi du bruger FastComments!"
+}

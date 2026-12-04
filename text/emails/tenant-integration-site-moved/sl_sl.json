@@ -1,0 +1,12 @@
+{
+    "SUBJECT": "Vaše spletno mesto WordPress se je preselilo, njegova nova domena pa je dodana v vaš račun FastComments",
+    "INTRO": "Zdravo <%= user.username %>",
+    "SITE_MOVED_FROM_TO": "Spletno mesto se je preselilo z <b><%= movedFrom %></b> na <b><%= movedTo %></b>.",
+    "OLD_SITE_NOTE": "Spletno mesto na starem naslovu ne sinhronizira več komentarjev ali uporabnikov z vašim računom. Njegova domena je še vedno v vašem računu in jo lahko odstranite v razdelku Domene, če je ne uporabljate več.",
+    "SITE_MOVED_PARAGRAPH": "Skrbnik vašega spletnega mesta WordPress je v vtičniku FastComments izbral možnost »Spletno mesto se je preselilo«, zato povezava zdaj pripada novemu naslovu spletnega mesta, njegovo domeno pa smo dodali v vaš račun. To je samodejno e-poštno sporočilo.",
+    "NOT_YOU_PARAGRAPH": "Če se vaše spletno mesto ni preselilo, je bilo to najverjetneje storjeno na njegovi testni ali razvojni kopiji. Spodaj odstranite novo domeno, nato pa v skrbniškem delu WordPressa svojega pravega spletnega mesta odprite FastComments in izberite »Spletno mesto se je preselilo«, da povezavo vrnete nazaj.",
+    "FLEX_BILLING_NOTE": "<b>Opomba:</b> Ker vaš račun uporablja fleksibilno oblikovanje cen, se za dodane domene zaračunavajo stroški, prva pa je brezplačna. Znesek za morebitne prihodnje račune preverite <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">tukaj</a>.",
+    "BUTTON_TEXT_REMOVE_DOMAIN": "Odstranite novo domeno.",
+    "BILLING_NOTE": "<b>Opomba:</b> Ker vaš račun ne uporablja fleksibilnega oblikovanja cen, lahko imate v računu le določeno število domen. Preverite porabo svojega paketa <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">tukaj</a>.",
+    "OUTRO": "Če se je vaše spletno mesto res preselilo, vam ni treba storiti ničesar več. Hvala, ker uporabljate FastComments!"
+}

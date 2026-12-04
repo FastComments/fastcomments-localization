@@ -43,5 +43,9 @@
     "BUTTON_ADD_MODERATORS": "Dodaj moderatorje",
     "BUTTON_ADD_ADMINS": "Dodaj skrbnike",
     "HEADING_SETUP_COMPLETED": "Nastavitev je končana.",
-    "SUBHEADING_SETUP_LOG": "Dnevnik nastavitve"
+    "SUBHEADING_SETUP_LOG": "Dnevnik nastavitve",
+    "TITLE_SITE_MISMATCH_REFUSED": "Blokirana kopija vašega spletnega mesta",
+    "TITLE_TOKEN_DOMAIN_UPDATED": "Naslov spletnega mesta spremenjen",
+    "DESC_TOKEN_DOMAIN_UPDATED": "Integracija je bila preseljena z <b>[from]</b> na <b>[to]</b>.",
+    "DESC_SITE_MISMATCH_REFUSED": "Spletno mesto na naslovu <b>[refusedSite]</b> je uporabilo to integracijo, ki pripada spletnemu mestu <b>[registeredSite]</b>, zato se z njim nismo sinhronizirali. Običajno gre za testno kopijo. Če se je vaše spletno mesto preselilo na ta naslov, odprite FastComments v skrbniškem delu WordPressa tega spletnega mesta in izberite »Spletno mesto se je preselilo«."
 }

@@ -41,5 +41,9 @@
     "BUTTON_ADD_MODERATORS": "Moderators toevoegen",
     "BUTTON_ADD_ADMINS": "Beheerders toevoegen",
     "HEADING_SETUP_COMPLETED": "Installatie voltooid.",
-    "SUBHEADING_SETUP_LOG": "Installatielogboek"
+    "SUBHEADING_SETUP_LOG": "Installatielogboek",
+    "TITLE_SITE_MISMATCH_REFUSED": "Een kopie van uw site is geblokkeerd",
+    "DESC_SITE_MISMATCH_REFUSED": "Een site op <b>[refusedSite]</b> gebruikte deze integratie, die bij <b>[registeredSite]</b> hoort, dus we hebben er niet mee gesynchroniseerd. Dit is meestal een stagingkopie. Als uw site naar dat adres is verhuisd, open dan FastComments in het WordPress-beheerpaneel van die site en kies 'De site is verhuisd'.",
+    "TITLE_TOKEN_DOMAIN_UPDATED": "Websiteadres gewijzigd",
+    "DESC_TOKEN_DOMAIN_UPDATED": "De integratie is verhuisd van <b>[from]</b> naar <b>[to]</b>."
 }

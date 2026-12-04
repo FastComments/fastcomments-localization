@@ -1,0 +1,12 @@
+{
+    "INTRO": "Hola <%= user.username %>",
+    "SUBJECT": "Tu sitio de WordPress se ha trasladado y su nuevo dominio se ha añadido a tu cuenta de FastComments",
+    "SITE_MOVED_PARAGRAPH": "Un administrador de tu sitio de WordPress seleccionó \"El sitio se ha trasladado\" en el plugin FastComments, por lo que la conexión ahora pertenece a la nueva dirección del sitio y hemos añadido su dominio a tu cuenta. Este es un correo electrónico automático.",
+    "OLD_SITE_NOTE": "El sitio web con la dirección anterior ya no sincroniza los comentarios ni los usuarios con tu cuenta. Su dominio sigue asociado a tu cuenta, y puedes eliminarlo en la sección \"Mis dominios\" si ya no lo utilizas.",
+    "SITE_MOVED_FROM_TO": "El sitio se trasladó de <b><%= movedFrom %></b> a <b><%= movedTo %></b>.",
+    "FLEX_BILLING_NOTE": "<b>Nota:</b> Dado que tu cuenta utiliza precios flexibles, los dominios añadidos tienen un coste, y el primero es gratuito. Consulta <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">aquí</a> el importe de futuras facturas.",
+    "BUTTON_TEXT_REMOVE_DOMAIN": "Eliminar el nuevo dominio.",
+    "BILLING_NOTE": "<b>Nota:</b> Dado que tu cuenta no utiliza precios flexibles, solo puedes tener una cantidad determinada de dominios en tu cuenta. Consulta <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">aquí</a> el uso de tu plan.",
+    "OUTRO": "Si tu sitio se ha trasladado, no se necesita ninguna otra acción. ¡Gracias por usar FastComments!",
+    "NOT_YOU_PARAGRAPH": "Si tu sitio no se ha trasladado, lo más probable es que esto se hiciera en una copia de prueba o de desarrollo del sitio. Elimina el nuevo dominio con el botón de abajo y, después, abre FastComments en el panel de administración de WordPress de tu sitio real y selecciona \"El sitio se ha trasladado\" para recuperar la conexión."
+}

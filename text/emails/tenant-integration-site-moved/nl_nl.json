@@ -1,0 +1,12 @@
+{
+    "INTRO": "Hallo <%= user.username %>",
+    "SUBJECT": "Uw WordPress-site is verhuisd en het nieuwe domein is toegevoegd aan uw FastComments-account",
+    "SITE_MOVED_PARAGRAPH": "Een beheerder van uw WordPress-site heeft in de FastComments-plugin 'De site is verhuisd' gekozen, waardoor de verbinding nu is gekoppeld aan het nieuwe adres van de site en we het domein aan uw account hebben toegevoegd. Dit is een geautomatiseerde e-mail.",
+    "SITE_MOVED_FROM_TO": "De site is verhuisd van <b><%= movedFrom %></b> naar <b><%= movedTo %></b>.",
+    "OLD_SITE_NOTE": "De site op het oude adres synchroniseert geen reacties of gebruikers meer met uw account. Het domein is nog steeds aan uw account gekoppeld en u kunt het verwijderen via 'Mijn domeinen' als u het niet meer gebruikt.",
+    "BILLING_NOTE": "<b>Opmerking:</b> aangezien uw account geen gebruik maakt van flexibele prijzen, kunt u slechts een beperkt aantal domeinen in uw account hebben. Bekijk <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">hier</a> het verbruik van uw abonnement.",
+    "FLEX_BILLING_NOTE": "<b>Opmerking:</b> aangezien uw account gebruikmaakt van flexibele prijzen, worden voor toegevoegde domeinen kosten in rekening gebracht, waarbij de eerste gratis is. Bekijk <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">hier</a> het bedrag voor eventuele toekomstige facturen.",
+    "BUTTON_TEXT_REMOVE_DOMAIN": "Verwijder het nieuwe domein.",
+    "NOT_YOU_PARAGRAPH": "Als uw site niet is verhuisd, is dit hoogstwaarschijnlijk gedaan op een staging- of ontwikkelkopie ervan. Verwijder het nieuwe domein hieronder, open vervolgens FastComments in het WordPress-beheerpaneel van uw echte site en kies 'De site is verhuisd' om de verbinding terug te halen.",
+    "OUTRO": "Als uw site inderdaad is verhuisd, hoeft u verder niets te doen. Bedankt voor het gebruik van FastComments!"
+}

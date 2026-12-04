@@ -41,5 +41,9 @@
     "BUTTON_ADD_MODERATORS": "Adicionar moderadores",
     "BUTTON_ADD_ADMINS": "Adicionar administradores",
     "HEADING_SETUP_COMPLETED": "Configuração concluída.",
-    "SUBHEADING_SETUP_LOG": "Registro de configuração"
+    "SUBHEADING_SETUP_LOG": "Registro de configuração",
+    "TITLE_SITE_MISMATCH_REFUSED": "Cópia do seu site bloqueada",
+    "DESC_TOKEN_DOMAIN_UPDATED": "A integração passou de <b>[from]</b> para <b>[to]</b>.",
+    "TITLE_TOKEN_DOMAIN_UPDATED": "Endereço do site alterado",
+    "DESC_SITE_MISMATCH_REFUSED": "Um site em <b>[refusedSite]</b> usou esta integração, que pertence a <b>[registeredSite]</b>, portanto não sincronizamos com ele. Geralmente, trata-se de uma cópia de teste (staging). Se o seu site foi transferido para esse endereço, abra o FastComments no painel de administração do WordPress desse site e selecione \"O site foi transferido\"."
 }

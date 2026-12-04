@@ -91,7 +91,7 @@
         "amptest": 2,
         "auth-login-link-failure": 5,
         "auth-my-account-integration-confirm": 16,
-        "auth-my-account-integration-setup": 49,
+        "auth-my-account-integration-setup": 53,
         "auth-my-account-integration-setup-failure": 4,
         "auth-my-account-integration-token-failed": 6,
         "calculator-v2": 75,
@@ -201,7 +201,7 @@
         "my-account-manage-data-import-scheduled-comments": 61,
         "my-account-manage-data-import-scheduled-comments-table": 17,
         "my-account-manage-data-import-table": 20,
-        "my-account-manage-data-integrations": 35,
+        "my-account-manage-data-integrations": 37,
         "my-account-manage-data-integrations-integration-delete": 7,
         "my-account-manage-data-integrations-integration-logs": 7,
         "my-account-manage-data-integrations-integration-settings": 8,
@@ -447,7 +447,8 @@
         "auth-my-account-integration-site-conflict": 23,
         "my-account-billing-credits": 39,
         "subscription-cadence-check": 10,
-        "subscription-frequency": 14
+        "subscription-frequency": 14,
+        "tenant-integration-site-moved": 10
     },
     "commenter-comment-notification": {
         "t1": "INTRO",
@@ -2560,7 +2561,11 @@
         "t46": "BUTTON_ADD_MODERATORS",
         "t47": "BUTTON_ADD_ADMINS",
         "t48": "HEADING_SETUP_COMPLETED",
-        "t49": "SUBHEADING_SETUP_LOG"
+        "t49": "SUBHEADING_SETUP_LOG",
+        "t50": "TITLE_SITE_MISMATCH_REFUSED",
+        "t51": "DESC_SITE_MISMATCH_REFUSED",
+        "t52": "TITLE_TOKEN_DOMAIN_UPDATED",
+        "t53": "DESC_TOKEN_DOMAIN_UPDATED"
     },
     "auth-my-account-integration-setup-failure": {
         "t1": "PAGE_TITLE",
@@ -5838,7 +5843,9 @@
         "t32": "CONNECT_WORDPRESS",
         "t33": "CONNECT_WORDPRESS_DESC",
         "t34": "CONNECT_ZAPIER",
-        "t35": "CONNECT_ZAPIER_DESC"
+        "t35": "CONNECT_ZAPIER_DESC",
+        "t36": "LAST_REFUSED_COPY",
+        "t37": "SITE_MOVED_HINT"
     },
     "my-account-manage-data-integrations-integration-delete": {
         "t1": "PAGE_TITLE",
@@ -13674,5 +13681,17 @@
         "t12": "NO_SUBSCRIPTIONS",
         "t13": "SAVE_CHANGES",
         "t14": "ERROR_LINK_EXPIRED"
+    },
+    "tenant-integration-site-moved": {
+        "t1": "SUBJECT",
+        "t2": "INTRO",
+        "t3": "SITE_MOVED_PARAGRAPH",
+        "t4": "SITE_MOVED_FROM_TO",
+        "t5": "OLD_SITE_NOTE",
+        "t6": "FLEX_BILLING_NOTE",
+        "t7": "BILLING_NOTE",
+        "t8": "NOT_YOU_PARAGRAPH",
+        "t9": "BUTTON_TEXT_REMOVE_DOMAIN",
+        "t10": "OUTRO"
     }
 }

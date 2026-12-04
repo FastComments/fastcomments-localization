@@ -1,0 +1,12 @@
+{
+    "INTRO": "Hallo <%= user.username %>",
+    "OLD_SITE_NOTE": "Die Website unter der alten Adresse synchronisiert keine Kommentare oder Benutzer mehr mit Ihrem Konto. Die alte Domain ist weiterhin mit Ihrem Konto verknüpft und kann unter „Meine Domains“ entfernt werden, falls Sie sie nicht mehr nutzen.",
+    "SUBJECT": "WordPress-Website umgezogen: neue Domain zu Ihrem FastComments-Konto hinzugefügt",
+    "SITE_MOVED_PARAGRAPH": "Ein Administrator Ihrer WordPress-Website hat im FastComments-Plugin „Die Website ist umgezogen“ ausgewählt. Die Verbindung gehört nun zur neuen Adresse Ihrer Website, und wir haben die zugehörige Domain Ihrem Konto hinzugefügt. Dies ist eine automatische E-Mail.",
+    "SITE_MOVED_FROM_TO": "Die Website ist von <b><%= movedFrom %></b> nach <b><%= movedTo %></b> umgezogen.",
+    "BUTTON_TEXT_REMOVE_DOMAIN": "Die neue Domain entfernen.",
+    "BILLING_NOTE": "<b>Hinweis:</b> Da Ihr Konto keine flexiblen Preise verwendet, können Sie nur eine begrenzte Anzahl von Domains in Ihrem Konto haben. Überprüfen Sie <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">hier</a> die Nutzung Ihres Tarifs.",
+    "FLEX_BILLING_NOTE": "<b>Hinweis:</b> Da Ihr Konto flexible Preise verwendet, fallen für hinzugefügte Domains Kosten an, wobei die erste kostenlos ist. Überprüfen Sie <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">hier</a> den Betrag für zukünftige Rechnungen.",
+    "NOT_YOU_PARAGRAPH": "Falls Ihre Website nicht umgezogen ist, wurde dies höchstwahrscheinlich in einer Staging- oder Entwicklungskopie Ihrer Website ausgelöst. Entfernen Sie die neue Domain unten, öffnen Sie anschließend FastComments im WordPress-Adminbereich Ihrer eigentlichen Website und wählen Sie „Die Website ist umgezogen“, um die Verbindung zurückzuholen.",
+    "OUTRO": "Falls Ihre Website tatsächlich umgezogen ist, sind keine weiteren Maßnahmen erforderlich. Vielen Dank, dass Sie FastComments nutzen!"
+}

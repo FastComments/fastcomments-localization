@@ -39,5 +39,9 @@
     "BUTTON_ADD_MODERATORS": "Moderatör Ekle",
     "BUTTON_ADD_ADMINS": "Yönetici Ekle",
     "HEADING_SETUP_COMPLETED": "Kurulum Tamamlandı.",
-    "SUBHEADING_SETUP_LOG": "Kurulum Kaydı"
+    "SUBHEADING_SETUP_LOG": "Kurulum Kaydı",
+    "TITLE_SITE_MISMATCH_REFUSED": "Sitenizin Bir Kopyası Engellendi",
+    "DESC_SITE_MISMATCH_REFUSED": "<b>[refusedSite]</b> adresindeki bir site, <b>[registeredSite]</b> sitesine ait olan bu entegrasyonu kullandı, bu nedenle onunla senkronizasyon yapmadık. Bu genellikle bir test (staging) kopyasıdır. Siteniz bu adrese taşındıysa, o sitenin WordPress yönetim panelinde FastComments'ı açın ve \"Site taşındı\" seçeneğini seçin.",
+    "TITLE_TOKEN_DOMAIN_UPDATED": "Site Adresi Değişti",
+    "DESC_TOKEN_DOMAIN_UPDATED": "Entegrasyon <b>[from]</b> adresinden <b>[to]</b> adresine taşındı."
 }

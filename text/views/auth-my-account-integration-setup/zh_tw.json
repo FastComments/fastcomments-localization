@@ -39,5 +39,9 @@
     "BUTTON_ADD_MODERATORS": "新增版主",
     "BUTTON_ADD_ADMINS": "新增管理員",
     "HEADING_SETUP_COMPLETED": "設定完成。",
-    "SUBHEADING_SETUP_LOG": "設定日誌"
+    "SUBHEADING_SETUP_LOG": "設定日誌",
+    "TITLE_SITE_MISMATCH_REFUSED": "已封鎖您的網站副本",
+    "DESC_SITE_MISMATCH_REFUSED": "位於 <b>[refusedSite]</b> 的網站使用了此整合，但該整合屬於 <b>[registeredSite]</b>，因此我們沒有與其同步。這通常是一個測試環境（staging）副本。如果您的網站已遷移到該位址，請在該網站的 WordPress 管理後台開啟 FastComments，然後選擇「網站已遷移」。",
+    "TITLE_TOKEN_DOMAIN_UPDATED": "網站位址已變更",
+    "DESC_TOKEN_DOMAIN_UPDATED": "整合已從 <b>[from]</b> 遷移到 <b>[to]</b>。"
 }
