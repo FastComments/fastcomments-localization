@@ -94,6 +94,7 @@
     "MODEL_HEADING": "Model",
     "MODEL_LABEL": "LLM model",
     "MODEL_OPTION_GLM_LATEST": "z.ai GLM (latest)",
+    "MODEL_OPTION_DEEPSEEK_LATEST": "DeepSeek (latest)",
     "MAX_TOKENS_LABEL": "Max tokens per trigger",
     "MAX_TOKENS_HINT": "Total token budget for one agent run, summed across the whole tool-loop. Higher values let the agent take more tool-calling turns before being cut off; individual LLM responses are still capped separately. Leave blank for the default ([default]).",
     "BUDGET_HEADING": "Budget",

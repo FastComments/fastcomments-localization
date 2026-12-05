@@ -183,7 +183,7 @@
     "FAQ_Q_DRY_RUN": "How does dry-run mode work?",
     "FAQ_A_DRY_RUN": "An agent in dry-run runs end-to-end against every matching trigger. It picks tools, generates reasoning, decides on an action, but the action is never executed. Every run is logged so you can review what it would have done before flipping it to enabled.",
     "FAQ_Q_MODELS": "Which model do agents use?",
-    "FAQ_A_MODELS": "Agents always run on the latest z.ai GLM model, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
+    "FAQ_A_MODELS": "Each agent runs on the latest z.ai GLM or DeepSeek model, whichever you pick, hosted by a provider that doesn't train on your data. When a new version comes out we test it, then move your agents to it automatically.",
     "FAQ_Q_BUDGET": "How do budget caps work?",
     "FAQ_A_BUDGET": "Each agent has its own daily and monthly cap, and your account has a rollup. When an agent crosses its cap, it pauses; alerts go out to billing admins at every percentage you've configured. Skipped triggers stay logged so you know exactly what was missed.",
     "FAQ_Q_EU_DSA": "How are you DSA-ready?",

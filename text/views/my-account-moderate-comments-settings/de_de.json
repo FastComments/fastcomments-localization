@@ -59,5 +59,6 @@
     "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Mindestlänge für die Wiederholungsprüfung",
     "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Kommentare, die kürzer als diese Zeichenanzahl sind, werden nicht auf Wiederholungen geprüft. Lassen Sie den Wert auf 0, um jeden Kommentar zu prüfen (empfohlen, erkennt Spam wie wiederholte einzelne Zeichen). Erhöhen Sie diesen Wert (z. B. auf 10), wenn Sie Webinare oder Fragerunden veranstalten, bei denen kurze, wiederholte Kommentare wie „Ja“ oder „Nein“ erwartet werden.",
     "HUMAN_MODERATION_NOTE": "Brauchen Sie Unterstützung in der Warteschlange? FastComments bietet auch <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">menschliche Moderationsdienste</a> an: Unsere Moderatoren arbeiten gemäß Ihren Richtlinien mit Ihren KI-Agenten zusammen.",
-    "LLM_MODEL_GLM_LATEST": "z.ai GLM (neueste Version)"
+    "LLM_MODEL_GLM_LATEST": "z.ai GLM (neueste Version)",
+    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (neueste Version)"
 }

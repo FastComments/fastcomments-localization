@@ -183,7 +183,7 @@
     "FAQ_Q_MODELS": "Jakiego modelu używają agenci?",
     "FAQ_Q_BUDGET": "Jak działają limity budżetowe?",
     "FAQ_A_DRY_RUN": "Agent w trybie próbnym przeprowadza cały proces dla każdego pasującego wyzwalacza. Wybiera narzędzia, generuje uzasadnienie, podejmuje decyzję o działaniu, ale działanie to nigdy nie jest wykonywane. Każde uruchomienie jest rejestrowane, dzięki czemu możesz sprawdzić, co by zrobił, zanim go włączysz.",
-    "FAQ_A_MODELS": "Agenci zawsze korzystają z najnowszego modelu z.ai GLM, hostowanego przez dostawcę, który nie trenuje modeli AI na Twoich danych. Gdy pojawia się nowa wersja, testujemy ją, a następnie automatycznie przenosimy na nią Twoich agentów.",
+    "FAQ_A_MODELS": "Każdy agent działa w oparciu o najnowszy model z.ai GLM lub DeepSeek, w zależności od Twojego wyboru, hostowany przez dostawcę, który nie trenuje modeli AI na Twoich danych. Gdy pojawia się nowa wersja, testujemy ją, a następnie automatycznie przenosimy na nią Twoich agentów.",
     "FAQ_A_BUDGET": "Każdy agent ma swój własny dzienny i miesięczny limit, a Twoje konto ma funkcję zbiorczą. Gdy agent przekroczy limit, zostaje wstrzymany; alerty są wysyłane do administratorów ds. rozliczeń przy każdym skonfigurowanym procencie. Pominięte wyzwalacze są rejestrowane, dzięki czemu dokładnie wiesz, co zostało pominięte.",
     "FAQ_Q_REPLAY": "Czy mogę przetestować agenta przed jego włączeniem?",
     "FAQ_Q_EU_DSA": "Jak jesteś gotowy na DSA?",

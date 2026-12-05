@@ -185,7 +185,7 @@
     "FAQ_A_BUDGET": "Chaque agent dispose de ses propres plafonds journaliers et mensuels, cumulés sur votre compte. Lorsqu'un agent dépasse son plafond, son activité est suspendue ; des alertes sont envoyées aux administrateurs de facturation à chaque palier de dépassement configuré. Les alertes ignorées sont enregistrées afin que vous sachiez précisément ce qui a été manqué.",
     "FAQ_A_EU_DSA": "L'article 17 du règlement européen sur les services numériques (DSA) exige un examen humain des suspensions d'utilisateurs. Dans la région UE, l'outil de bannissement est soumis à la file d'approbation et ne peut être entièrement automatisé. Il s'agit d'une règle de la plateforme que nous appliquons, et non d'un paramètre que vous pouvez désactiver. Chaque action est enregistrée avec sa justification et le nom de l'examinateur, à des fins d'audit.",
     "FAQ_Q_EU_DSA": "Êtes-vous prêt pour le DSA ?",
-    "FAQ_A_MODELS": "Les agents fonctionnent toujours avec le modèle GLM le plus récent de z.ai, hébergé par un fournisseur qui n'entraîne pas de modèles d'IA sur vos données. Dès qu'une nouvelle version est disponible, nous la testons, puis nous y migrons automatiquement vos agents.",
+    "FAQ_A_MODELS": "Chaque agent s'exécute sur le modèle z.ai GLM ou DeepSeek le plus récent, selon votre choix, hébergé par un fournisseur qui n'entraîne pas de modèles d'IA sur vos données. Dès la sortie d'une nouvelle version, nous la testons, puis nous y migrons automatiquement vos agents.",
     "FAQ_Q_REPLAY": "Puis-je tester un agent avant de l'activer ?",
     "FAQ_Q_PROMPT": "Puis-je proposer mon propre sujet et mes propres règles ?",
     "FINAL_CTA_HEADING_LIGHT": "Levez votre premier agent ",

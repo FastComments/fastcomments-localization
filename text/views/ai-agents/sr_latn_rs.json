@@ -119,7 +119,7 @@
     "FAQ_Q_BUDGET": "Kako funkcionišu budžetske kape?",
     "FAQ_A_DRY_RUN": "Agent u probnom režimu radi od početka do kraja na svakom odgovarajućem okidaču. Bira alate, generiše obrazloženje, odlučuje o akciji, ali se akcija nikada ne izvršava. Svako izvršavanje se beleži tako da možete pregledati šta bi uradio pre nego što ga prebacite na omogućeno.",
     "FAQ_Q_EU_DSA": "Kako ste spremni za DSA?",
-    "FAQ_A_MODELS": "Agenti uvek rade na najnovijem z.ai GLM modelu, koji hostuje provajder koji ne obučava AI modele na vašim podacima. Kada izađe nova verzija, testiramo je, a zatim automatski prebacujemo vaše agente na nju.",
+    "FAQ_A_MODELS": "Svaki agent radi na najnovijem z.ai GLM ili DeepSeek modelu, koji god da izaberete, a hostuje ga provajder koji ne obučava AI modele na vašim podacima. Kada izađe nova verzija, testiramo je, a zatim automatski prebacujemo vaše agente na nju.",
     "FAQ_Q_REPLAY": "Mogu li testirati agenta pre nego što ga uključite?",
     "FAQ_Q_PROMPT": "Mogu li da donesem sopstveni upit i pravila?",
     "FAQ_A_BUDGET": "Svaki agent ima svoje dnevno i mesečno ograničenje, a vaš nalog ima zbirno ograničenje. Kada agent pređe svoje ograničenje, pauzira se; upozorenja se šalju administratorima za naplatu na svakom procentu koji ste podesili. Preskočeni okidači ostaju zabeleženi, tako da tačno znate šta je propušteno.",

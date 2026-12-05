@@ -186,7 +186,7 @@
     "FAQ_Q_REPLAY": "Mogu li testirati agenta prije nego što ga uključim?",
     "FAQ_Q_MODELS": "Koji model koriste agenti?",
     "FAQ_A_EU_DSA": "Članak 17. Akta EU-a o digitalnim uslugama (DSA) zahtijeva ljudski pregled suspenzija korisnika. U regiji EU, alat 'ban' zaključan je iza reda čekanja za odobrenje i ne može se u potpunosti automatizirati. To je pravilo na razini platforme koje provodimo, a ne postavka koju možete onemogućiti. Svaka se radnja bilježi s obrazloženjem i recenzentom za revizijski trag.",
-    "FAQ_A_MODELS": "Agenti uvijek rade na najnovijem z.ai GLM modelu, koji hostira pružatelj usluga koji ne obučava AI modele na vašim podacima. Kada izađe nova verzija, testiramo je, a zatim automatski prebacujemo vaše agente na nju.",
+    "FAQ_A_MODELS": "Svaki agent radi na najnovijem z.ai GLM ili DeepSeek modelu, koji god odaberete, a hostira ga pružatelj usluga koji ne obučava AI modele na vašim podacima. Kada izađe nova verzija, testiramo je, a zatim automatski prebacujemo vaše agente na nju.",
     "FAQ_A_BUDGET": "Svaki agent ima svoje dnevno i mjesečno ograničenje, a vaš račun ima zbirni prikaz. Kada agent prijeđe svoje ograničenje, pauzira se; upozorenja se šalju administratorima naplate za svaki postotak koji ste konfigurirali. Preskočeni okidači ostaju zabilježeni tako da točno znate što je propušteno.",
     "FAQ_A_REPLAY": "Da. Funkcija ponavljanja pokreće agenta u odnosu na vaše povijesne komentare, do 90 dana unatrag, i prikazuje vam podudaranja, delte i neslaganja u odnosu na prethodni ishod. Prije početka vidite procjenu troškova i možete postaviti fiksno ograničenje koje prekida pokretanje ako premaši vrijednost.",
     "FAQ_Q_PROMPT": "Mogu li donijeti vlastitu temu i pravila?",
