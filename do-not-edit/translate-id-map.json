@@ -21,7 +21,7 @@
         "tenant-free-trial-expired-reminder": 10,
         "tenant-free-trial-half-done-reminder": 24,
         "comment-count": 6,
-        "comment-ui": 649,
+        "comment-ui": 653,
         "recent-comments": 39,
         "top-pages": 3,
         "recent-discussions": 3,
@@ -1606,7 +1606,11 @@
         "t378": "USER_ACTIVITY_PRIVATE",
         "t379": "BLOCKED_BY_USER",
         "t380": "TOS_REQUIRED",
-        "t425": "SSO_USER_LIMIT_REACHED"
+        "t425": "SSO_USER_LIMIT_REACHED",
+        "t650": "SSO_EXPIRED",
+        "t651": "SSO_EXPIRED_LOG_IN",
+        "t652": "RELOAD_PAGE",
+        "t653": "LIVE_STOPPED"
     },
     "tenant-signup-welcome": {
         "t1": "INTRO",
