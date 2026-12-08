@@ -21,7 +21,7 @@
         "tenant-free-trial-expired-reminder": 10,
         "tenant-free-trial-half-done-reminder": 24,
         "comment-count": 6,
-        "comment-ui": 653,
+        "comment-ui": 659,
         "recent-comments": 39,
         "top-pages": 3,
         "recent-discussions": 3,
@@ -87,7 +87,7 @@
         "tenant-traffic-tile": 6,
         "tenant-users-online-tile": 7,
         "undo-toast": 4,
-        "packages": 75,
+        "packages": 78,
         "amptest": 2,
         "auth-login-link-failure": 5,
         "auth-my-account-integration-confirm": 16,
@@ -121,11 +121,11 @@
         "layout-v2": 1,
         "login-failure": 6,
         "login-forgot-username": 12,
-        "login-request-failure": 19,
+        "login-request-failure": 23,
         "login-request-region-confirm": 9,
         "login-request-success": 7,
         "login-success": 9,
-        "login-two-factor": 22,
+        "login-two-factor": 32,
         "maintenance-page": 4,
         "marketing_common": 178,
         "moderator-join-failure": 9,
@@ -1577,7 +1577,13 @@
         "t617": "ERROR_QUESTION_VALUE_NOT_NUMERIC",
         "t618": "ERROR_QUESTION_VALUE_OUT_OF_RANGE",
         "t641": "QUESTION_FILTER_TITLE",
-        "t642": "QUESTION_FILTER_CLEAR"
+        "t642": "QUESTION_FILTER_CLEAR",
+        "t654": "STAR_LABEL_SINGULAR",
+        "t655": "STAR_LABEL_PLURAL",
+        "t656": "STAR_LABEL_PLURAL_T",
+        "t657": "STAR_LABEL_PLURAL_F",
+        "t658": "STAR_LABEL_PLURAL_M",
+        "t659": "STAR_LABEL_PLURAL_O"
     },
     "comment-ui-errors": {
         "t306": "RATE_LIMITED",
@@ -2485,7 +2491,10 @@
         "t72": "SHOPIFY_BUSINESS_FEATURE_5",
         "t73": "SHOPIFY_BUSINESS_FEATURE_6",
         "t74": "SHOPIFY_BUSINESS_FEATURE_7",
-        "t75": "ADV_FEATURE_7"
+        "t75": "ADV_FEATURE_7",
+        "t76": "MINI_NAME",
+        "t77": "PLUS_NAME",
+        "t78": "PLUS_FOR_WHO"
     },
     "amptest": {
         "t1": "PAGE_TITLE",
@@ -3706,7 +3715,11 @@
         "t16": "ERROR_EMAIL_REQUIRED",
         "t17": "ERROR_EMAIL_TOO_LONG",
         "t18": "ERROR_INVALID_EMAIL",
-        "t19": "ERROR_USERNAME_TAKEN"
+        "t19": "ERROR_USERNAME_TAKEN",
+        "t20": "ERROR_2FA_SESSION_EXPIRED",
+        "t21": "ERROR_2FA_NO_METHODS",
+        "t22": "ERROR_2FA_TOO_MANY_ATTEMPTS",
+        "t23": "ERROR_2FA_LOAD_FAILED"
     },
     "login-request-region-confirm": {
         "t1": "PAGE_TITLE",
@@ -3761,7 +3774,17 @@
         "t19": "ATTEMPTS_REMAINING_O",
         "t20": "ATTEMPTS_REMAINING_F",
         "t21": "ATTEMPTS_REMAINING_T",
-        "t22": "ATTEMPTS_REMAINING_M"
+        "t22": "ATTEMPTS_REMAINING_M",
+        "t23": "ERROR_CODE_REQUIRED",
+        "t24": "ERROR_INVALID_CODE",
+        "t25": "ERROR_VERIFICATION_FAILED",
+        "t26": "ERROR_INVALID_METHOD",
+        "t27": "ERROR_SELECT_METHOD_FAILED",
+        "t28": "ERROR_SMS_SEND_FAILED",
+        "t29": "ERROR_SMS_SEND_FAILED_TRY_OTHER_METHOD",
+        "t30": "ERROR_NO_SMS_METHOD",
+        "t31": "ERROR_METHOD_NOT_SMS",
+        "t32": "SUCCESS_SMS_SENT"
     },
     "maintenance-page": {
         "t1": "PAGE_TITLE",
