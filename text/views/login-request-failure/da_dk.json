@@ -16,5 +16,9 @@
     "ERROR_EMAIL_REQUIRED": "Du skal oplyse en e-mail!",
     "ERROR_EMAIL_TOO_LONG": "Din e-mail skal være på under 1k tegn!",
     "ERROR_INVALID_EMAIL": "Det er ikke en gyldig e-mail!",
-    "ERROR_USERNAME_TAKEN": "Det brugernavn er allerede taget af en anden e-mail. Prøv et andet brugernavn."
+    "ERROR_USERNAME_TAKEN": "Det brugernavn er allerede taget af en anden e-mail. Prøv et andet brugernavn.",
+    "ERROR_2FA_SESSION_EXPIRED": "2FA-sessionen er udløbet. Log ind igen.",
+    "ERROR_2FA_NO_METHODS": "Ingen 2FA-metoder tilgængelige. Kontakt support.",
+    "ERROR_2FA_TOO_MANY_ATTEMPTS": "For mange mislykkede forsøg. Log ind igen.",
+    "ERROR_2FA_LOAD_FAILED": "2FA-bekræftelsen kunne ikke indlæses. Prøv igen."
 }

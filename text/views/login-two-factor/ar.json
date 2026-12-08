@@ -16,5 +16,15 @@
     "BUTTON_RESEND_SMS": "إعادة إرسال الرمز عبر SMS",
     "LINK_BACK_TO_LOGIN": "→ العودة إلى تسجيل الدخول",
     "BUTTON_USE_BACKUP_CODE": "استخدام الرمز الاحتياطي",
-    "LINK_USE_BACKUP_CODE": "استخدم رمزًا احتياطيًا بدلًا من ذلك"
+    "LINK_USE_BACKUP_CODE": "استخدم رمزًا احتياطيًا بدلًا من ذلك",
+    "ERROR_CODE_REQUIRED": "يرجى إدخال رمز التحقق.",
+    "ERROR_INVALID_CODE": "رمز غير صالح.",
+    "ERROR_VERIFICATION_FAILED": "فشل التحقق. يرجى المحاولة مرة أخرى.",
+    "ERROR_INVALID_METHOD": "طريقة المصادقة الثنائية المحددة غير صالحة.",
+    "ERROR_SELECT_METHOD_FAILED": "تعذر اختيار طريقة التحقق. يرجى المحاولة مرة أخرى.",
+    "ERROR_SMS_SEND_FAILED": "تعذر إرسال الرمز عبر SMS. يرجى المحاولة مرة أخرى.",
+    "ERROR_SMS_SEND_FAILED_TRY_OTHER_METHOD": "تعذر إرسال الرمز عبر SMS. يرجى تجربة طريقة أخرى.",
+    "ERROR_NO_SMS_METHOD": "لم يتم اختيار طريقة الرسالة النصية (SMS).",
+    "ERROR_METHOD_NOT_SMS": "الطريقة المحددة ليست رسالة نصية (SMS).",
+    "SUCCESS_SMS_SENT": "تم إرسال رمز جديد عبر SMS بنجاح."
 }

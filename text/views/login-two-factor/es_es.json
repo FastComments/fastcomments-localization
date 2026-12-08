@@ -17,5 +17,15 @@
     "BUTTON_BACK": "Atrás",
     "BUTTON_RESEND_SMS": "Reenviar código SMS",
     "LINK_USE_BACKUP_CODE": "Usar un código de respaldo en su lugar",
-    "LINK_BACK_TO_LOGIN": "← Volver al inicio de sesión"
+    "LINK_BACK_TO_LOGIN": "← Volver al inicio de sesión",
+    "ERROR_CODE_REQUIRED": "Introduce un código de verificación.",
+    "ERROR_INVALID_CODE": "Código no válido.",
+    "ERROR_VERIFICATION_FAILED": "La verificación ha fallado. Inténtalo de nuevo.",
+    "ERROR_INVALID_METHOD": "El método de verificación seleccionado no es válido.",
+    "ERROR_SELECT_METHOD_FAILED": "No se pudo seleccionar el método. Inténtalo de nuevo.",
+    "ERROR_SMS_SEND_FAILED": "No se pudo enviar el código SMS. Inténtalo de nuevo.",
+    "ERROR_SMS_SEND_FAILED_TRY_OTHER_METHOD": "No se pudo enviar el código SMS. Prueba con otro método.",
+    "ERROR_NO_SMS_METHOD": "No hay ningún método SMS seleccionado.",
+    "ERROR_METHOD_NOT_SMS": "El método seleccionado no es SMS.",
+    "SUCCESS_SMS_SENT": "Se ha enviado un nuevo código SMS."
 }

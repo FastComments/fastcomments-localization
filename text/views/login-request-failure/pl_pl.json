@@ -16,5 +16,9 @@
     "ERROR_EMAIL_REQUIRED": "Musisz podać adres e-mail!",
     "ERROR_EMAIL_TOO_LONG": "Twój adres e-mail musi mieć mniej niż 1 tys. znaków!",
     "ERROR_INVALID_EMAIL": "To nie jest prawidłowy adres e-mail!",
-    "ERROR_USERNAME_TAKEN": "Ta nazwa użytkownika jest już zajęta przez inny adres e-mail. Spróbuj użyć innej nazwy użytkownika."
+    "ERROR_USERNAME_TAKEN": "Ta nazwa użytkownika jest już zajęta przez inny adres e-mail. Spróbuj użyć innej nazwy użytkownika.",
+    "ERROR_2FA_SESSION_EXPIRED": "Sesja uwierzytelniania dwuskładnikowego wygasła. Zaloguj się ponownie.",
+    "ERROR_2FA_NO_METHODS": "Brak dostępnych metod weryfikacji. Skontaktuj się z pomocą techniczną.",
+    "ERROR_2FA_TOO_MANY_ATTEMPTS": "Zbyt wiele nieudanych prób. Zaloguj się ponownie.",
+    "ERROR_2FA_LOAD_FAILED": "Nie udało się wczytać uwierzytelniania dwuskładnikowego. Spróbuj ponownie."
 }

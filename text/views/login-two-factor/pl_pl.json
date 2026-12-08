@@ -18,5 +18,15 @@
     "BUTTON_BACK": "Z powrotem",
     "BUTTON_RESEND_SMS": "Wyślij ponownie kod SMS",
     "LINK_USE_BACKUP_CODE": "Zamiast tego użyj kodu zapasowego",
-    "LINK_BACK_TO_LOGIN": "← Powrót do logowania"
+    "LINK_BACK_TO_LOGIN": "← Powrót do logowania",
+    "ERROR_CODE_REQUIRED": "Wprowadź kod weryfikacyjny.",
+    "ERROR_INVALID_CODE": "Nieprawidłowy kod.",
+    "ERROR_VERIFICATION_FAILED": "Weryfikacja nie powiodła się. Spróbuj ponownie.",
+    "ERROR_INVALID_METHOD": "Wybrano nieprawidłową metodę weryfikacji.",
+    "ERROR_SELECT_METHOD_FAILED": "Nie udało się wybrać metody. Spróbuj ponownie.",
+    "ERROR_SMS_SEND_FAILED": "Nie udało się wysłać kodu SMS. Spróbuj ponownie.",
+    "ERROR_SMS_SEND_FAILED_TRY_OTHER_METHOD": "Nie udało się wysłać kodu SMS. Wybierz inną metodę.",
+    "ERROR_NO_SMS_METHOD": "Nie wybrano metody SMS.",
+    "ERROR_METHOD_NOT_SMS": "Wybrana metoda nie jest metodą SMS.",
+    "SUCCESS_SMS_SENT": "Nowy kod SMS został wysłany."
 }

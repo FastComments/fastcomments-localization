@@ -16,5 +16,9 @@
     "ERROR_EMAIL_REQUIRED": "您必须提供电子邮件地址！",
     "ERROR_EMAIL_TOO_LONG": "您的电子邮件字数必须少于 1000 个字符！",
     "ERROR_INVALID_EMAIL": "那不是一个有效的电子邮件地址！",
-    "ERROR_USERNAME_TAKEN": "该用户名已被其他邮箱占用。请尝试其他用户名。"
+    "ERROR_USERNAME_TAKEN": "该用户名已被其他邮箱占用。请尝试其他用户名。",
+    "ERROR_2FA_SESSION_EXPIRED": "双因素身份验证会话已过期。请重新登录。",
+    "ERROR_2FA_NO_METHODS": "没有可用的双因素身份验证方式。请联系客服。",
+    "ERROR_2FA_TOO_MANY_ATTEMPTS": "验证失败次数过多。请重新登录。",
+    "ERROR_2FA_LOAD_FAILED": "双因素身份验证页面加载失败。请重试。"
 }

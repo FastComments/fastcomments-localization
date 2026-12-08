@@ -16,5 +16,9 @@
     "ERROR_EMAIL_REQUIRED": "E-posta adresinizi mutlaka belirtmelisiniz!",
     "ERROR_EMAIL_TOO_LONG": "E-postanız 1000 karakterden kısa olmalıdır!",
     "ERROR_INVALID_EMAIL": "Bu geçerli bir e-posta adresi değil!",
-    "ERROR_USERNAME_TAKEN": "Bu kullanıcı adı zaten başka bir e-posta adresi tarafından kullanılıyor. Lütfen farklı bir kullanıcı adı deneyin."
+    "ERROR_USERNAME_TAKEN": "Bu kullanıcı adı zaten başka bir e-posta adresi tarafından kullanılıyor. Lütfen farklı bir kullanıcı adı deneyin.",
+    "ERROR_2FA_SESSION_EXPIRED": "İki faktörlü kimlik doğrulama oturumunun süresi doldu. Lütfen tekrar giriş yapın.",
+    "ERROR_2FA_NO_METHODS": "Kullanılabilir bir doğrulama yöntemi yok. Lütfen destek ekibimizle iletişime geçin.",
+    "ERROR_2FA_TOO_MANY_ATTEMPTS": "Çok fazla başarısız deneme yapıldı. Lütfen tekrar giriş yapın.",
+    "ERROR_2FA_LOAD_FAILED": "İki faktörlü kimlik doğrulama yüklenemedi. Lütfen tekrar deneyin."
 }

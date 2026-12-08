@@ -17,5 +17,15 @@
     "BUTTON_BACK": "Обратно",
     "BUTTON_RESEND_SMS": "Изпрати отново SMS код",
     "LINK_USE_BACKUP_CODE": "Използвайте резервен код вместо това",
-    "LINK_BACK_TO_LOGIN": "← Обратно към вход"
+    "LINK_BACK_TO_LOGIN": "← Обратно към вход",
+    "ERROR_CODE_REQUIRED": "Моля, въведете код за потвърждение.",
+    "ERROR_INVALID_CODE": "Невалиден код.",
+    "ERROR_VERIFICATION_FAILED": "Проверката не бе успешна. Моля, опитайте отново.",
+    "ERROR_INVALID_METHOD": "Избран е невалиден метод за двуфакторно удостоверяване.",
+    "ERROR_SELECT_METHOD_FAILED": "Методът за проверка не можа да бъде избран. Моля, опитайте отново.",
+    "ERROR_SMS_SEND_FAILED": "SMS кодът не можа да бъде изпратен. Моля, опитайте отново.",
+    "ERROR_SMS_SEND_FAILED_TRY_OTHER_METHOD": "SMS кодът не можа да бъде изпратен. Моля, изберете друг метод за проверка.",
+    "ERROR_NO_SMS_METHOD": "Не е избран метод за проверка чрез SMS.",
+    "ERROR_METHOD_NOT_SMS": "Избраният метод за проверка не е SMS.",
+    "SUCCESS_SMS_SENT": "Нов SMS код е изпратен успешно."
 }

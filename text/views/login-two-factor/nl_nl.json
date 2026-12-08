@@ -17,5 +17,15 @@
     "BUTTON_BACK": "Terug",
     "BUTTON_RESEND_SMS": "SMS-code opnieuw verzenden",
     "LINK_USE_BACKUP_CODE": "Gebruik in plaats daarvan een back-upcode.",
-    "LINK_BACK_TO_LOGIN": "← Terug naar inloggen"
+    "LINK_BACK_TO_LOGIN": "← Terug naar inloggen",
+    "ERROR_CODE_REQUIRED": "Voer een verificatiecode in.",
+    "ERROR_INVALID_CODE": "Ongeldige code.",
+    "ERROR_VERIFICATION_FAILED": "Verificatie mislukt. Probeer het opnieuw.",
+    "ERROR_INVALID_METHOD": "Ongeldige 2FA-methode geselecteerd.",
+    "ERROR_SELECT_METHOD_FAILED": "Selecteren van de methode is mislukt. Probeer het opnieuw.",
+    "ERROR_SMS_SEND_FAILED": "Verzenden van de SMS-code is mislukt. Probeer het opnieuw.",
+    "ERROR_SMS_SEND_FAILED_TRY_OTHER_METHOD": "Verzenden van de SMS-code is mislukt. Probeer een andere methode.",
+    "ERROR_NO_SMS_METHOD": "Geen SMS-methode geselecteerd.",
+    "ERROR_METHOD_NOT_SMS": "De geselecteerde methode is geen SMS-methode.",
+    "SUCCESS_SMS_SENT": "Nieuwe SMS-code is verzonden."
 }

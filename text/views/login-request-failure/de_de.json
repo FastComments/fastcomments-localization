@@ -16,5 +16,9 @@
     "ERROR_EMAIL_REQUIRED": "Sie müssen eine E-Mail-Adresse angeben!",
     "ERROR_EMAIL_TOO_LONG": "Ihre E-Mail darf maximal 1000 Zeichen lang sein!",
     "ERROR_INVALID_EMAIL": "Das ist keine gültige E-Mail-Adresse!",
-    "ERROR_USERNAME_TAKEN": "Dieser Benutzername ist bereits von einer anderen E-Mail-Adresse vergeben. Bitte versuchen Sie es mit einem anderen Benutzernamen."
+    "ERROR_USERNAME_TAKEN": "Dieser Benutzername ist bereits von einer anderen E-Mail-Adresse vergeben. Bitte versuchen Sie es mit einem anderen Benutzernamen.",
+    "ERROR_2FA_SESSION_EXPIRED": "Die 2FA-Sitzung ist abgelaufen. Bitte melden Sie sich erneut an.",
+    "ERROR_2FA_NO_METHODS": "Keine 2FA-Methoden verfügbar. Bitte wenden Sie sich an den Support.",
+    "ERROR_2FA_TOO_MANY_ATTEMPTS": "Zu viele fehlgeschlagene Versuche. Bitte melden Sie sich erneut an.",
+    "ERROR_2FA_LOAD_FAILED": "Die 2FA-Verifizierung konnte nicht geladen werden. Bitte versuchen Sie es erneut."
 }

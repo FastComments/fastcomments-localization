@@ -16,5 +16,15 @@
     "BUTTON_BACK": "Tilbage",
     "BUTTON_RESEND_SMS": "Send SMS-kode igen",
     "LINK_USE_BACKUP_CODE": "Brug en backupkode i stedet",
-    "LINK_BACK_TO_LOGIN": "← Tilbage til login"
+    "LINK_BACK_TO_LOGIN": "← Tilbage til login",
+    "ERROR_CODE_REQUIRED": "Indtast en bekræftelseskode.",
+    "ERROR_INVALID_CODE": "Ugyldig kode.",
+    "ERROR_VERIFICATION_FAILED": "Bekræftelsen mislykkedes. Prøv igen.",
+    "ERROR_INVALID_METHOD": "Ugyldig 2FA-metode valgt.",
+    "ERROR_SELECT_METHOD_FAILED": "Metoden kunne ikke vælges. Prøv igen.",
+    "ERROR_SMS_SEND_FAILED": "SMS-koden kunne ikke sendes. Prøv igen.",
+    "ERROR_SMS_SEND_FAILED_TRY_OTHER_METHOD": "SMS-koden kunne ikke sendes. Prøv en anden metode.",
+    "ERROR_NO_SMS_METHOD": "Ingen SMS-metode valgt.",
+    "ERROR_METHOD_NOT_SMS": "Den valgte metode er ikke SMS.",
+    "SUCCESS_SMS_SENT": "En ny SMS-kode er sendt."
 }

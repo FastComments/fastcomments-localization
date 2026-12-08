@@ -16,5 +16,15 @@
     "BUTTON_BACK": "Geri",
     "BUTTON_RESEND_SMS": "SMS kodunu yeniden gönder",
     "LINK_USE_BACKUP_CODE": "Bunun yerine yedek kod kullanın.",
-    "LINK_BACK_TO_LOGIN": "← Giriş sayfasına geri dön"
+    "LINK_BACK_TO_LOGIN": "← Giriş sayfasına geri dön",
+    "ERROR_CODE_REQUIRED": "Lütfen doğrulama kodunuzu girin.",
+    "ERROR_INVALID_CODE": "Geçersiz kod.",
+    "ERROR_VERIFICATION_FAILED": "Doğrulama başarısız oldu. Lütfen tekrar deneyin.",
+    "ERROR_INVALID_METHOD": "Seçilen doğrulama yöntemi geçersiz.",
+    "ERROR_SELECT_METHOD_FAILED": "Yöntem seçilemedi. Lütfen tekrar deneyin.",
+    "ERROR_SMS_SEND_FAILED": "SMS kodu gönderilemedi. Lütfen tekrar deneyin.",
+    "ERROR_SMS_SEND_FAILED_TRY_OTHER_METHOD": "SMS kodu gönderilemedi. Lütfen farklı bir yöntem deneyin.",
+    "ERROR_NO_SMS_METHOD": "SMS yöntemi seçilmedi.",
+    "ERROR_METHOD_NOT_SMS": "Seçilen yöntem SMS değil.",
+    "SUCCESS_SMS_SENT": "Yeni SMS kodu başarıyla gönderildi."
 }

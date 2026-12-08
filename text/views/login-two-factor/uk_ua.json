@@ -18,5 +18,15 @@
     "BUTTON_BACK": "Назад",
     "BUTTON_RESEND_SMS": "Повторно надіслати SMS-код",
     "LINK_USE_BACKUP_CODE": "Використайте резервний код",
-    "LINK_BACK_TO_LOGIN": "← Назад до входу"
+    "LINK_BACK_TO_LOGIN": "← Назад до входу",
+    "ERROR_CODE_REQUIRED": "Введіть код підтвердження.",
+    "ERROR_INVALID_CODE": "Неправильний код.",
+    "ERROR_VERIFICATION_FAILED": "Не вдалося виконати перевірку. Спробуйте ще раз.",
+    "ERROR_INVALID_METHOD": "Вибрано недійсний спосіб двофакторної автентифікації.",
+    "ERROR_SELECT_METHOD_FAILED": "Не вдалося вибрати спосіб підтвердження. Спробуйте ще раз.",
+    "ERROR_SMS_SEND_FAILED": "Не вдалося надіслати SMS-код. Спробуйте ще раз.",
+    "ERROR_SMS_SEND_FAILED_TRY_OTHER_METHOD": "Не вдалося надіслати SMS-код. Виберіть інший спосіб підтвердження.",
+    "ERROR_NO_SMS_METHOD": "Спосіб підтвердження через SMS не вибрано.",
+    "ERROR_METHOD_NOT_SMS": "Вибраний спосіб підтвердження не передбачає SMS.",
+    "SUCCESS_SMS_SENT": "Новий SMS-код успішно надіслано."
 }

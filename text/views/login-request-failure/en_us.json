@@ -16,5 +16,9 @@
     "ERROR_EMAIL_REQUIRED": "You must provide an email!",
     "ERROR_EMAIL_TOO_LONG": "Your email must be less than 1k characters!",
     "ERROR_INVALID_EMAIL": "That is not a valid email!",
-    "ERROR_USERNAME_TAKEN": "That username is already taken by a different email. Try a different username."
+    "ERROR_USERNAME_TAKEN": "That username is already taken by a different email. Try a different username.",
+    "ERROR_2FA_SESSION_EXPIRED": "2FA session expired. Please log in again.",
+    "ERROR_2FA_NO_METHODS": "No 2FA methods available. Please contact support.",
+    "ERROR_2FA_TOO_MANY_ATTEMPTS": "Too many failed attempts. Please log in again.",
+    "ERROR_2FA_LOAD_FAILED": "Failed to load 2FA verification. Please try again."
 }

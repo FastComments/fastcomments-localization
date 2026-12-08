@@ -17,5 +17,15 @@
     "BUTTON_BACK": "חזרה",
     "BUTTON_RESEND_SMS": "שליחת קוד SMS מחדש",
     "LINK_USE_BACKUP_CODE": "השתמש בקוד גיבוי במקום זאת",
-    "LINK_BACK_TO_LOGIN": "← חזרה להתחברות"
+    "LINK_BACK_TO_LOGIN": "← חזרה להתחברות",
+    "ERROR_CODE_REQUIRED": "יש להזין קוד אימות.",
+    "ERROR_INVALID_CODE": "קוד לא תקין.",
+    "ERROR_VERIFICATION_FAILED": "האימות נכשל. יש לנסות שוב.",
+    "ERROR_INVALID_METHOD": "שיטת האימות שנבחרה אינה תקינה.",
+    "ERROR_SELECT_METHOD_FAILED": "בחירת שיטת האימות נכשלה. יש לנסות שוב.",
+    "ERROR_SMS_SEND_FAILED": "שליחת קוד ה-SMS נכשלה. יש לנסות שוב.",
+    "ERROR_SMS_SEND_FAILED_TRY_OTHER_METHOD": "שליחת קוד ה-SMS נכשלה. יש לנסות שיטת אימות אחרת.",
+    "ERROR_NO_SMS_METHOD": "לא נבחרה שיטת אימות ב-SMS.",
+    "ERROR_METHOD_NOT_SMS": "השיטה שנבחרה אינה SMS.",
+    "SUCCESS_SMS_SENT": "קוד SMS חדש נשלח בהצלחה."
 }

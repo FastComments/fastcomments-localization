@@ -17,5 +17,15 @@
     "BUTTON_BACK": "Back",
     "BUTTON_RESEND_SMS": "Resend SMS Code",
     "LINK_USE_BACKUP_CODE": "Use a backup code instead",
-    "LINK_BACK_TO_LOGIN": "← Back to login"
+    "LINK_BACK_TO_LOGIN": "← Back to login",
+    "ERROR_CODE_REQUIRED": "Please provide a verification code.",
+    "ERROR_INVALID_CODE": "Invalid code.",
+    "ERROR_VERIFICATION_FAILED": "Verification failed. Please try again.",
+    "ERROR_INVALID_METHOD": "Invalid 2FA method selected.",
+    "ERROR_SELECT_METHOD_FAILED": "Failed to select method. Please try again.",
+    "ERROR_SMS_SEND_FAILED": "Failed to send SMS code. Please try again.",
+    "ERROR_SMS_SEND_FAILED_TRY_OTHER_METHOD": "Failed to send SMS code. Please try a different method.",
+    "ERROR_NO_SMS_METHOD": "No SMS method selected.",
+    "ERROR_METHOD_NOT_SMS": "Selected method is not SMS.",
+    "SUCCESS_SMS_SENT": "New SMS code sent successfully."
 }

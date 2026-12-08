@@ -18,5 +18,15 @@
     "BUTTON_BACK": "Povratak",
     "BUTTON_RESEND_SMS": "Ponovo pošalji SMS kod",
     "LINK_USE_BACKUP_CODE": "Umesto toga koristite rezervni kod",
-    "LINK_BACK_TO_LOGIN": "← Nazad na prijavu"
+    "LINK_BACK_TO_LOGIN": "← Nazad na prijavu",
+    "ERROR_CODE_REQUIRED": "Molimo Vas da unesete verifikacioni kod.",
+    "ERROR_INVALID_CODE": "Nevažeći kod.",
+    "ERROR_VERIFICATION_FAILED": "Verifikacija nije uspela. Pokušajte ponovo.",
+    "ERROR_INVALID_METHOD": "Izabran je nevažeći metod verifikacije.",
+    "ERROR_SELECT_METHOD_FAILED": "Izbor metoda verifikacije nije uspeo. Pokušajte ponovo.",
+    "ERROR_SMS_SEND_FAILED": "Slanje SMS koda nije uspelo. Pokušajte ponovo.",
+    "ERROR_SMS_SEND_FAILED_TRY_OTHER_METHOD": "Slanje SMS koda nije uspelo. Pokušajte sa drugim metodom verifikacije.",
+    "ERROR_NO_SMS_METHOD": "SMS nije izabran kao metod verifikacije.",
+    "ERROR_METHOD_NOT_SMS": "Izabrani metod verifikacije nije SMS.",
+    "SUCCESS_SMS_SENT": "Novi SMS kod je uspešno poslat."
 }

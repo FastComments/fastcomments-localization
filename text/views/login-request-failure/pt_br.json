@@ -16,5 +16,9 @@
     "ERROR_EMAIL_REQUIRED": "Você deve fornecer um e-mail!",
     "ERROR_EMAIL_TOO_LONG": "Seu e-mail deve ter menos de 1k caracteres!",
     "ERROR_INVALID_EMAIL": "Este não é um e-mail válido!",
-    "ERROR_USERNAME_TAKEN": "Este nome de usuário já está sendo usado por outro e-mail. Tente um nome de usuário diferente."
+    "ERROR_USERNAME_TAKEN": "Este nome de usuário já está sendo usado por outro e-mail. Tente um nome de usuário diferente.",
+    "ERROR_2FA_SESSION_EXPIRED": "A sessão de autenticação de dois fatores expirou. Por favor, faça login novamente.",
+    "ERROR_2FA_NO_METHODS": "Nenhum método de verificação disponível. Por favor, entre em contato com o suporte.",
+    "ERROR_2FA_TOO_MANY_ATTEMPTS": "Muitas tentativas malsucedidas. Por favor, faça login novamente.",
+    "ERROR_2FA_LOAD_FAILED": "Não foi possível carregar a verificação de dois fatores. Por favor, tente novamente."
 }
