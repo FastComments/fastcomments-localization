@@ -358,7 +358,7 @@
         "canvas-lms": 55,
         "my-account-canvas-lti-config": 118,
         "lti": 69,
-        "dashboard_nav": 1,
+        "dashboard_nav": 6,
         "my-account-canvas-lti-config-connect": 1,
         "my-account-canvas-lti-config-delete": 5,
         "my-account-canvas-lti-config-enable": 1,
@@ -10061,7 +10061,12 @@
         "t69": "FINAL_CTA_DESCRIPTION"
     },
     "dashboard_nav": {
-        "t1": "NAV_LTI_CONFIG"
+        "t1": "NAV_LTI_CONFIG",
+        "t2": "NAV_GET_CODE",
+        "t3": "NAV_WIDGETS",
+        "t4": "NAV_INSTALL_SEARCH_TERMS",
+        "t5": "NAV_GET_CODE_SEARCH_TERMS",
+        "t6": "NAV_WIDGETS_SEARCH_TERMS"
     },
     "my-account-canvas-lti-config-connect": {
         "t1": "PAGE_TITLE"

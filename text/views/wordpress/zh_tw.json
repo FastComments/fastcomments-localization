@@ -74,7 +74,7 @@
     "FAQ_WORDPRESS_MIGRATE_ANSWER": "是的。設定精靈包含一鍵匯入功能，可匯入您現有的 WordPress 評論，包括嵌套評論串、作者資訊和時間戳記。它也支援從 Disqus、Hyvor 和其他系統匯入，頭像和圖片也會自動遷移。",
     "FAQ_WORDPRESS_MIGRATE": "我可以匯入我現有的 WordPress 或 Disqus 評論嗎？",
     "FAQ_WORDPRESS_KEEP_DATA": "我還能擁有我之前的評論嗎？",
-    "FAQ_WORDPRESS_SERVER_LOAD_ANSWER": "沒錯，這正是網站切換的主要原因之一。 FastComments 透過其自身的全球基礎設施儲存和提供評論，因此您的 WordPress 伺服器無需在每次頁面載入時查詢資料庫並渲染評論串。該小部件透過 CDN 非同步載入，這在高流量文章中尤其重要。",
+    "FAQ_WORDPRESS_SERVER_LOAD_ANSWER": "沒錯，這正是網站轉換的主要原因之一。FastComments 透過其自身的全球基礎架構儲存和提供評論，因此您的 WordPress 伺服器無需在每次頁面載入時查詢資料庫並渲染評論串。該小工具透過 CDN 非同步載入，這在高流量文章中尤其重要。",
     "FAQ_WORDPRESS_KEEP_DATA_ANSWER": "始終如此。 FastComments 會託管您的評論，因此不會佔用您的伺服器資源，您可以選擇將評論同步回 WordPress 資料庫，持續同步，或在取消訂閱前進行一次性匯出。所有資料都不會被鎖定。",
     "FAQ_WORDPRESS_FREE_TRIAL": "有免費試用嗎？",
     "FAQ_WORDPRESS_SEO_ANSWER": "不會。FastComments 在伺服器端渲染評論（即使沒有 JavaScript），因此搜尋引擎仍然可以抓取和索引您的評論內容。如果您也想在本地保留一份副本，還可以選擇將評論同步到 WordPress 資料庫。",
