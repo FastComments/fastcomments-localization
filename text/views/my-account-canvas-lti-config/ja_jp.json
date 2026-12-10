@@ -97,5 +97,6 @@
     "STEP2_LMS_STEP_6": "キーを ON に設定し、プロンプトが表示されたら [許可] をクリックします。",
     "STEP2_LMS_STEP_7": "詳細列の番号をコピーします。これがクライアント ID です。",
     "TABLE_HEADER_CLIENT_ID": "クライアントID",
-    "TABLE_HEADER_DEPLOYMENT_ID": "デプロイメントID"
+    "TABLE_HEADER_DEPLOYMENT_ID": "デプロイメントID",
+    "VALIDATION_CLIENT_ID_IN_USE": "このクライアントIDは既に別のFastCommentsアカウントに接続されています。このアカウント用に作成した開発者キーのクライアントIDを正しくコピーしたことを確認してください。"
 }

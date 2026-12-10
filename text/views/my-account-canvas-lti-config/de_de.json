@@ -97,5 +97,6 @@
     "STEP2_REDIRECT_URI_INSTRUCTION": "Geben Sie diese URL beim Erstellen Ihres Entwicklerschlüssels im Feld „Umleitungs-URIs“ ein:",
     "STEP2_LMS_STEP_7": "Kopieren Sie die Nummer in der Spalte „Details“ – das ist Ihre Client-ID.",
     "TABLE_HEADER_CLIENT_ID": "Client-ID",
-    "TABLE_HEADER_DEPLOYMENT_ID": "Bereitstellungs-ID"
+    "TABLE_HEADER_DEPLOYMENT_ID": "Bereitstellungs-ID",
+    "VALIDATION_CLIENT_ID_IN_USE": "Diese Client-ID ist bereits mit einem anderen FastComments-Konto verknüpft. Bitte prüfen Sie, ob Sie die Client-ID des Entwicklerschlüssels kopiert haben, den Sie für dieses Konto erstellt haben."
 }

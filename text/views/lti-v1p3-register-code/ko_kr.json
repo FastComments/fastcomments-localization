@@ -1,0 +1,11 @@
+{
+    "SUBMIT": "연결",
+    "INSTRUCTION": "FastComments 계정에서 등록 코드를 복사하여 붙여넣어 설치를 완료하세요. 등록 코드를 얻으려면 FastComments에 로그인하고 LTI 1.3 구성 페이지를 열어 등록 URL을 생성하세요. 전체 URL을 붙여넣거나 URL 끝에 있는 코드만 붙여넣을 수 있습니다. 코드는 30분 후에 만료되며 한 번만 사용할 수 있습니다.",
+    "ERROR_INVALID_CODE": "해당 코드를 찾을 수 없거나, 만료되었거나, 이미 사용되었습니다. 새 등록 URL을 생성하여 다시 시도하세요.",
+    "CONNECTING_TO": "FastComments 연결 대상: [host]",
+    "CODE_LABEL": "등록 코드",
+    "DASHBOARD_LINK": "새 탭에서 LTI 1.3 구성 페이지 열기",
+    "PAGE_TITLE": "FastComments - 계정 연결하기",
+    "HEADING": "FastComments를 학습관리시스템(LMS)에 연결하세요",
+    "ERROR_PLATFORM_NOT_ALLOWED": "이 설치 링크는 Instructure의 Canvas에서만 작동합니다. 다른 LMS에 FastComments를 설치하려면 FastComments 계정의 LTI 1.3 구성 페이지에서 등록 URL을 생성하여 해당 LMS에 붙여넣으세요."
+}

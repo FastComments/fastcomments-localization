@@ -356,7 +356,7 @@
         "email-reply-error": 13,
         "user-internal-profile-dialog-component": 19,
         "canvas-lms": 55,
-        "my-account-canvas-lti-config": 118,
+        "my-account-canvas-lti-config": 119,
         "lti": 69,
         "dashboard_nav": 6,
         "my-account-canvas-lti-config-connect": 1,
@@ -448,7 +448,8 @@
         "my-account-billing-credits": 39,
         "subscription-cadence-check": 10,
         "subscription-frequency": 14,
-        "tenant-integration-site-moved": 10
+        "tenant-integration-site-moved": 10,
+        "lti-v1p3-register-code": 9
     },
     "commenter-comment-notification": {
         "t1": "INTRO",
@@ -9987,7 +9988,8 @@
         "t115": "STEP2_REDIRECT_URI_INSTRUCTION",
         "t116": "STEP2_LMS_STEP_7",
         "t117": "TABLE_HEADER_CLIENT_ID",
-        "t118": "TABLE_HEADER_DEPLOYMENT_ID"
+        "t118": "TABLE_HEADER_DEPLOYMENT_ID",
+        "t119": "VALIDATION_CLIENT_ID_IN_USE"
     },
     "lti": {
         "t1": "PAGE_TITLE",
@@ -13771,5 +13773,16 @@
         "t8": "NOT_YOU_PARAGRAPH",
         "t9": "BUTTON_TEXT_REMOVE_DOMAIN",
         "t10": "OUTRO"
+    },
+    "lti-v1p3-register-code": {
+        "t1": "PAGE_TITLE",
+        "t2": "HEADING",
+        "t3": "INSTRUCTION",
+        "t4": "DASHBOARD_LINK",
+        "t5": "CODE_LABEL",
+        "t6": "SUBMIT",
+        "t7": "ERROR_INVALID_CODE",
+        "t8": "CONNECTING_TO",
+        "t9": "ERROR_PLATFORM_NOT_ALLOWED"
     }
 }

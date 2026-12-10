@@ -97,5 +97,6 @@
     "DOCUMENTATION_TEXT": "هل تحتاج إلى مساعدة في إعداد LTI؟ اطلع على <a href=\"https://docs.fastcomments.com/guide-installation-canvas-lms.html\" target=\"_blank\">دليل إعداد Canvas LMS</a> أو تفضل بزيارة <a href=\"https://fastcomments.com/lti\" target=\"_blank\">صفحة LTI التعريفية</a> لمنصات إدارة التعلم الأخرى، أو <a href=\"/auth/my-account/help\">تواصل مع الدعم</a> للحصول على المساعدة.",
     "HELP_PLACEMENTS_MANAGEMENT": "بعد تغيير مواضع الظهور هنا، حدّث أيضًا قسم Placements في مفتاح المطور (Developer Key) في Canvas ليتطابق معها.",
     "HELP_PLACEMENT_EDITOR_BUTTON": "يمكن للمدرسين تضمين FastComments في الصفحات والاختبارات والإعلانات عبر شريط أدوات محرر المحتوى المنسق.",
-    "LABEL_PLACEMENT_EDITOR_BUTTON": "زر محرر المحتوى المنسق"
+    "LABEL_PLACEMENT_EDITOR_BUTTON": "زر محرر المحتوى المنسق",
+    "VALIDATION_CLIENT_ID_IN_USE": "معرّف العميل (Client ID) هذا مرتبط بالفعل بحساب FastComments آخر. تأكد من نسخ معرّف العميل الخاص بمفتاح المطور الذي أنشأته لهذا الحساب."
 }

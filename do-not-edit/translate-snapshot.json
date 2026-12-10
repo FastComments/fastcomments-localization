@@ -8015,7 +8015,8 @@
                 "STEP2_REDIRECT_URI_INSTRUCTION": "Enter this URL in the Redirect URIs field when creating your Developer Key:",
                 "STEP2_LMS_STEP_7": "Copy the number in the Details column — that is your Client ID.",
                 "TABLE_HEADER_CLIENT_ID": "Client ID",
-                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID"
+                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "lti": {
                 "PAGE_TITLE": "LTI 1.3 Commenting & Discussion Tool for Any LMS | FastComments",
@@ -10996,6 +10997,17 @@
                 "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
                 "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
                 "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
+            },
+            "lti-v1p3-register-code": {
+                "SUBMIT": "Connect",
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "HEADING": "Connect FastComments to your LMS",
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "CODE_LABEL": "Registration code",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS."
             }
         },
         "es_es": {
@@ -19013,7 +19025,8 @@
                 "STEP2_LMS_STEP_6": "Set the key to ON and click Allow when prompted.",
                 "STEP2_LMS_STEP_7": "Copy the number in the Details column — that is your Client ID.",
                 "TABLE_HEADER_CLIENT_ID": "Client ID",
-                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID"
+                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "lti": {
                 "PAGE_TITLE": "LTI 1.3 Commenting & Discussion Tool for Any LMS | FastComments",
@@ -21994,6 +22007,17 @@
                 "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
                 "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!",
                 "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back."
+            },
+            "lti-v1p3-register-code": {
+                "CODE_LABEL": "Registration code",
+                "SUBMIT": "Connect",
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "HEADING": "Connect FastComments to your LMS",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS."
             }
         },
         "pl_pl": {
@@ -29997,7 +30021,8 @@
                 "STEP2_REDIRECT_URI_HEADING": "Launch URL (Redirect URI)",
                 "STEP2_LMS_STEP_7": "Copy the number in the Details column — that is your Client ID.",
                 "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID",
-                "TABLE_HEADER_CLIENT_ID": "Client ID"
+                "TABLE_HEADER_CLIENT_ID": "Client ID",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "lti": {
                 "PAGE_TITLE": "LTI 1.3 Commenting & Discussion Tool for Any LMS | FastComments",
@@ -32978,6 +33003,17 @@
                 "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
                 "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
                 "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back."
+            },
+            "lti-v1p3-register-code": {
+                "HEADING": "Connect FastComments to your LMS",
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "SUBMIT": "Connect",
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "CODE_LABEL": "Registration code",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS."
             }
         },
         "de_de": {
@@ -40979,7 +41015,8 @@
                 "STEP2_REDIRECT_URI_INSTRUCTION": "Enter this URL in the Redirect URIs field when creating your Developer Key:",
                 "STEP2_LMS_STEP_7": "Copy the number in the Details column — that is your Client ID.",
                 "TABLE_HEADER_CLIENT_ID": "Client ID",
-                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID"
+                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "lti": {
                 "PAGE_TITLE": "LTI 1.3 Commenting & Discussion Tool for Any LMS | FastComments",
@@ -43960,6 +43997,17 @@
                 "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
                 "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
                 "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
+            },
+            "lti-v1p3-register-code": {
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "HEADING": "Connect FastComments to your LMS",
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "SUBMIT": "Connect",
+                "CODE_LABEL": "Registration code",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS."
             }
         },
         "it_it": {
@@ -51950,7 +51998,8 @@
                 "STEP2_REDIRECT_URI_INSTRUCTION": "Enter this URL in the Redirect URIs field when creating your Developer Key:",
                 "STEP2_LMS_STEP_7": "Copy the number in the Details column — that is your Client ID.",
                 "TABLE_HEADER_CLIENT_ID": "Client ID",
-                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID"
+                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "lti": {
                 "PAGE_TITLE": "LTI 1.3 Commenting & Discussion Tool for Any LMS | FastComments",
@@ -54931,6 +54980,17 @@
                 "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
                 "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
                 "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
+            },
+            "lti-v1p3-register-code": {
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "CODE_LABEL": "Registration code",
+                "HEADING": "Connect FastComments to your LMS",
+                "SUBMIT": "Connect",
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS."
             }
         },
         "ru_ru": {
@@ -62932,7 +62992,8 @@
                 "STEP2_REDIRECT_URI_INSTRUCTION": "Enter this URL in the Redirect URIs field when creating your Developer Key:",
                 "STEP2_LMS_STEP_7": "Copy the number in the Details column — that is your Client ID.",
                 "TABLE_HEADER_CLIENT_ID": "Client ID",
-                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID"
+                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "lti": {
                 "PAGE_TITLE": "LTI 1.3 Commenting & Discussion Tool for Any LMS | FastComments",
@@ -65913,6 +65974,17 @@
                 "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
                 "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
                 "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
+            },
+            "lti-v1p3-register-code": {
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "SUBMIT": "Connect",
+                "HEADING": "Connect FastComments to your LMS",
+                "CODE_LABEL": "Registration code",
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS."
             }
         },
         "pt_br": {
@@ -73226,7 +73298,8 @@
                 "STEP2_REDIRECT_URI_HEADING": "Launch URL (Redirect URI)",
                 "STEP2_LMS_STEP_7": "Copy the number in the Details column — that is your Client ID.",
                 "TABLE_HEADER_CLIENT_ID": "Client ID",
-                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID"
+                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "lti": {
                 "PAGE_TITLE": "LTI 1.3 Commenting & Discussion Tool for Any LMS | FastComments",
@@ -76215,6 +76288,17 @@
                 "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
                 "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
                 "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>."
+            },
+            "lti-v1p3-register-code": {
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "HEADING": "Connect FastComments to your LMS",
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "CODE_LABEL": "Registration code",
+                "SUBMIT": "Connect",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS."
             }
         },
         "ja_jp": {
@@ -84209,7 +84293,8 @@
                 "STEP2_LMS_STEP_6": "Set the key to ON and click Allow when prompted.",
                 "STEP2_LMS_STEP_7": "Copy the number in the Details column — that is your Client ID.",
                 "TABLE_HEADER_CLIENT_ID": "Client ID",
-                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID"
+                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "lti": {
                 "PAGE_TITLE": "LTI 1.3 Commenting & Discussion Tool for Any LMS | FastComments",
@@ -87190,6 +87275,17 @@
                 "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
                 "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
                 "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>."
+            },
+            "lti-v1p3-register-code": {
+                "CODE_LABEL": "Registration code",
+                "SUBMIT": "Connect",
+                "HEADING": "Connect FastComments to your LMS",
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS."
             }
         },
         "tr_tr": {
@@ -95184,7 +95280,8 @@
                 "STEP2_REDIRECT_URI_INSTRUCTION": "Enter this URL in the Redirect URIs field when creating your Developer Key:",
                 "STEP2_LMS_STEP_7": "Copy the number in the Details column — that is your Client ID.",
                 "TABLE_HEADER_CLIENT_ID": "Client ID",
-                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID"
+                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "lti": {
                 "PAGE_TITLE": "LTI 1.3 Commenting & Discussion Tool for Any LMS | FastComments",
@@ -98165,6 +98262,17 @@
                 "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
                 "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
                 "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>."
+            },
+            "lti-v1p3-register-code": {
+                "HEADING": "Connect FastComments to your LMS",
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "SUBMIT": "Connect",
+                "CODE_LABEL": "Registration code",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS."
             }
         },
         "zh_cn": {
@@ -106158,7 +106266,8 @@
                 "STEP2_REDIRECT_URI_HEADING": "Launch URL (Redirect URI)",
                 "STEP2_LMS_STEP_7": "Copy the number in the Details column — that is your Client ID.",
                 "TABLE_HEADER_CLIENT_ID": "Client ID",
-                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID"
+                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "lti": {
                 "PAGE_TITLE": "LTI 1.3 Commenting & Discussion Tool for Any LMS | FastComments",
@@ -109139,6 +109248,17 @@
                 "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
                 "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
                 "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
+            },
+            "lti-v1p3-register-code": {
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "HEADING": "Connect FastComments to your LMS",
+                "CODE_LABEL": "Registration code",
+                "SUBMIT": "Connect",
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS."
             }
         },
         "ko_kr": {
@@ -117131,7 +117251,8 @@
                 "STEP2_LMS_STEP_6": "Set the key to ON and click Allow when prompted.",
                 "STEP2_LMS_STEP_7": "Copy the number in the Details column — that is your Client ID.",
                 "TABLE_HEADER_CLIENT_ID": "Client ID",
-                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID"
+                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "lti": {
                 "PAGE_TITLE": "LTI 1.3 Commenting & Discussion Tool for Any LMS | FastComments",
@@ -120112,6 +120233,17 @@
                 "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
                 "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
                 "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
+            },
+            "lti-v1p3-register-code": {
+                "SUBMIT": "Connect",
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "CODE_LABEL": "Registration code",
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "HEADING": "Connect FastComments to your LMS",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS."
             }
         },
         "zh_tw": {
@@ -128103,7 +128235,8 @@
                 "STEP2_LMS_STEP_6": "Set the key to ON and click Allow when prompted.",
                 "STEP2_LMS_STEP_7": "Copy the number in the Details column — that is your Client ID.",
                 "TABLE_HEADER_CLIENT_ID": "Client ID",
-                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID"
+                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "lti": {
                 "PAGE_TITLE": "LTI 1.3 Commenting & Discussion Tool for Any LMS | FastComments",
@@ -131084,6 +131217,17 @@
                 "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!",
                 "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
                 "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back."
+            },
+            "lti-v1p3-register-code": {
+                "CODE_LABEL": "Registration code",
+                "SUBMIT": "Connect",
+                "HEADING": "Connect FastComments to your LMS",
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS."
             }
         },
         "he": {
@@ -139075,7 +139219,8 @@
                 "STEP2_REDIRECT_URI_INSTRUCTION": "Enter this URL in the Redirect URIs field when creating your Developer Key:",
                 "STEP2_LMS_STEP_7": "Copy the number in the Details column — that is your Client ID.",
                 "TABLE_HEADER_CLIENT_ID": "Client ID",
-                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID"
+                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "lti": {
                 "PAGE_TITLE": "LTI 1.3 Commenting & Discussion Tool for Any LMS | FastComments",
@@ -142056,6 +142201,17 @@
                 "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
                 "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!",
                 "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back."
+            },
+            "lti-v1p3-register-code": {
+                "HEADING": "Connect FastComments to your LMS",
+                "SUBMIT": "Connect",
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "CODE_LABEL": "Registration code",
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS."
             }
         },
         "hr_hr": {
@@ -150047,7 +150203,8 @@
                 "STEP2_REDIRECT_URI_INSTRUCTION": "Enter this URL in the Redirect URIs field when creating your Developer Key:",
                 "STEP2_LMS_STEP_7": "Copy the number in the Details column — that is your Client ID.",
                 "TABLE_HEADER_CLIENT_ID": "Client ID",
-                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID"
+                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "lti": {
                 "PAGE_TITLE": "LTI 1.3 Commenting & Discussion Tool for Any LMS | FastComments",
@@ -153028,6 +153185,17 @@
                 "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
                 "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
                 "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
+            },
+            "lti-v1p3-register-code": {
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "HEADING": "Connect FastComments to your LMS",
+                "SUBMIT": "Connect",
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "CODE_LABEL": "Registration code",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS."
             }
         },
         "da_dk": {
@@ -161019,7 +161187,8 @@
                 "STEP2_REDIRECT_URI_INSTRUCTION": "Enter this URL in the Redirect URIs field when creating your Developer Key:",
                 "STEP2_LMS_STEP_7": "Copy the number in the Details column — that is your Client ID.",
                 "TABLE_HEADER_CLIENT_ID": "Client ID",
-                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID"
+                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "lti": {
                 "PAGE_TITLE": "LTI 1.3 Commenting & Discussion Tool for Any LMS | FastComments",
@@ -164000,6 +164169,17 @@
                 "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
                 "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
                 "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
+            },
+            "lti-v1p3-register-code": {
+                "SUBMIT": "Connect",
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "HEADING": "Connect FastComments to your LMS",
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "CODE_LABEL": "Registration code",
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS."
             }
         },
         "ru_ua": {
@@ -171991,7 +172171,8 @@
                 "STEP2_REDIRECT_URI_INSTRUCTION": "Enter this URL in the Redirect URIs field when creating your Developer Key:",
                 "STEP2_LMS_STEP_7": "Copy the number in the Details column — that is your Client ID.",
                 "TABLE_HEADER_CLIENT_ID": "Client ID",
-                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID"
+                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "lti": {
                 "PAGE_TITLE": "LTI 1.3 Commenting & Discussion Tool for Any LMS | FastComments",
@@ -174972,6 +175153,17 @@
                 "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
                 "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
                 "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
+            },
+            "lti-v1p3-register-code": {
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "SUBMIT": "Connect",
+                "HEADING": "Connect FastComments to your LMS",
+                "CODE_LABEL": "Registration code",
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS."
             }
         },
         "uk_ua": {
@@ -182963,7 +183155,8 @@
                 "STEP2_REDIRECT_URI_INSTRUCTION": "Enter this URL in the Redirect URIs field when creating your Developer Key:",
                 "STEP2_LMS_STEP_7": "Copy the number in the Details column — that is your Client ID.",
                 "TABLE_HEADER_CLIENT_ID": "Client ID",
-                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID"
+                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "lti": {
                 "PAGE_TITLE": "LTI 1.3 Commenting & Discussion Tool for Any LMS | FastComments",
@@ -185944,6 +186137,17 @@
                 "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
                 "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
                 "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
+            },
+            "lti-v1p3-register-code": {
+                "SUBMIT": "Connect",
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "HEADING": "Connect FastComments to your LMS",
+                "CODE_LABEL": "Registration code",
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS."
             }
         },
         "bg_bg": {
@@ -193924,7 +194128,8 @@
                 "STEP2_REDIRECT_URI_HEADING": "Launch URL (Redirect URI)",
                 "STEP2_LMS_STEP_7": "Copy the number in the Details column — that is your Client ID.",
                 "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID",
-                "TABLE_HEADER_CLIENT_ID": "Client ID"
+                "TABLE_HEADER_CLIENT_ID": "Client ID",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "lti": {
                 "PAGE_TITLE": "LTI 1.3 Commenting & Discussion Tool for Any LMS | FastComments",
@@ -196905,6 +197110,17 @@
                 "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
                 "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
                 "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
+            },
+            "lti-v1p3-register-code": {
+                "HEADING": "Connect FastComments to your LMS",
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "SUBMIT": "Connect",
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "CODE_LABEL": "Registration code",
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS."
             }
         },
         "el_cy": {
@@ -204896,7 +205112,8 @@
                 "STEP2_REDIRECT_URI_HEADING": "Launch URL (Redirect URI)",
                 "STEP2_LMS_STEP_7": "Copy the number in the Details column — that is your Client ID.",
                 "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID",
-                "TABLE_HEADER_CLIENT_ID": "Client ID"
+                "TABLE_HEADER_CLIENT_ID": "Client ID",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "lti": {
                 "PAGE_TITLE": "LTI 1.3 Commenting & Discussion Tool for Any LMS | FastComments",
@@ -207877,6 +208094,17 @@
                 "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
                 "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
                 "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
+            },
+            "lti-v1p3-register-code": {
+                "SUBMIT": "Connect",
+                "CODE_LABEL": "Registration code",
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "HEADING": "Connect FastComments to your LMS",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS.",
+                "CONNECTING_TO": "Connecting FastComments to: [host]"
             }
         },
         "el_gr": {
@@ -215868,7 +216096,8 @@
                 "STEP2_LMS_STEP_6": "Set the key to ON and click Allow when prompted.",
                 "STEP2_LMS_STEP_7": "Copy the number in the Details column — that is your Client ID.",
                 "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID",
-                "TABLE_HEADER_CLIENT_ID": "Client ID"
+                "TABLE_HEADER_CLIENT_ID": "Client ID",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "lti": {
                 "PAGE_TITLE": "LTI 1.3 Commenting & Discussion Tool for Any LMS | FastComments",
@@ -218849,6 +219078,17 @@
                 "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
                 "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
                 "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
+            },
+            "lti-v1p3-register-code": {
+                "SUBMIT": "Connect",
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "CODE_LABEL": "Registration code",
+                "HEADING": "Connect FastComments to your LMS",
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS."
             }
         },
         "sr_ba": {
@@ -226840,7 +227080,8 @@
                 "STEP2_LMS_STEP_6": "Set the key to ON and click Allow when prompted.",
                 "STEP2_LMS_STEP_7": "Copy the number in the Details column — that is your Client ID.",
                 "TABLE_HEADER_CLIENT_ID": "Client ID",
-                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID"
+                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "lti": {
                 "PAGE_TITLE": "LTI 1.3 Commenting & Discussion Tool for Any LMS | FastComments",
@@ -229821,6 +230062,17 @@
                 "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
                 "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!",
                 "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>."
+            },
+            "lti-v1p3-register-code": {
+                "SUBMIT": "Connect",
+                "CODE_LABEL": "Registration code",
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "HEADING": "Connect FastComments to your LMS",
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS."
             }
         },
         "sr_me": {
@@ -237812,7 +238064,8 @@
                 "STEP2_REDIRECT_URI_HEADING": "Launch URL (Redirect URI)",
                 "STEP2_LMS_STEP_7": "Copy the number in the Details column — that is your Client ID.",
                 "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID",
-                "TABLE_HEADER_CLIENT_ID": "Client ID"
+                "TABLE_HEADER_CLIENT_ID": "Client ID",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "lti": {
                 "PAGE_TITLE": "LTI 1.3 Commenting & Discussion Tool for Any LMS | FastComments",
@@ -240793,6 +241046,17 @@
                 "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
                 "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!",
                 "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>."
+            },
+            "lti-v1p3-register-code": {
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "HEADING": "Connect FastComments to your LMS",
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "SUBMIT": "Connect",
+                "CODE_LABEL": "Registration code",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS."
             }
         },
         "sr_rs": {
@@ -248784,7 +249048,8 @@
                 "STEP2_REDIRECT_URI_INSTRUCTION": "Enter this URL in the Redirect URIs field when creating your Developer Key:",
                 "STEP2_LMS_STEP_7": "Copy the number in the Details column — that is your Client ID.",
                 "TABLE_HEADER_CLIENT_ID": "Client ID",
-                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID"
+                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "lti": {
                 "PAGE_TITLE": "LTI 1.3 Commenting & Discussion Tool for Any LMS | FastComments",
@@ -251765,6 +252030,17 @@
                 "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!",
                 "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
                 "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain."
+            },
+            "lti-v1p3-register-code": {
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "HEADING": "Connect FastComments to your LMS",
+                "SUBMIT": "Connect",
+                "CODE_LABEL": "Registration code",
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS."
             }
         },
         "sl_sl": {
@@ -259756,7 +260032,8 @@
                 "STEP2_REDIRECT_URI_HEADING": "Launch URL (Redirect URI)",
                 "STEP2_LMS_STEP_7": "Copy the number in the Details column — that is your Client ID.",
                 "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID",
-                "TABLE_HEADER_CLIENT_ID": "Client ID"
+                "TABLE_HEADER_CLIENT_ID": "Client ID",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "lti": {
                 "PAGE_TITLE": "LTI 1.3 Commenting & Discussion Tool for Any LMS | FastComments",
@@ -262737,6 +263014,17 @@
                 "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
                 "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
                 "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
+            },
+            "lti-v1p3-register-code": {
+                "CODE_LABEL": "Registration code",
+                "SUBMIT": "Connect",
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "HEADING": "Connect FastComments to your LMS",
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS."
             }
         },
         "sr_latn_rs": {
@@ -270710,7 +270998,8 @@
                 "STEP2_REDIRECT_URI_INSTRUCTION": "Enter this URL in the Redirect URIs field when creating your Developer Key:",
                 "STEP2_LMS_STEP_7": "Copy the number in the Details column — that is your Client ID.",
                 "TABLE_HEADER_CLIENT_ID": "Client ID",
-                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID"
+                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "lti": {
                 "PAGE_TITLE": "LTI 1.3 Commenting & Discussion Tool for Any LMS | FastComments",
@@ -273691,6 +273980,17 @@
                 "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
                 "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!",
                 "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email."
+            },
+            "lti-v1p3-register-code": {
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "HEADING": "Connect FastComments to your LMS",
+                "SUBMIT": "Connect",
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "CODE_LABEL": "Registration code",
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS."
             }
         },
         "nl_nl": {
@@ -281681,7 +281981,8 @@
                 "STEP2_REDIRECT_URI_HEADING": "Launch URL (Redirect URI)",
                 "STEP2_LMS_STEP_7": "Copy the number in the Details column — that is your Client ID.",
                 "TABLE_HEADER_CLIENT_ID": "Client ID",
-                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID"
+                "TABLE_HEADER_DEPLOYMENT_ID": "Deployment ID",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "lti": {
                 "PAGE_TITLE": "LTI 1.3 Commenting & Discussion Tool for Any LMS | FastComments",
@@ -284662,6 +284963,17 @@
                 "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
                 "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
                 "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
+            },
+            "lti-v1p3-register-code": {
+                "HEADING": "Connect FastComments to your LMS",
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "CODE_LABEL": "Registration code",
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "SUBMIT": "Connect",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS."
             }
         },
         "ar": {
@@ -290689,7 +291001,8 @@
                 "DOCUMENTATION_TEXT": "Need help setting up LTI? Check out our <a href=\"https://docs.fastcomments.com/guide-installation-canvas-lms.html\" target=\"_blank\">Canvas LMS Setup Guide</a> or visit our <a href=\"https://fastcomments.com/lti\" target=\"_blank\">LTI landing page</a> for other LMS platforms, or <a href=\"/auth/my-account/help\">contact support</a> for assistance.",
                 "HELP_PLACEMENTS_MANAGEMENT": "After changing placements here, also update the Placements section in your Canvas Developer Key to match.",
                 "HELP_PLACEMENT_EDITOR_BUTTON": "Instructors can embed FastComments in Pages, Quizzes, and Announcements via the Rich Content Editor toolbar.",
-                "LABEL_PLACEMENT_EDITOR_BUTTON": "Rich Content Editor Button"
+                "LABEL_PLACEMENT_EDITOR_BUTTON": "Rich Content Editor Button",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "my-account-canvas-lti-config-connect": {
                 "PAGE_TITLE": "LTI Connect - FastComments"
@@ -296213,6 +296526,17 @@
                 "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
                 "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
                 "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>."
+            },
+            "lti-v1p3-register-code": {
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "HEADING": "Connect FastComments to your LMS",
+                "SUBMIT": "Connect",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "CODE_LABEL": "Registration code",
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS.",
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once."
             }
         },
         "hi_in": {
@@ -302635,7 +302959,8 @@
                 "DOCUMENTATION_TEXT": "Need help setting up LTI? Check out our <a href=\"https://docs.fastcomments.com/guide-installation-canvas-lms.html\" target=\"_blank\">Canvas LMS Setup Guide</a> or visit our <a href=\"https://fastcomments.com/lti\" target=\"_blank\">LTI landing page</a> for other LMS platforms, or <a href=\"/auth/my-account/help\">contact support</a> for assistance.",
                 "HELP_PLACEMENT_ASSIGNMENT_VIEW": "Comments appear automatically below assignments.",
                 "LABEL_PLACEMENT_EDITOR_BUTTON": "Rich Content Editor Button",
-                "HELP_PLACEMENT_EDITOR_BUTTON": "Instructors can embed FastComments in Pages, Quizzes, and Announcements via the Rich Content Editor toolbar."
+                "HELP_PLACEMENT_EDITOR_BUTTON": "Instructors can embed FastComments in Pages, Quizzes, and Announcements via the Rich Content Editor toolbar.",
+                "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account."
             },
             "my-account-canvas-lti-config-connect": {
                 "PAGE_TITLE": "LTI Connect - FastComments"
@@ -308289,6 +308614,17 @@
                 "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
                 "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!",
                 "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>."
+            },
+            "lti-v1p3-register-code": {
+                "PAGE_TITLE": "FastComments - Connect Your Account",
+                "DASHBOARD_LINK": "Open the LTI 1.3 Configuration page in a new tab",
+                "HEADING": "Connect FastComments to your LMS",
+                "CODE_LABEL": "Registration code",
+                "INSTRUCTION": "Paste a registration code from your FastComments account to finish installing. To get one, sign in to FastComments, open the LTI 1.3 Configuration page, and generate a registration URL. You can paste the whole URL or just the code at the end of it. Codes expire after 30 minutes and work once.",
+                "SUBMIT": "Connect",
+                "CONNECTING_TO": "Connecting FastComments to: [host]",
+                "ERROR_INVALID_CODE": "That code was not found, has expired, or was already used. Generate a new registration URL and try again.",
+                "ERROR_PLATFORM_NOT_ALLOWED": "This install link only works from Canvas by Instructure. To install FastComments on another LMS, generate a registration URL on the LTI 1.3 Configuration page in your FastComments account and paste it into your LMS."
             }
         }
     }

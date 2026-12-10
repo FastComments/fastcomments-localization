@@ -97,5 +97,6 @@
     "STEP2_REDIRECT_URI_INSTRUCTION": "Unesite ovaj URL u polje Preusmjeravanje URI-jeva prilikom izrade ključa za razvojne programere:",
     "STEP2_LMS_STEP_7": "Kopirajte broj iz stupca Detalji - to je vaš ID klijenta.",
     "TABLE_HEADER_CLIENT_ID": "ID klijenta",
-    "TABLE_HEADER_DEPLOYMENT_ID": "ID implementacije"
+    "TABLE_HEADER_DEPLOYMENT_ID": "ID implementacije",
+    "VALIDATION_CLIENT_ID_IN_USE": "Ovaj ID klijenta već je povezan s drugim FastComments računom. Provjerite jeste li kopirali ID klijenta razvojnog ključa koji ste kreirali za ovaj račun."
 }
