@@ -2674,7 +2674,10 @@
                 "DEMO_OPTION_AI_AGENTS_DESC": "Thread summarization using <a href=\"https://docs.fastcomments.com/guide-ai-agents.html\" target=\"_blank\">AI Agents</a>, along with some other AI Agent features like welcome emails.",
                 "DEMO_OPTION_USER_LIST_TITLE": "User List",
                 "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
-                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar."
+                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub.",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed."
             },
             "error": {
                 "PAGE_TITLE": "FastComments - 500",
@@ -13686,7 +13689,10 @@
                 "DEMO_OPTION_AI_AGENTS_DESC": "Thread summarization using <a href=\"https://docs.fastcomments.com/guide-ai-agents.html\" target=\"_blank\">AI Agents</a>, along with some other AI Agent features like welcome emails.",
                 "DEMO_OPTION_USER_LIST_TITLE": "User List",
                 "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
-                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar."
+                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub.",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed."
             },
             "error": {
                 "PAGE_TITLE": "FastComments - 500",
@@ -24684,7 +24690,10 @@
                 "DEMO_OPTION_AI_AGENTS_ABOUT": "This is a demo of our AI Agents feature. An agent is configured to periodically summarize the comments and leave a comment and pin it. Additionally, another agent is configured to send you a welcome email the first time you comment here (if you haven't commented on any of our other demos yet). An AI agent is also configured to do general moderation.",
                 "DEMO_OPTION_USER_LIST_TITLE": "User List",
                 "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
-                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar."
+                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub.",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed."
             },
             "error": {
                 "PAGE_TITLE": "FastComments - 500",
@@ -35680,7 +35689,10 @@
                 "DEMO_OPTION_AI_AGENTS_DESC": "Thread summarization using <a href=\"https://docs.fastcomments.com/guide-ai-agents.html\" target=\"_blank\">AI Agents</a>, along with some other AI Agent features like welcome emails.",
                 "DEMO_OPTION_USER_LIST_TITLE": "User List",
                 "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
-                "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget."
+                "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed."
             },
             "error": {
                 "PAGE_TITLE": "FastComments - 500",
@@ -46665,7 +46677,10 @@
                 "DEMO_OPTION_AI_AGENTS_ABOUT": "This is a demo of our AI Agents feature. An agent is configured to periodically summarize the comments and leave a comment and pin it. Additionally, another agent is configured to send you a welcome email the first time you comment here (if you haven't commented on any of our other demos yet). An AI agent is also configured to do general moderation.",
                 "DEMO_OPTION_USER_LIST_TITLE": "User List",
                 "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
-                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar."
+                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub.",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed."
             },
             "error": {
                 "PAGE_TITLE": "FastComments - 500",
@@ -57661,7 +57676,10 @@
                 "DEMO_OPTION_AI_AGENTS_DESC": "Thread summarization using <a href=\"https://docs.fastcomments.com/guide-ai-agents.html\" target=\"_blank\">AI Agents</a>, along with some other AI Agent features like welcome emails.",
                 "DEMO_OPTION_USER_LIST_TITLE": "User List",
                 "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
-                "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget."
+                "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub.",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed."
             },
             "error": {
                 "PAGE_TITLE": "FastComments - 500",
@@ -68122,7 +68140,10 @@
                 "DEMO_OPTION_AI_AGENTS_ABOUT": "This is a demo of our AI Agents feature. An agent is configured to periodically summarize the comments and leave a comment and pin it. Additionally, another agent is configured to send you a welcome email the first time you comment here (if you haven't commented on any of our other demos yet). An AI agent is also configured to do general moderation.",
                 "DEMO_OPTION_USER_LIST_TITLE": "User List",
                 "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
-                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar."
+                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub.",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed."
             },
             "error": {
                 "PAGE_TITLE": "FastComments - 500",
@@ -78966,7 +78987,10 @@
                 "DEMO_OPTION_AI_AGENTS_DESC": "Thread summarization using <a href=\"https://docs.fastcomments.com/guide-ai-agents.html\" target=\"_blank\">AI Agents</a>, along with some other AI Agent features like welcome emails.",
                 "DEMO_OPTION_USER_LIST_TITLE": "User List",
                 "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
-                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar."
+                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed."
             },
             "error": {
                 "PAGE_TITLE": "FastComments - 500",
@@ -89955,7 +89979,10 @@
                 "DEMO_OPTION_AI_AGENTS_ABOUT": "This is a demo of our AI Agents feature. An agent is configured to periodically summarize the comments and leave a comment and pin it. Additionally, another agent is configured to send you a welcome email the first time you comment here (if you haven't commented on any of our other demos yet). An AI agent is also configured to do general moderation.",
                 "DEMO_OPTION_USER_LIST_TITLE": "User List",
                 "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
-                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar."
+                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub.",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed."
             },
             "error": {
                 "PAGE_TITLE": "FastComments - 500",
@@ -100943,7 +100970,10 @@
                 "DEMO_OPTION_AI_AGENTS_DESC": "Thread summarization using <a href=\"https://docs.fastcomments.com/guide-ai-agents.html\" target=\"_blank\">AI Agents</a>, along with some other AI Agent features like welcome emails.",
                 "DEMO_OPTION_USER_LIST_TITLE": "User List",
                 "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
-                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar."
+                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub.",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed."
             },
             "error": {
                 "PAGE_TITLE": "FastComments - 500",
@@ -111930,7 +111960,10 @@
                 "DEMO_OPTION_AI_AGENTS_DESC": "Thread summarization using <a href=\"https://docs.fastcomments.com/guide-ai-agents.html\" target=\"_blank\">AI Agents</a>, along with some other AI Agent features like welcome emails.",
                 "DEMO_OPTION_USER_LIST_TITLE": "User List",
                 "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
-                "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget."
+                "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub.",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed."
             },
             "error": {
                 "PAGE_TITLE": "FastComments - 500",
@@ -122916,7 +122949,10 @@
                 "DEMO_OPTION_AI_AGENTS_DESC": "Thread summarization using <a href=\"https://docs.fastcomments.com/guide-ai-agents.html\" target=\"_blank\">AI Agents</a>, along with some other AI Agent features like welcome emails.",
                 "DEMO_OPTION_USER_LIST_TITLE": "User List",
                 "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
-                "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget."
+                "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed.",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub."
             },
             "error": {
                 "PAGE_TITLE": "FastComments - 500",
@@ -133902,7 +133938,10 @@
                 "DEMO_OPTION_AI_AGENTS_ABOUT": "This is a demo of our AI Agents feature. An agent is configured to periodically summarize the comments and leave a comment and pin it. Additionally, another agent is configured to send you a welcome email the first time you comment here (if you haven't commented on any of our other demos yet). An AI agent is also configured to do general moderation.",
                 "DEMO_OPTION_USER_LIST_TITLE": "User List",
                 "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
-                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar."
+                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed."
             },
             "error": {
                 "PAGE_TITLE": "FastComments - 500",
@@ -144888,7 +144927,10 @@
                 "DEMO_OPTION_AI_AGENTS_ABOUT": "This is a demo of our AI Agents feature. An agent is configured to periodically summarize the comments and leave a comment and pin it. Additionally, another agent is configured to send you a welcome email the first time you comment here (if you haven't commented on any of our other demos yet). An AI agent is also configured to do general moderation.",
                 "DEMO_OPTION_USER_LIST_TITLE": "User List",
                 "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
-                "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget."
+                "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub.",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed."
             },
             "error": {
                 "PAGE_TITLE": "FastComments - 500",
@@ -155874,7 +155916,10 @@
                 "DEMO_OPTION_AI_AGENTS_DESC": "Thread summarization using <a href=\"https://docs.fastcomments.com/guide-ai-agents.html\" target=\"_blank\">AI Agents</a>, along with some other AI Agent features like welcome emails.",
                 "DEMO_OPTION_USER_LIST_TITLE": "User List",
                 "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
-                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar."
+                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub.",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed."
             },
             "error": {
                 "PAGE_TITLE": "FastComments - 500",
@@ -166860,7 +166905,10 @@
                 "DEMO_OPTION_AI_AGENTS_DESC": "Thread summarization using <a href=\"https://docs.fastcomments.com/guide-ai-agents.html\" target=\"_blank\">AI Agents</a>, along with some other AI Agent features like welcome emails.",
                 "DEMO_OPTION_USER_LIST_TITLE": "User List",
                 "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
-                "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget."
+                "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub.",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed."
             },
             "error": {
                 "PAGE_TITLE": "FastComments - 500",
@@ -177846,7 +177894,10 @@
                 "DEMO_OPTION_AI_AGENTS_ABOUT": "This is a demo of our AI Agents feature. An agent is configured to periodically summarize the comments and leave a comment and pin it. Additionally, another agent is configured to send you a welcome email the first time you comment here (if you haven't commented on any of our other demos yet). An AI agent is also configured to do general moderation.",
                 "DEMO_OPTION_USER_LIST_TITLE": "User List",
                 "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
-                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar."
+                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub.",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed."
             },
             "error": {
                 "PAGE_TITLE": "FastComments - 500",
@@ -188821,7 +188872,10 @@
                 "DEMO_OPTION_AI_AGENTS_DESC": "Thread summarization using <a href=\"https://docs.fastcomments.com/guide-ai-agents.html\" target=\"_blank\">AI Agents</a>, along with some other AI Agent features like welcome emails.",
                 "DEMO_OPTION_USER_LIST_TITLE": "User List",
                 "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
-                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar."
+                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed."
             },
             "error": {
                 "PAGE_TITLE": "FastComments - 500",
@@ -199807,7 +199861,10 @@
                 "DEMO_OPTION_AI_AGENTS_DESC": "Thread summarization using <a href=\"https://docs.fastcomments.com/guide-ai-agents.html\" target=\"_blank\">AI Agents</a>, along with some other AI Agent features like welcome emails.",
                 "DEMO_OPTION_USER_LIST_TITLE": "User List",
                 "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
-                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar."
+                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub.",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed."
             },
             "error": {
                 "PAGE_TITLE": "FastComments - 500",
@@ -210793,7 +210850,10 @@
                 "DEMO_OPTION_AI_AGENTS_ABOUT": "This is a demo of our AI Agents feature. An agent is configured to periodically summarize the comments and leave a comment and pin it. Additionally, another agent is configured to send you a welcome email the first time you comment here (if you haven't commented on any of our other demos yet). An AI agent is also configured to do general moderation.",
                 "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
                 "DEMO_OPTION_USER_LIST_TITLE": "User List",
-                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar."
+                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub.",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed."
             },
             "error": {
                 "PAGE_TITLE": "FastComments - 500",
@@ -221779,7 +221839,10 @@
                 "DEMO_OPTION_AI_AGENTS_DESC": "Thread summarization using <a href=\"https://docs.fastcomments.com/guide-ai-agents.html\" target=\"_blank\">AI Agents</a>, along with some other AI Agent features like welcome emails.",
                 "DEMO_OPTION_USER_LIST_TITLE": "User List",
                 "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
-                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar."
+                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub.",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed."
             },
             "error": {
                 "PAGE_TITLE": "FastComments - 500",
@@ -232765,7 +232828,10 @@
                 "DEMO_OPTION_AI_AGENTS_ABOUT": "This is a demo of our AI Agents feature. An agent is configured to periodically summarize the comments and leave a comment and pin it. Additionally, another agent is configured to send you a welcome email the first time you comment here (if you haven't commented on any of our other demos yet). An AI agent is also configured to do general moderation.",
                 "DEMO_OPTION_USER_LIST_TITLE": "User List",
                 "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
-                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar."
+                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub.",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed."
             },
             "error": {
                 "PAGE_TITLE": "FastComments - 500",
@@ -243751,7 +243817,10 @@
                 "DEMO_OPTION_AI_AGENTS_ABOUT": "This is a demo of our AI Agents feature. An agent is configured to periodically summarize the comments and leave a comment and pin it. Additionally, another agent is configured to send you a welcome email the first time you comment here (if you haven't commented on any of our other demos yet). An AI agent is also configured to do general moderation.",
                 "DEMO_OPTION_USER_LIST_TITLE": "User List",
                 "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
-                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar."
+                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub.",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed."
             },
             "error": {
                 "PAGE_TITLE": "FastComments - 500",
@@ -254737,7 +254806,10 @@
                 "DEMO_OPTION_AI_AGENTS_ABOUT": "This is a demo of our AI Agents feature. An agent is configured to periodically summarize the comments and leave a comment and pin it. Additionally, another agent is configured to send you a welcome email the first time you comment here (if you haven't commented on any of our other demos yet). An AI agent is also configured to do general moderation.",
                 "DEMO_OPTION_USER_LIST_TITLE": "User List",
                 "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
-                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar."
+                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed."
             },
             "error": {
                 "PAGE_TITLE": "FastComments - 500",
@@ -265705,7 +265777,10 @@
                 "DEMO_OPTION_AI_AGENTS_ABOUT": "This is a demo of our AI Agents feature. An agent is configured to periodically summarize the comments and leave a comment and pin it. Additionally, another agent is configured to send you a welcome email the first time you comment here (if you haven't commented on any of our other demos yet). An AI agent is also configured to do general moderation.",
                 "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
                 "DEMO_OPTION_USER_LIST_TITLE": "User List",
-                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar."
+                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed."
             },
             "error": {
                 "PAGE_TITLE": "FastComments - 500",
@@ -276690,7 +276765,10 @@
                 "DEMO_OPTION_AI_AGENTS_DESC": "Thread summarization using <a href=\"https://docs.fastcomments.com/guide-ai-agents.html\" target=\"_blank\">AI Agents</a>, along with some other AI Agent features like welcome emails.",
                 "DEMO_OPTION_USER_LIST_TITLE": "User List",
                 "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
-                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar."
+                "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed."
             },
             "error": {
                 "PAGE_TITLE": "FastComments - 500",
@@ -288300,7 +288378,10 @@
                 "DEMO_OPTION_VIEW_DOCUMENTATION": "View Documentation",
                 "DEMO_OPTION_AI_AGENTS_ABOUT": "This is a demo of our AI Agents feature. An agent is configured to periodically summarize the comments and leave a comment and pin it. Additionally, another agent is configured to send you a welcome email the first time you comment here (if you haven't commented on any of our other demos yet). An AI agent is also configured to do general moderation.",
                 "DEMO_OPTION_USER_LIST_ABOUT": "Renders a list of people on this page beside the comment widget. The Online Participants section shows everyone currently viewing in real time; the Offline Participants section lists past commenters when usersListIncludeOffline is enabled. Configurable to render as a top facepile, a left sidebar, or a right sidebar.",
-                "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget."
+                "DEMO_OPTION_USER_LIST_DESC": "Show a sidebar of online viewers and past commenters next to the widget.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed.",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub."
             },
             "dashboard_nav": {
                 "NAV_LTI_CONFIG": "LTI Configuration",
@@ -300068,7 +300149,10 @@
                 "DEMO_OPTION_AI_AGENTS_ABOUT": "This is a demo of our AI Agents feature. An agent is configured to periodically summarize the comments and leave a comment and pin it. Additionally, another agent is configured to send you a welcome email the first time you comment here (if you haven't commented on any of our other demos yet). An AI agent is also configured to do general moderation.",
                 "DEMO_OPTION_VIEW_DOCUMENTATION": "View Documentation",
                 "DEMO_OPTION_POLLS_DESC": "Attach a poll to a comment and let the community vote right in the thread.",
-                "DEMO_OPTION_POLLS_ABOUT": "Click the poll button in the comment toolbar to add a question with 2 to 10 options to your comment. Results update live for everyone on the page as votes come in. Poll authors can set a closing date, hide results from people who have not voted yet, and choose whether voters stay anonymous or are shown publicly or to admins only.<br><br>In this demo anyone can create a poll and vote without an account. On your site you choose who can create polls (everyone, or only admins and moderators) and whether voting requires logging in."
+                "DEMO_OPTION_POLLS_ABOUT": "Click the poll button in the comment toolbar to add a question with 2 to 10 options to your comment. Results update live for everyone on the page as votes come in. Poll authors can set a closing date, hide results from people who have not voted yet, and choose whether voters stay anonymous or are shown publicly or to admins only.<br><br>In this demo anyone can create a poll and vote without an account. On your site you choose who can create polls (everyone, or only admins and moderators) and whether voting requires logging in.",
+                "DEMO_OPTION_SOCIAL_LOGIN_TITLE": "Social Login",
+                "DEMO_OPTION_SOCIAL_LOGIN_DESC": "Let commenters sign in with an account they already have, like Google or GitHub.",
+                "DEMO_OPTION_SOCIAL_LOGIN_ABOUT": "Click a provider's button below the comment box to sign in. A popup opens, and once you approve it you're signed in to FastComments and can comment, vote, and reply. If you don't have a FastComments account yet, one is created for you.<br><br>If you're already logged in to FastComments, log out first to see the buttons.<br><br>On your site, you choose which buttons to show in the widget settings in your dashboard, no code needed."
             },
             "dashboard_nav": {
                 "NAV_LTI_CONFIG": "LTI Configuration",
