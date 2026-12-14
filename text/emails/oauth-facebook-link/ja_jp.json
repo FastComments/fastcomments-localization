@@ -2,7 +2,7 @@
     "FROM_NAME": "FastComments セキュリティ",
     "SUBJECT": "Facebook を FastComments アカウントに連携しますか？",
     "BANNER_TEXT": "Facebook ログインの確認",
-    "INTRO": "こんにちは <%= displayName %>、",
+    "INTRO": "<%= displayName %> さん、",
     "INFO": "Facebook アカウント <b><%= facebookName %></b> で、お客様の FastComments アカウントへのログインが試みられました。",
     "LINK_INFO": "お心当たりがある場合は、<a href=\"<%= linkUrl %>\">こちらをクリックして連携してください</a>。同時にログインも完了し、以降はその Facebook アカウントで直接ログインできるようになります。",
     "IGNORE_INFO": "お心当たりがない場合は、このメールを無視してください。このリンクが使用されない限り、何も変更されません。"

@@ -1,7 +1,7 @@
 {
     "FROM_NAME": "Сигурност на FastComments",
     "SUBJECT": "Да свържем ли Facebook с вашия акаунт във FastComments?",
-    "BANNER_TEXT": "Потвърдете вход с Facebook",
+    "BANNER_TEXT": "Потвърдете входа с Facebook",
     "INTRO": "Здравей <%= displayName %>,",
     "INFO": "Някой се опита да влезе във вашия акаунт във FastComments с акаунта във Facebook <b><%= facebookName %></b>.",
     "LINK_INFO": "Ако това сте били вие, <a href=\"<%= linkUrl %>\">щракнете тук, за да го свържете</a>. Така ще влезете и в акаунта си, а след това ще влизате директно с акаунта във Facebook.",
