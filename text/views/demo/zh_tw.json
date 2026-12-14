@@ -1,6 +1,6 @@
 {
     "PAGE_TITLE": "FastComments - 演示",
-    "META_DESCRIPTION": "體驗 FastComments 的即時演示，包括評論小部件、評分、單一登入、匿名評論、徽章、深色模式、所見即所得編輯器等功能。",
+    "META_DESCRIPTION": "體驗 FastComments 的即時示範，包括評論小工具、評分、單一登入、匿名評論、徽章、深色模式、所見即所得編輯器等功能。",
     "HERO_TITLE_LIGHT": "我們的 ",
     "HERO_TITLE_BOLD": "示範",
     "HERO_DESCRIPTION": "FastComments 功能豐富，但別被它的功能迷惑。我們每次發布新版本都力求精簡，避免功能臃腫。不妨試試下面的<b>線上</b>示範。",
@@ -12,7 +12,7 @@
     "DEMO_OPTION_DEMO_DESC": "預設評論組件。",
     "DEMO_OPTION_RATINGS_TITLE": "評分",
     "DEMO_OPTION_RATINGS_DESC": "可自訂的問題和子問題。",
-    "DEMO_OPTION_RATINGS_ABOUT": "這裡有兩個小部件：摘要小部件和評論小部件。我們在控制面板的“自訂”->“問題”中添加了一些問題，並在“自訂”->“自訂”中添加了一個使用這些問題的小部件配置。我們也設定了該小工具配置僅套用於此頁面，但您也可以設定問題顯示在所有頁面上或特定子網域上。",
+    "DEMO_OPTION_RATINGS_ABOUT": "這裡有兩個小工具：摘要小工具和評論小工具。我們在控制面板的「自訂」->「問題」中新增了一些問題，並在「自訂」->「自訂」中新增了一個使用這些問題的小工具設定。我們也將該小工具設定僅套用於此頁面，但您也可以設定問題顯示在所有頁面上或特定子網域上。",
     "DEMO_OPTION_SSO_TITLE": "單一登入",
     "DEMO_OPTION_SSO_DESC": "自動登入使用者。",
     "DEMO_OPTION_SSO_ABOUT": "這裡我們使用的是 FastComment 的安全性單一登入 (SSO) 解決方案。當您點選按鈕時，該方案會呼叫 API 以取得使用者資訊，並使用 SHA-256 雜湊演算法對資訊進行雜湊處理以驗證其真實性。 <a href=\"https://github.com/FastComments/fastcomments-code-examples/blob/master/sso/node-express/routes/index.js#L8\">程式碼與此非常相似。</a><br><br> FastComments 也支援我們稱為「簡單 SSO」的功能，該功能不需要伺服器。<br><br>兩種方案都可以設定使用者是版主還是管理員，新增自訂標籤、徽章、通知偏好設定等。",

@@ -16,5 +16,9 @@
     "ERROR_EMAIL_REQUIRED": "Devi fornire un indirizzo email!",
     "ERROR_EMAIL_TOO_LONG": "Il tuo indirizzo email deve contenere meno di 1k caratteri!",
     "ERROR_INVALID_EMAIL": "Questa non è una email valida!",
-    "ERROR_USERNAME_TAKEN": "Quel nome utente è già stato utilizzato da un altro indirizzo email. Prova con un nome utente diverso."
+    "ERROR_USERNAME_TAKEN": "Quel nome utente è già stato utilizzato da un altro indirizzo email. Prova con un nome utente diverso.",
+    "ERROR_2FA_SESSION_EXPIRED": "La sessione di autenticazione a due fattori è scaduta. Accedi di nuovo.",
+    "ERROR_2FA_NO_METHODS": "Nessun metodo di verifica disponibile. Contatta l'assistenza.",
+    "ERROR_2FA_TOO_MANY_ATTEMPTS": "Troppi tentativi non riusciti. Accedi di nuovo.",
+    "ERROR_2FA_LOAD_FAILED": "Impossibile caricare la verifica a due fattori. Riprova."
 }

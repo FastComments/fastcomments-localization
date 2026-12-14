@@ -41,5 +41,9 @@
     "BUTTON_CUSTOMIZE": "कस्टमाइज़ करें",
     "HEADING_SETUP_COMPLETED": "सेटअप पूरा हो गया।",
     "BUTTON_ADD_ADMINS": "एडमिन जोड़ें",
-    "SUBHEADING_SETUP_LOG": "सेटअप लॉग"
+    "SUBHEADING_SETUP_LOG": "सेटअप लॉग",
+    "TITLE_SITE_MISMATCH_REFUSED": "आपकी साइट की एक कॉपी ब्लॉक की गई",
+    "TITLE_TOKEN_DOMAIN_UPDATED": "साइट का पता बदल गया है",
+    "DESC_TOKEN_DOMAIN_UPDATED": "इंटीग्रेशन <b>[from]</b> से <b>[to]</b> पर मूव हो गया।",
+    "DESC_SITE_MISMATCH_REFUSED": "<b>[refusedSite]</b> पर मौजूद एक साइट ने इस इंटीग्रेशन का उपयोग किया, जो <b>[registeredSite]</b> का है, इसलिए हमने उसके साथ सिंक नहीं किया। आमतौर पर यह एक स्टेजिंग कॉपी होती है। अगर आपकी साइट उस पते पर मूव हो गई है, तो उस साइट के WordPress एडमिन में FastComments खोलें और \"साइट मूव हो गई है\" चुनें।"
 }

@@ -1,0 +1,12 @@
+{
+    "INTRO": "Ciao <%= user.username %>",
+    "SUBJECT": "Il tuo sito WordPress è stato spostato e il nuovo dominio è stato aggiunto al tuo account FastComments",
+    "OLD_SITE_NOTE": "Il sito al vecchio indirizzo non sincronizza più commenti o utenti con il tuo account. Il suo dominio è ancora associato al tuo account e puoi rimuoverlo nella sezione \"I miei domini\" se non lo utilizzi più.",
+    "SITE_MOVED_PARAGRAPH": "Un amministratore del tuo sito WordPress ha selezionato \"Il sito è stato spostato\" nel plugin FastComments, quindi la connessione ora appartiene al nuovo indirizzo del sito e abbiamo aggiunto il suo dominio al tuo account. Questa è un'email automatica.",
+    "SITE_MOVED_FROM_TO": "Il sito è stato spostato da <b><%= movedFrom %></b> a <b><%= movedTo %></b>.",
+    "BUTTON_TEXT_REMOVE_DOMAIN": "Rimuovi il nuovo dominio.",
+    "FLEX_BILLING_NOTE": "<b>Nota:</b> poiché il tuo account utilizza i prezzi flessibili, i domini aggiunti comportano un costo, di cui il primo è gratuito. Controlla <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">qui</a> l'importo per eventuali fatture future.",
+    "BILLING_NOTE": "<b>Nota:</b> poiché il tuo account non utilizza i prezzi flessibili, puoi avere solo un numero limitato di domini sul tuo account. Verifica <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">qui</a> l'utilizzo del tuo piano.",
+    "NOT_YOU_PARAGRAPH": "Se il tuo sito non è stato spostato, è molto probabile che lo spostamento sia avvenuto su una copia di staging o di sviluppo. Rimuovi il nuovo dominio qui sotto, quindi apri FastComments nell'area di amministrazione di WordPress del tuo sito reale e seleziona \"Il sito è stato spostato\" per ripristinare la connessione.",
+    "OUTRO": "Se il tuo sito è stato effettivamente spostato, non è necessaria alcuna ulteriore azione. Grazie per aver utilizzato FastComments!"
+}

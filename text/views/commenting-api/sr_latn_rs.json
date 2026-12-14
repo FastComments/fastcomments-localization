@@ -74,7 +74,7 @@
     "GLOBAL_FAILOVER_TITLE": "Automatsko prebacivanje na rezervu",
     "GLOBAL_FAILOVER_DESC": "Redundantni čvorovi se sami prebacuju na rezervu, tako da saobraćaj nastavlja da teče tokom ispada. Podržano sa 99.99% <a href=\"https://sophon.fastcomments.com/\" target=\"_blank\">vremena rada</a>.",
     "GLOBAL_REGIONS_TITLE": "Regionalno čuvanje podataka",
-    "GLOBAL_REGIONS_DESC": "Radite u US ili EU regionu. EU region na eu.fastcomments.com čuva podatke u regionu radi usklađenosti.",
+    "GLOBAL_REGIONS_DESC": "Naš globalni region replicira podatke u više zemalja. EU region na eu.fastcomments.com čuva podatke u EU. Čuvanje podataka isključivo u SAD dostupno je na osnovu pojedinačnog ugovora.",
     "FAQ_TITLE": "Često postavljana pitanja o API-ju za komentare",
     "FAQ_API_NEED_WIDGET": "Da li moram da koristim FastComments vidžet?",
     "FAQ_API_NEED_WIDGET_ANSWER": "Ne. Vidžet je opcioni. Možete izgraditi ceo doživljaj komentarisanja na REST API-ju i SDK-ovima i sve prikazati sami.",

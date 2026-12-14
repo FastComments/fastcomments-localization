@@ -1,0 +1,11 @@
+{
+    "CODE_LABEL": "Registracijska koda",
+    "SUBMIT": "Poveži se",
+    "DASHBOARD_LINK": "Odprite stran s konfiguracijo LTI 1.3 v novem zavihku",
+    "PAGE_TITLE": "FastComments - Povežite svoj račun",
+    "HEADING": "Povežite FastComments s svojim LMS-jem",
+    "INSTRUCTION": "Za dokončanje namestitve prilepite registracijsko kodo iz svojega računa FastComments. Če jo želite dobiti, se prijavite v FastComments, odprite stran s konfiguracijo LTI 1.3 in ustvarite URL za registracijo. Prilepite lahko celoten URL ali samo kodo na njegovem koncu. Kode potečejo po 30 minutah in jih je mogoče uporabiti le enkrat.",
+    "CONNECTING_TO": "Povezovanje FastComments s platformo: [host]",
+    "ERROR_INVALID_CODE": "Koda ni bila najdena, je potekla ali je bila že uporabljena. Ustvarite nov URL za registracijo in poskusite znova.",
+    "ERROR_PLATFORM_NOT_ALLOWED": "Ta povezava za namestitev deluje samo iz sistema Canvas by Instructure. Če želite namestiti FastComments v drug sistem za upravljanje učenja (LMS), ustvarite URL za registracijo na strani s konfiguracijo LTI 1.3 v svojem računu FastComments in ga prilepite v svoj sistem za upravljanje učenja."
+}

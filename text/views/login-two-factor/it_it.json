@@ -17,5 +17,15 @@
     "BUTTON_BACK": "Indietro",
     "BUTTON_RESEND_SMS": "Invia nuovamente il codice SMS",
     "LINK_USE_BACKUP_CODE": "Utilizzare invece un codice di backup",
-    "LINK_BACK_TO_LOGIN": "← Torna al login"
+    "LINK_BACK_TO_LOGIN": "← Torna al login",
+    "ERROR_CODE_REQUIRED": "Inserisci un codice di verifica.",
+    "ERROR_INVALID_CODE": "Codice non valido.",
+    "ERROR_VERIFICATION_FAILED": "Verifica non riuscita. Riprova.",
+    "ERROR_INVALID_METHOD": "Il metodo di verifica selezionato non è valido.",
+    "ERROR_SELECT_METHOD_FAILED": "Impossibile selezionare il metodo. Riprova.",
+    "ERROR_SMS_SEND_FAILED": "Impossibile inviare il codice SMS. Riprova.",
+    "ERROR_SMS_SEND_FAILED_TRY_OTHER_METHOD": "Impossibile inviare il codice SMS. Prova un altro metodo.",
+    "ERROR_NO_SMS_METHOD": "Nessun metodo SMS selezionato.",
+    "ERROR_METHOD_NOT_SMS": "Il metodo selezionato non è via SMS.",
+    "SUCCESS_SMS_SENT": "Nuovo codice SMS inviato."
 }

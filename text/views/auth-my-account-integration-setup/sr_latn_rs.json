@@ -41,5 +41,9 @@
     "BUTTON_ADD_MODERATORS": "Dodaj moderatore",
     "BUTTON_ADD_ADMINS": "Dodaj administratore",
     "HEADING_SETUP_COMPLETED": "Podešavanje je završeno.",
-    "SUBHEADING_SETUP_LOG": "Dnevnik podešavanja"
+    "SUBHEADING_SETUP_LOG": "Dnevnik podešavanja",
+    "TITLE_TOKEN_DOMAIN_UPDATED": "Adresa sajta promenjena",
+    "DESC_TOKEN_DOMAIN_UPDATED": "Integracija je premeštena sa <b>[from]</b> na <b>[to]</b>.",
+    "TITLE_SITE_MISMATCH_REFUSED": "Blokirana kopija vašeg sajta",
+    "DESC_SITE_MISMATCH_REFUSED": "Sajt na adresi <b>[refusedSite]</b> je koristio ovu integraciju, koja pripada sajtu <b>[registeredSite]</b>, pa se nismo sinhronizovali sa njim. Ovo je obično testna kopija. Ako je vaš sajt premešten na tu adresu, otvorite FastComments u njegovoj WordPress administraciji i izaberite „Sajt je premešten“."
 }

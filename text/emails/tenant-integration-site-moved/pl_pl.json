@@ -1,0 +1,12 @@
+{
+    "INTRO": "Witam <%= user.username %>",
+    "SUBJECT": "Twoja witryna WordPress została przeniesiona, a jej nowa domena dodana do Twojego konta FastComments",
+    "SITE_MOVED_PARAGRAPH": "Administrator Twojej witryny WordPress wybrał opcję „Witryna została przeniesiona” we wtyczce FastComments, więc połączenie jest teraz przypisane do nowego adresu witryny, a my dodaliśmy jej domenę do Twojego konta. To jest automatyczna wiadomość e-mail.",
+    "SITE_MOVED_FROM_TO": "Witryna została przeniesiona z adresu <b><%= movedFrom %></b> na adres <b><%= movedTo %></b>.",
+    "OLD_SITE_NOTE": "Witryna pod starym adresem nie synchronizuje już komentarzy ani użytkowników z Twoim kontem. Jej domena nadal znajduje się na Twoim koncie i możesz ją usunąć w sekcji „Moje domeny”, jeśli już z niej nie korzystasz.",
+    "OUTRO": "Jeśli Twoja witryna rzeczywiście została przeniesiona, nie musisz nic więcej robić. Dziękujemy za korzystanie z FastComments!",
+    "BUTTON_TEXT_REMOVE_DOMAIN": "Usuń nową domenę.",
+    "FLEX_BILLING_NOTE": "<b>Uwaga:</b> ponieważ Twoje konto korzysta z elastycznych cen, dodanie domeny wiąże się z opłatą, przy czym pierwsza domena jest bezpłatna. Sprawdź kwotę przyszłych faktur <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">tutaj</a>.",
+    "BILLING_NOTE": "<b>Uwaga:</b> ponieważ Twoje konto nie korzysta z elastycznych cen, możesz mieć na swoim koncie tylko ograniczoną liczbę domen. Sprawdź wykorzystanie swojego planu <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">tutaj</a>.",
+    "NOT_YOU_PARAGRAPH": "Jeśli Twoja witryna nie została przeniesiona, najprawdopodobniej zrobiono to na jej kopii testowej (staging) lub deweloperskiej. Usuń nową domenę poniżej, a następnie otwórz FastComments w panelu administracyjnym WordPress swojej prawdziwej witryny i wybierz opcję „Witryna została przeniesiona”, aby odzyskać połączenie."
+}

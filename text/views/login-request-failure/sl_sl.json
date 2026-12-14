@@ -16,5 +16,9 @@
     "ERROR_EMAIL_REQUIRED": "Navesti morate e-poštni naslov!",
     "ERROR_EMAIL_TOO_LONG": "Vaš e-poštni naslov mora imeti manj kot 1000 znakov!",
     "ERROR_INVALID_EMAIL": "To ni veljaven e-poštni naslov!",
-    "ERROR_USERNAME_TAKEN": "To uporabniško ime že zaseda drug e-poštni naslov. Poskusite z drugim uporabniškim imenom."
+    "ERROR_USERNAME_TAKEN": "To uporabniško ime že zaseda drug e-poštni naslov. Poskusite z drugim uporabniškim imenom.",
+    "ERROR_2FA_SESSION_EXPIRED": "Seja dvofaktorske avtentikacije je potekla. Prijavite se znova.",
+    "ERROR_2FA_NO_METHODS": "Na voljo ni nobenega načina preverjanja. Obrnite se na podporo.",
+    "ERROR_2FA_TOO_MANY_ATTEMPTS": "Preveč neuspešnih poskusov. Prijavite se znova.",
+    "ERROR_2FA_LOAD_FAILED": "Nalaganje dvofaktorskega preverjanja ni uspelo. Poskusite znova."
 }

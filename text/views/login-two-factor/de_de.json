@@ -17,5 +17,15 @@
     "BUTTON_BACK": "Zurück",
     "BUTTON_RESEND_SMS": "SMS-Code erneut senden",
     "LINK_USE_BACKUP_CODE": "Verwenden Sie stattdessen einen Backup-Code.",
-    "LINK_BACK_TO_LOGIN": "← Zurück zur Anmeldung"
+    "LINK_BACK_TO_LOGIN": "← Zurück zur Anmeldung",
+    "ERROR_CODE_REQUIRED": "Bitte geben Sie einen Bestätigungscode ein.",
+    "ERROR_INVALID_CODE": "Ungültiger Code.",
+    "ERROR_VERIFICATION_FAILED": "Die Verifizierung ist fehlgeschlagen. Bitte versuchen Sie es erneut.",
+    "ERROR_INVALID_METHOD": "Ungültige 2FA-Methode ausgewählt.",
+    "ERROR_SELECT_METHOD_FAILED": "Die Methode konnte nicht ausgewählt werden. Bitte versuchen Sie es erneut.",
+    "ERROR_SMS_SEND_FAILED": "Der SMS-Code konnte nicht gesendet werden. Bitte versuchen Sie es erneut.",
+    "ERROR_SMS_SEND_FAILED_TRY_OTHER_METHOD": "Der SMS-Code konnte nicht gesendet werden. Bitte wählen Sie eine andere Methode.",
+    "ERROR_NO_SMS_METHOD": "Keine SMS-Methode ausgewählt.",
+    "ERROR_METHOD_NOT_SMS": "Die ausgewählte Methode ist keine SMS-Methode.",
+    "SUCCESS_SMS_SENT": "Ein neuer SMS-Code wurde erfolgreich gesendet."
 }

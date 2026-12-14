@@ -23,14 +23,16 @@
     "STATUS_INCOMPLETE": "Непотпуно",
     "TYPE_CANVAS_LTI": "Canvas LTI",
     "ADD_HEADING": "Додај нову интеграцију",
-    "CONNECT_ZENDESK": "Зендеск",
+    "CONNECT_ZENDESK": "Zendesk",
     "CONNECT_ZENDESK_DESC": "Додајте FastComments у свој Zendesk водич (центар за помоћ).",
-    "CONNECT_LTI": "ЛТИ 1.3",
-    "CONNECT_WORDPRESS": "Вордпрес",
-    "CONNECT_CANVAS": "Платно LTI",
+    "CONNECT_LTI": "LTI 1.3",
+    "CONNECT_WORDPRESS": "WordPress",
+    "CONNECT_CANVAS": "Canvas LTI",
     "CONNECT_CANVAS_DESC": "Додајте FastComments у задатке Canvas-а.",
     "CONNECT_LTI_DESC": "Повежите систем за управљање учењем (LMS) - D2L, Moodle, Blackboard, Sakai или Schoology.",
     "CONNECT_WORDPRESS_DESC": "Инсталирајте WordPress додатак да бисте синхронизовали коментаре.",
     "CONNECT_ZAPIER": "Zapier",
-    "CONNECT_ZAPIER_DESC": "Покрените Zap-ове из коментара и креирајте коментаре, странице и кориснике из других апликација."
+    "CONNECT_ZAPIER_DESC": "Покрените Zap-ове из коментара и креирајте коментаре, странице и кориснике из других апликација.",
+    "LAST_REFUSED_COPY": "Блокирали смо копију овог сајта на адреси [site] дана [date].",
+    "SITE_MOVED_HINT": "Ако је ваш сајт премештен на ту адресу, отворите FastComments у његовој WordPress администрацији и изаберите „Сајт је премештен“."
 }

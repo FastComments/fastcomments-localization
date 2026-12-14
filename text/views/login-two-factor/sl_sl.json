@@ -19,5 +19,15 @@
     "BUTTON_BACK": "Nazaj",
     "BUTTON_RESEND_SMS": "Ponovno pošlji SMS kodo",
     "LINK_USE_BACKUP_CODE": "Uporabite rezervno kodo namesto tega",
-    "LINK_BACK_TO_LOGIN": "← Nazaj na prijavo"
+    "LINK_BACK_TO_LOGIN": "← Nazaj na prijavo",
+    "ERROR_CODE_REQUIRED": "Vnesite potrditveno kodo.",
+    "ERROR_INVALID_CODE": "Neveljavna koda.",
+    "ERROR_VERIFICATION_FAILED": "Preverjanje ni uspelo. Poskusite znova.",
+    "ERROR_INVALID_METHOD": "Izbran je neveljaven način preverjanja.",
+    "ERROR_SELECT_METHOD_FAILED": "Izbira načina preverjanja ni uspela. Poskusite znova.",
+    "ERROR_SMS_SEND_FAILED": "Pošiljanje SMS kode ni uspelo. Poskusite znova.",
+    "ERROR_SMS_SEND_FAILED_TRY_OTHER_METHOD": "Pošiljanje SMS kode ni uspelo. Poskusite z drugim načinom preverjanja.",
+    "ERROR_NO_SMS_METHOD": "SMS ni izbran kot način preverjanja.",
+    "ERROR_METHOD_NOT_SMS": "Izbrani način preverjanja ni SMS.",
+    "SUCCESS_SMS_SENT": "Nova SMS koda je bila uspešno poslana."
 }

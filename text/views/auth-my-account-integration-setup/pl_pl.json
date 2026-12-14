@@ -13,7 +13,7 @@
     "TITLE_TOKEN_VALIDATED": "Token zweryfikowany!",
     "DESC_TOKEN_VALIDATED": "Integracja została pomyślnie skonfigurowana. Następnie rozpoczniemy synchronizację danych, jeśli będzie to wymagane.",
     "TITLE_REQUESTED_SEND_COMMENTS": "Oczekiwanie na dane...",
-    "DESC_REQUESTED_SEND_COMMENTS": "Czekamy, aż integracja automatycznie wyśle Twoje komentarze. Ta strona będzie aktualizowana w miarę odbierania danych. Proszę zachować otwartą stronę konfiguracji wtyczki.",
+    "DESC_REQUESTED_SEND_COMMENTS": "Czekamy, aż integracja automatycznie wyśle Twoje komentarze. Ta strona będzie aktualizowana w miarę odbierania danych. Proszę zachować otwartą stronę konfiguracji wtyczki. Przełączenie się na chwilę na stronę WordPress nawet przyspieszy cały proces!",
     "TITLE_ADDED_DOMAIN_ACCOUNT": "Dodano domenę do Twojego konta.",
     "DESC_ADDED_DOMAIN_ACCOUNT": "Dodaliśmy domenę <b>[domain]</b> do Twojego konta.",
     "TITLE_MIGRATED_WP_DOMAIN_ACCOUNT": "Przeprowadzono migrację istniejącej integracji WordPress.",
@@ -43,5 +43,9 @@
     "BUTTON_ADD_MODERATORS": "Dodaj moderatorów",
     "BUTTON_ADD_ADMINS": "Dodaj administratorów",
     "HEADING_SETUP_COMPLETED": "Konfiguracja zakończona.",
-    "SUBHEADING_SETUP_LOG": "Rejestr konfiguracji"
+    "SUBHEADING_SETUP_LOG": "Rejestr konfiguracji",
+    "TITLE_SITE_MISMATCH_REFUSED": "Zablokowano kopię Twojej witryny",
+    "DESC_SITE_MISMATCH_REFUSED": "Witryna pod adresem <b>[refusedSite]</b> korzystała z tej integracji, która należy do witryny pod adresem <b>[registeredSite]</b>, więc nie zsynchronizowaliśmy z nią danych. Zazwyczaj jest to kopia testowa (staging). Jeśli Twoja witryna została przeniesiona na ten adres, otwórz FastComments w panelu administracyjnym WordPress tej witryny i wybierz opcję „Witryna została przeniesiona”.",
+    "TITLE_TOKEN_DOMAIN_UPDATED": "Zmieniono adres witryny",
+    "DESC_TOKEN_DOMAIN_UPDATED": "Integracja została przeniesiona z adresu <b>[from]</b> na adres <b>[to]</b>."
 }

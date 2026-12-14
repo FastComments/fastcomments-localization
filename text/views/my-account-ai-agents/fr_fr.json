@@ -14,7 +14,7 @@
     "CREATE_NEW_BUTTON": "Créer un nouvel agent",
     "UPSELL_EYEBROW": "Agents IA",
     "CREATED_FROM_TEMPLATE_BANNER": "Créé à partir du modèle {templateName}. Consultez les paramètres ci-dessous, puis activez l'option lorsque vous êtes prêt.",
-    "INTRO_TEXT": "Les agents IA surveillent les événements de votre communauté et y réagissent. Lors de leur configuration initiale, définissez la personnalité de chaque agent, choisissez les événements qui doivent le déclencher, et il utilisera ses outils (publication de commentaires, vote, modération, attribution de badges) pour agir en votre nom. FastComments fait appel à des fournisseurs d'IA qui ne sont pas entraînés sur vos données.",
+    "INTRO_TEXT": "Les agents IA surveillent les événements de votre communauté et y réagissent. Lors de leur configuration initiale, définissez la personnalité de chaque agent, choisissez les événements qui doivent le déclencher, et il utilisera ses outils (publication de commentaires, vote, modération, attribution de badges) pour agir en votre nom. FastComments fait appel à des fournisseurs d'IA qui n'entraînent pas de modèles d'IA sur vos données.",
     "NO_AGENTS_MESSAGE": "Vous n'avez pas encore créé d'agents IA.",
     "UPGRADE_BUTTON": "Mettez à jour pour activer",
     "UPSELL_PRIMARY_CTA": "Mise à niveau pour activer les agents IA",
@@ -36,7 +36,7 @@
     "UPSELL_CAP_AWARD_DESC": "Distribuez des badges lorsqu'un contributeur aide un autre lecteur ou relance la discussion.",
     "UPSELL_REASSURE_HEADING": "Vous gardez le contrôle",
     "NO_AGENTS_HEADLINE": "Créez votre premier agent",
-    "UPSELL_PLAN_FOOTER": "Disponible avec les forfaits Flex et Pro.",
+    "UPSELL_PLAN_FOOTER": "Disponible avec les forfaits Flex, Plus, Business et Pro.",
     "UPSELL_REASSURE_CANCEL": "Mettez en pause ou supprimez instantanément n'importe quel agent. Les approbations peuvent conditionner chaque action sensible.",
     "UPSELL_REASSURE_BUDGETS": "Plafonds budgétaires journaliers et mensuels par agent. Limite stricte, aucune mauvaise surprise sur la facture.",
     "UPSELL_REASSURE_DRYRUN": "Chaque agent démarre en mode test afin que vous puissiez observer son fonctionnement avant sa mise en service.",
@@ -80,8 +80,6 @@
     "STATUS_OPTION_ENABLED_HINT": "L'agent prend des mesures concrètes en fonction des commentaires et des utilisateurs.",
     "BUDGET_HEADING": "Budget",
     "MODEL_LABEL": "Modèle LLM",
-    "MODEL_OPTION_GPT_OSS": "GPT-OSS 120B Turbo (DeepInfra) - Plus rapide",
-    "MODEL_HINT": "Choisissez le modèle que cet agent doit utiliser.",
     "DAILY_BUDGET_LABEL": "budget quotidien",
     "BUDGET_HINT": "Limite les dépenses maximales autorisées pour cet agent avant l'arrêt des interventions. Affiché dans la devise de votre compte.",
     "DAILY_BUDGET_HINT": "Laisser vide pour supprimer la limite journalière. L'agent se met en pause jusqu'à minuit UTC une fois cette limite atteinte.",
@@ -437,7 +435,6 @@
     "ACTION_HIDE_RELATED_COMMENT": "Masquer le commentaire associé",
     "TOOL_GET_PINNED_COMMENTS": "Liste des commentaires épinglés sur la page actuelle",
     "TOOL_GET_LOCKED_COMMENTS": "Liste des commentaires verrouillés sur la page actuelle",
-    "MODEL_OPTION_GLM_5_2": "GLM 5.2 (DeepInfra) - Plus intelligent, un peu plus lent",
     "RUN_TABLE_TRIGGER": "Déclencheur",
     "TRIGGER_REPLAY": "Un test rejoue un commentaire précédent",
     "RUN_TABLE_COMMENT": "Commentaire",
@@ -449,5 +446,7 @@
     "RUN_TABLE_COMMENT_DELETED": "Commentaire supprimé",
     "RUN_TABLE_UNKNOWN_USER": "Utilisateur inconnu",
     "RUN_TABLE_AVATAR_ALT": "Avatar du commentateur",
-    "HUMAN_MODERATION_NOTE": "Besoin de modérateurs ? FastComments propose également les <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Services de modération humaine</a> : nos modérateurs travaillent aux côtés de vos agents IA en suivant vos directives."
+    "HUMAN_MODERATION_NOTE": "Besoin de modérateurs ? FastComments propose également les <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Services de modération humaine</a> : nos modérateurs travaillent aux côtés de vos agents IA en suivant vos directives.",
+    "MODEL_OPTION_GLM_LATEST": "z.ai GLM (dernière version)",
+    "MODEL_OPTION_DEEPSEEK_LATEST": "DeepSeek (dernière version)"
 }

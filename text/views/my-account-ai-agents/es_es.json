@@ -20,7 +20,7 @@
     "UPSELL_SECONDARY_CTA": "Mira qué incluye",
     "UPSELL_SUBHEAD": "Crea agentes de IA que lean cada nuevo comentario, respondan con tu voz, escalen los casos difíciles y envíen insignias cuando un colaborador se esfuerce al máximo. Tú mantienes el control de cada acción.",
     "UPSELL_BILLING_EYEBROW": "La facturación se ha pausado.",
-    "INTRO_TEXT": "Los agentes de IA supervisan los eventos de tu comunidad y responden. Asigna una personalidad a cada agente en su mensaje inicial, elige qué eventos deben activarlo y utilizará sus herramientas disponibles (publicar comentarios, votar, moderar, otorgar insignias) para actuar en tu nombre. FastComments utiliza proveedores de IA que no se entrenan con tus datos.",
+    "INTRO_TEXT": "Los agentes de IA supervisan los eventos de tu comunidad y responden. Asigna una personalidad a cada agente en su mensaje inicial, elige qué eventos deben activarlo y utilizará sus herramientas disponibles (publicar comentarios, votar, moderar, otorgar insignias) para actuar en tu nombre. FastComments utiliza proveedores de IA que no entrenan modelos de IA con tus datos.",
     "CREATED_FROM_TEMPLATE_BANNER": "Creado a partir de la plantilla {templateName}. Revisa la configuración a continuación y, cuando estés listo, cambia el estado a Habilitado.",
     "UPSELL_BILLING_HEADING": "Agrega información de facturación válida para conectar a tus agentes.",
     "UPSELL_BILLING_CTA": "Actualizar información de facturación",
@@ -38,7 +38,7 @@
     "UPSELL_REASSURE_DRYRUN": "Cada agente comienza en modo de prueba para que puedas observar su funcionamiento antes de su puesta en marcha.",
     "UPSELL_REASSURE_BUDGETS": "Límites presupuestarios diarios y mensuales por agente. Sin sorpresas en la factura.",
     "NO_AGENTS_HEADLINE": "Crea tu primer agente",
-    "UPSELL_PLAN_FOOTER": "Disponible en los planes Flex y Pro.",
+    "UPSELL_PLAN_FOOTER": "Disponible en los planes Flex, Plus, Business y Pro.",
     "UPSELL_REASSURE_CANCEL": "Pausa o elimina cualquier agente al instante. Las aprobaciones pueden controlar cualquier acción delicada.",
     "NO_AGENTS_BROWSE_TEMPLATES": "Explorar plantillas",
     "NO_AGENTS_BLANK_AGENT": "Empezar desde el principio",
@@ -80,8 +80,6 @@
     "MODEL_LABEL": "Modelo LLM",
     "STATUS_OPTION_ENABLED_HINT": "El agente toma medidas reales en función de los comentarios y los usuarios.",
     "BUDGET_HEADING": "Presupuesto",
-    "MODEL_HINT": "Selecciona el modelo que debe usar este agente.",
-    "MODEL_OPTION_GPT_OSS": "GPT-OSS 120B Turbo (DeepInfra) - Más rápido",
     "DAILY_BUDGET_LABEL": "Presupuesto diario",
     "MONTHLY_BUDGET_LABEL": "Presupuesto mensual",
     "DAILY_BUDGET_HINT": "Déjalo en blanco para no establecer un límite diario. El agente se detendrá hasta la medianoche UTC una vez alcanzado dicho límite.",
@@ -437,7 +435,6 @@
     "ACTION_SHOW_RELATED_COMMENT": "Mostrar comentario relacionado",
     "TOOL_GET_PINNED_COMMENTS": "Lista de comentarios fijados en la página actual.",
     "TOOL_GET_LOCKED_COMMENTS": "Lista de comentarios cerrados en la página actual",
-    "MODEL_OPTION_GLM_5_2": "GLM 5.2 (DeepInfra): más inteligente, un poco más lento.",
     "RUN_TABLE_USER": "Usuario",
     "RUN_TABLE_TRIGGER": "Disparador",
     "TRIGGER_REPLAY": "Una prueba reproduce un comentario anterior.",
@@ -449,5 +446,7 @@
     "RUN_TABLE_UNKNOWN_USER": "Usuario desconocido",
     "RUN_TABLE_AVATAR_ALT": "Avatar del comentarista",
     "RUN_TABLE_NO_COMMENT": "Sin comentario",
-    "HUMAN_MODERATION_NOTE": "¿Necesitas personas en la cola? FastComments también ofrece <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Servicios de moderación humana</a>: nuestros moderadores trabajan junto con tus agentes de IA siguiendo tus directrices."
+    "HUMAN_MODERATION_NOTE": "¿Necesitas personas en la cola? FastComments también ofrece <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Servicios de moderación humana</a>: nuestros moderadores trabajan junto con tus agentes de IA siguiendo tus directrices.",
+    "MODEL_OPTION_GLM_LATEST": "z.ai GLM (última versión)",
+    "MODEL_OPTION_DEEPSEEK_LATEST": "DeepSeek (última versión)"
 }

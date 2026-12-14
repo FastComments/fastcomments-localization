@@ -11,7 +11,7 @@
     "HEADING": "AI-agenter",
     "RUN_DETAIL_HEADING": "Kørselsdetaljer",
     "ANALYTICS_HEADING": "Agentanalyse",
-    "INTRO_TEXT": "AI-agenter holder øje med begivenheder i dit fællesskab og reagerer. Giv hver agent en personlighed i den indledende prompt, vælg hvilke begivenheder der skal udløse den, og den vil bruge sine tilgængelige værktøjer - at skrive kommentarer, stemme, moderere, tildele badges - til at handle på dine vegne. FastComments bruger AI-udbydere, der ikke træner på dine data.",
+    "INTRO_TEXT": "AI-agenter holder øje med begivenheder i dit fællesskab og reagerer. Giv hver agent en personlighed i den indledende prompt, vælg hvilke begivenheder der skal udløse den, og den vil bruge sine tilgængelige værktøjer - at skrive kommentarer, stemme, moderere, tildele badges - til at handle på dine vegne. FastComments bruger AI-udbydere, der ikke træner AI-modeller på dine data.",
     "CREATED_FROM_TEMPLATE_BANNER": "Oprettet fra skabelonen {templateName}. Gennemgå indstillingerne nedenfor, og skift derefter status til Aktiveret, når du er klar.",
     "CREATE_NEW_BUTTON": "Opret ny agent",
     "NO_AGENTS_MESSAGE": "Du har ikke oprettet nogen AI-agenter endnu.",
@@ -36,7 +36,7 @@
     "UPSELL_REASSURE_BUDGETS": "Daglige og månedlige budgetlofter pr. agent. Hårdt stop, ingen overraskelser på fakturaen.",
     "UPSELL_CAP_AWARD_DESC": "Uddel badges, når en bidragyder hjælper en anden læser eller løfter tråden.",
     "UPSELL_REASSURE_HEADING": "Du bevarer kontrollen",
-    "UPSELL_PLAN_FOOTER": "Tilgængelig på Flex- og Pro-abonnementerne.",
+    "UPSELL_PLAN_FOOTER": "Tilgængelig på Flex-, Plus-, Business- og Pro-abonnementerne.",
     "UPSELL_REASSURE_DRYRUN": "Hver agent starter i testtilstand, så du kan se, hvad den ville gøre, før den gik live.",
     "UPSELL_REASSURE_CANCEL": "Sæt enhver agent på pause eller slet den med det samme. Godkendelser kan kontrollere alle følsomme handlinger.",
     "NO_AGENTS_BLANK_AGENT": "Start fra bunden",
@@ -80,8 +80,6 @@
     "STATUS_OPTION_ENABLED_HINT": "Agenten foretager sig konkrete handlinger på kommentarer og brugere.",
     "BUDGET_HEADING": "Budget",
     "MODEL_LABEL": "LLM-model",
-    "MODEL_HINT": "Vælg den model, som denne agent skal bruge.",
-    "MODEL_OPTION_GPT_OSS": "GPT-OSS 120B Turbo (DeepInfra) - Hurtigere",
     "MONTHLY_BUDGET_LABEL": "Månedligt budget",
     "DAILY_BUDGET_LABEL": "Dagligt budget",
     "ALERT_THRESHOLDS_LABEL": "Budgetadvarsler",
@@ -435,7 +433,6 @@
     "ACTION_SHOW_RELATED_COMMENT": "Vis relateret kommentar",
     "TOOL_GET_PINNED_COMMENTS": "Vis fastgjorte kommentarer på den aktuelle side",
     "TOOL_GET_LOCKED_COMMENTS": "Vis låste kommentarer på den aktuelle side",
-    "MODEL_OPTION_GLM_5_2": "GLM 5.2 (DeepInfra) - Smartere, lidt langsommere",
     "RUN_TABLE_USER": "Bruger",
     "RUN_TABLE_TRIGGER": "Udløser",
     "TRIGGER_REPLAY": "En testkørsel afspiller en tidligere kommentar",
@@ -447,5 +444,7 @@
     "RUN_TABLE_COMMENT_DELETED": "Kommentar slettet",
     "RUN_TABLE_UNKNOWN_USER": "Ukendt bruger",
     "RUN_TABLE_AVATAR_ALT": "Kommentatorens avatar",
-    "HUMAN_MODERATION_NOTE": "Har du brug for mennesker til køen? FastComments tilbyder også <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">menneskelige moderationstjenester</a>: vores moderatorer arbejder sammen med dine AI-agenter efter dine retningslinjer."
+    "HUMAN_MODERATION_NOTE": "Har du brug for mennesker til køen? FastComments tilbyder også <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">menneskelige moderationstjenester</a>: vores moderatorer arbejder sammen med dine AI-agenter efter dine retningslinjer.",
+    "MODEL_OPTION_GLM_LATEST": "z.ai GLM (nyeste version)",
+    "MODEL_OPTION_DEEPSEEK_LATEST": "DeepSeek (nyeste version)"
 }

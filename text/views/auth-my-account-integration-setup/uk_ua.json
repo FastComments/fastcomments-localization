@@ -41,5 +41,9 @@
     "BUTTON_ADD_MODERATORS": "Додати модераторів",
     "BUTTON_ADD_ADMINS": "Додати адміністраторів",
     "HEADING_SETUP_COMPLETED": "Налаштування завершено.",
-    "SUBHEADING_SETUP_LOG": "Журнал налаштування"
+    "SUBHEADING_SETUP_LOG": "Журнал налаштування",
+    "TITLE_TOKEN_DOMAIN_UPDATED": "Адресу сайту змінено",
+    "TITLE_SITE_MISMATCH_REFUSED": "Заблоковано копію вашого сайту",
+    "DESC_SITE_MISMATCH_REFUSED": "Сайт за адресою <b>[refusedSite]</b> використовував цю інтеграцію, яка належить <b>[registeredSite]</b>, тому ми не синхронізувалися з ним. Зазвичай це тестова копія. Якщо ваш сайт переміщено на цю адресу, відкрийте FastComments в адміністративній панелі WordPress за новою адресою і виберіть «Сайт переміщено».",
+    "DESC_TOKEN_DOMAIN_UPDATED": "Інтеграцію перенесено з <b>[from]</b> на <b>[to]</b>."
 }

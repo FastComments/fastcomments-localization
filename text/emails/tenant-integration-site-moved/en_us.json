@@ -1,0 +1,12 @@
+{
+    "SUBJECT": "Your WordPress Site Moved, and Its New Domain Was Added to Your FastComments Account",
+    "INTRO": "Hello <%= user.username %>",
+    "SITE_MOVED_PARAGRAPH": "An administrator of your WordPress site chose \"The site moved\" in the FastComments plugin, so the connection now belongs to the site's new address and we added its domain to your account. This is an automated email.",
+    "SITE_MOVED_FROM_TO": "The site moved from <b><%= movedFrom %></b> to <b><%= movedTo %></b>.",
+    "OLD_SITE_NOTE": "The site at the old address no longer syncs comments or users with your account. Its domain is still on your account, and you can remove it under My Domains if you no longer use it.",
+    "FLEX_BILLING_NOTE": "<b>Note:</b> Since your account is using flex pricing, domains added incur a cost, with the first one being free. Check the amount for any future invoices <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+    "BILLING_NOTE": "<b>Note:</b> Since your account is not using flex pricing, you can only have so many domains on your account. Check the usage of your plan <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">here</a>.",
+    "NOT_YOU_PARAGRAPH": "If your site did not move, this was most likely done on a staging or development copy of it. Remove the new domain below, then open FastComments in the WordPress admin of your real site and choose \"The site moved\" to take the connection back.",
+    "BUTTON_TEXT_REMOVE_DOMAIN": "Remove the new domain.",
+    "OUTRO": "If your site did move, no further action is needed. Thanks for using FastComments!"
+}

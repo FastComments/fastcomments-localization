@@ -50,7 +50,7 @@
     "STEP2_URL_INSTRUCTION": "Bu URL'yi kopyalayın ve LMS Geliştirici Anahtarı kurulumunuza yapıştırın:",
     "STEP1_DESCRIPTION": "Öncelikle yapılandırmanıza bir ad verin ve LMS platformunuzun URL'sini girin.",
     "STEP2_HEADING": "LMS'nizi Bağlayın",
-    "STEPPER_MOBILE_OF": "4'ten —",
+    "STEPPER_MOBILE_OF": "/ 4:",
     "STEP1_HEADING": "LTI Yapılandırmanızı Oluşturun",
     "STEP2_URL_HEADING": "Yapılandırma URL'si",
     "STEP2_LMS_INSTRUCTIONS_HEADING": "LMS'nizdeki Adımlar",
@@ -97,5 +97,6 @@
     "STEP2_REDIRECT_URI_INSTRUCTION": "Geliştirici Anahtarınızı oluştururken Yönlendirme URI'leri alanına bu URL'yi girin:",
     "STEP2_LMS_STEP_7": "Ayrıntılar sütunundaki numarayı kopyalayın; bu sizin İstemci Kimliğinizdir.",
     "TABLE_HEADER_CLIENT_ID": "İstemci Kimliği",
-    "TABLE_HEADER_DEPLOYMENT_ID": "Dağıtım Kimliği"
+    "TABLE_HEADER_DEPLOYMENT_ID": "Dağıtım Kimliği",
+    "VALIDATION_CLIENT_ID_IN_USE": "Bu İstemci Kimliği zaten farklı bir FastComments hesabına bağlı. Bu hesap için oluşturduğunuz Geliştirici Anahtarının İstemci Kimliğini doğru kopyaladığınızdan emin olun."
 }

@@ -40,5 +40,9 @@
     "BUTTON_ADD_MODERATORS": "Tilføj moderatorer",
     "BUTTON_ADD_ADMINS": "Tilføj administratorer",
     "HEADING_SETUP_COMPLETED": "Opsætning fuldført.",
-    "SUBHEADING_SETUP_LOG": "Opsætningslog"
+    "SUBHEADING_SETUP_LOG": "Opsætningslog",
+    "TITLE_SITE_MISMATCH_REFUSED": "En kopi af dit websted blev blokeret",
+    "TITLE_TOKEN_DOMAIN_UPDATED": "Webstedsadresse ændret",
+    "DESC_TOKEN_DOMAIN_UPDATED": "Integrationen er flyttet fra <b>[from]</b> til <b>[to]</b>.",
+    "DESC_SITE_MISMATCH_REFUSED": "Et websted på <b>[refusedSite]</b> brugte denne integration, som tilhører <b>[registeredSite]</b>, så vi synkroniserede ikke med det. Dette er normalt en staging-kopi. Hvis dit websted er flyttet til den adresse, skal du åbne FastComments i WordPress-administrationen på det websted og vælge \"Webstedet er flyttet\"."
 }

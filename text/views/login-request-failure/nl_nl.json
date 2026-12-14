@@ -16,5 +16,9 @@
     "ERROR_EMAIL_REQUIRED": "Je moet een e-mailadres opgeven!",
     "ERROR_EMAIL_TOO_LONG": "Je e-mailadres mag niet langer zijn dan 1000 tekens!",
     "ERROR_INVALID_EMAIL": "Dat is geen geldig e-mailadres!",
-    "ERROR_USERNAME_TAKEN": "Die gebruikersnaam is al in gebruik door een ander e-mailadres. Probeer een andere gebruikersnaam."
+    "ERROR_USERNAME_TAKEN": "Die gebruikersnaam is al in gebruik door een ander e-mailadres. Probeer een andere gebruikersnaam.",
+    "ERROR_2FA_SESSION_EXPIRED": "De 2FA-sessie is verlopen. Log opnieuw in.",
+    "ERROR_2FA_NO_METHODS": "Geen 2FA-methoden beschikbaar. Neem contact op met de klantenservice.",
+    "ERROR_2FA_TOO_MANY_ATTEMPTS": "Te veel mislukte pogingen. Log opnieuw in.",
+    "ERROR_2FA_LOAD_FAILED": "Laden van de 2FA-verificatie is mislukt. Probeer het opnieuw."
 }

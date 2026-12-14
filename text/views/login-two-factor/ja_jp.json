@@ -16,5 +16,15 @@
     "BUTTON_BACK": "戻る",
     "BUTTON_RESEND_SMS": "SMSコードを再送信",
     "LINK_USE_BACKUP_CODE": "代わりにバックアップコードを使用してください",
-    "LINK_BACK_TO_LOGIN": "← ログインに戻る"
+    "LINK_BACK_TO_LOGIN": "← ログインに戻る",
+    "ERROR_CODE_REQUIRED": "検証コードを入力してください。",
+    "ERROR_INVALID_CODE": "コードが無効です。",
+    "ERROR_VERIFICATION_FAILED": "認証に失敗しました。もう一度お試しください。",
+    "ERROR_INVALID_METHOD": "選択された二要素認証の方法は無効です。",
+    "ERROR_SELECT_METHOD_FAILED": "検証方法を選択できませんでした。もう一度お試しください。",
+    "ERROR_SMS_SEND_FAILED": "SMSコードを送信できませんでした。もう一度お試しください。",
+    "ERROR_SMS_SEND_FAILED_TRY_OTHER_METHOD": "SMSコードを送信できませんでした。別の検証方法をお試しください。",
+    "ERROR_NO_SMS_METHOD": "SMSの検証方法が選択されていません。",
+    "ERROR_METHOD_NOT_SMS": "選択された検証方法はSMSではありません。",
+    "SUCCESS_SMS_SENT": "新しいSMSコードを送信しました。"
 }

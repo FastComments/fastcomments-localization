@@ -39,5 +39,9 @@
     "BUTTON_ADD_MODERATORS": "モデレーターを追加",
     "BUTTON_ADD_ADMINS": "管理者を追加",
     "HEADING_SETUP_COMPLETED": "セットアップ完了。",
-    "SUBHEADING_SETUP_LOG": "セットアップログ"
+    "SUBHEADING_SETUP_LOG": "セットアップログ",
+    "TITLE_SITE_MISMATCH_REFUSED": "サイトのコピーをブロックしました",
+    "TITLE_TOKEN_DOMAIN_UPDATED": "サイトアドレスが変更されました",
+    "DESC_SITE_MISMATCH_REFUSED": "<b>[refusedSite]</b> のサイトが、<b>[registeredSite]</b> に属するこの統合を使用したため、同期しませんでした。通常、これはステージング用のコピーです。サイトをそのアドレスに移転した場合は、そのサイトのWordPress管理画面でFastCommentsを開き、「サイトが移転しました」を選択してください。",
+    "DESC_TOKEN_DOMAIN_UPDATED": "統合は<b>[from]</b>から<b>[to]</b>へ移行しました。"
 }

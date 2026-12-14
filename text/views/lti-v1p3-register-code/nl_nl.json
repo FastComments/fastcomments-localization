@@ -1,0 +1,11 @@
+{
+    "HEADING": "Koppel FastComments aan uw LMS",
+    "PAGE_TITLE": "FastComments - Koppel uw account",
+    "INSTRUCTION": "Plak een registratiecode uit uw FastComments-account om de installatie te voltooien. Om er een te krijgen, logt u in bij FastComments, opent u de LTI 1.3-configuratiepagina en genereert u een registratie-URL. U kunt de volledige URL plakken of alleen de code aan het einde ervan. Codes verlopen na 30 minuten en zijn eenmalig te gebruiken.",
+    "CODE_LABEL": "Registratiecode",
+    "DASHBOARD_LINK": "Open de LTI 1.3-configuratiepagina in een nieuw tabblad",
+    "SUBMIT": "Verbinden",
+    "ERROR_INVALID_CODE": "Die code is niet gevonden, is verlopen of is al gebruikt. Genereer een nieuwe registratie-URL en probeer het opnieuw.",
+    "CONNECTING_TO": "FastComments koppelen aan: [host]",
+    "ERROR_PLATFORM_NOT_ALLOWED": "Deze installatielink werkt alleen vanuit Canvas van Instructure. Om FastComments op een ander LMS te installeren, genereert u een registratie-URL op de LTI 1.3-configuratiepagina in uw FastComments-account en plakt u deze in uw LMS."
+}

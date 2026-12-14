@@ -21,7 +21,7 @@
         "tenant-free-trial-expired-reminder": 10,
         "tenant-free-trial-half-done-reminder": 24,
         "comment-count": 6,
-        "comment-ui": 654,
+        "comment-ui": 664,
         "recent-comments": 39,
         "top-pages": 3,
         "recent-discussions": 3,
@@ -87,11 +87,11 @@
         "tenant-traffic-tile": 6,
         "tenant-users-online-tile": 7,
         "undo-toast": 4,
-        "packages": 75,
+        "packages": 79,
         "amptest": 2,
         "auth-login-link-failure": 5,
         "auth-my-account-integration-confirm": 16,
-        "auth-my-account-integration-setup": 49,
+        "auth-my-account-integration-setup": 53,
         "auth-my-account-integration-setup-failure": 4,
         "auth-my-account-integration-token-failed": 6,
         "calculator-v2": 75,
@@ -121,11 +121,11 @@
         "layout-v2": 1,
         "login-failure": 6,
         "login-forgot-username": 12,
-        "login-request-failure": 19,
+        "login-request-failure": 23,
         "login-request-region-confirm": 9,
         "login-request-success": 8,
         "login-success": 9,
-        "login-two-factor": 22,
+        "login-two-factor": 32,
         "maintenance-page": 4,
         "marketing_common": 178,
         "moderator-join-failure": 9,
@@ -188,7 +188,7 @@
         "my-account-help-ignore-success": 4,
         "my-account-help-need-to-login": 8,
         "my-account-help-success": 5,
-        "my-account-installation-wizard": 125,
+        "my-account-installation-wizard": 169,
         "my-account-licenses": 15,
         "my-account-manage-data": 12,
         "my-account-manage-data-audit-logs": 55,
@@ -201,7 +201,7 @@
         "my-account-manage-data-import-scheduled-comments": 61,
         "my-account-manage-data-import-scheduled-comments-table": 17,
         "my-account-manage-data-import-table": 20,
-        "my-account-manage-data-integrations": 35,
+        "my-account-manage-data-integrations": 37,
         "my-account-manage-data-integrations-integration-delete": 7,
         "my-account-manage-data-integrations-integration-logs": 7,
         "my-account-manage-data-integrations-integration-settings": 8,
@@ -228,7 +228,7 @@
         "my-account-moderate-comments-moderator-edit": 18,
         "my-account-moderate-comments-moderator-select-tenant": 7,
         "my-account-moderate-comments-moderators": 29,
-        "my-account-moderate-comments-settings": 65,
+        "my-account-moderate-comments-settings": 67,
         "my-account-moderate-comments-settings-update-failure": 5,
         "my-account-moderate-comments-settings-update-success": 4,
         "my-account-moderate-comments-thread": 4,
@@ -267,7 +267,7 @@
         "notification-opt-out-comment-success": 5,
         "pending-tenant-signup-success": 11,
         "pricing-calculator-tier": 7,
-        "pricing-v2": 69,
+        "pricing-v2": 70,
         "privacy-policy": 113,
         "product-demo-collab-chat": 33,
         "product-demo-image-chat": 15,
@@ -356,9 +356,9 @@
         "email-reply-error": 13,
         "user-internal-profile-dialog-component": 19,
         "canvas-lms": 55,
-        "my-account-canvas-lti-config": 118,
+        "my-account-canvas-lti-config": 119,
         "lti": 69,
-        "dashboard_nav": 1,
+        "dashboard_nav": 6,
         "my-account-canvas-lti-config-connect": 1,
         "my-account-canvas-lti-config-delete": 5,
         "my-account-canvas-lti-config-enable": 1,
@@ -383,7 +383,7 @@
         "my-account-ai-agent-templates": 30,
         "my-account-ai-agent-webhooks": 62,
         "my-account-ai-agent-webhooks-logs": 19,
-        "my-account-ai-agents": 464,
+        "my-account-ai-agents": 466,
         "block-confirm": 4,
         "feed-ui": 51,
         "agent-notification": 2,
@@ -448,6 +448,8 @@
         "my-account-billing-credits": 39,
         "subscription-cadence-check": 10,
         "subscription-frequency": 14,
+        "tenant-integration-site-moved": 10,
+        "lti-v1p3-register-code": 9,
         "oauth-facebook-link": 7
     },
     "commenter-comment-notification": {
@@ -1577,7 +1579,13 @@
         "t617": "ERROR_QUESTION_VALUE_NOT_NUMERIC",
         "t618": "ERROR_QUESTION_VALUE_OUT_OF_RANGE",
         "t641": "QUESTION_FILTER_TITLE",
-        "t642": "QUESTION_FILTER_CLEAR"
+        "t642": "QUESTION_FILTER_CLEAR",
+        "t654": "STAR_LABEL_SINGULAR",
+        "t655": "STAR_LABEL_PLURAL",
+        "t656": "STAR_LABEL_PLURAL_T",
+        "t657": "STAR_LABEL_PLURAL_F",
+        "t658": "STAR_LABEL_PLURAL_M",
+        "t659": "STAR_LABEL_PLURAL_O"
     },
     "comment-ui-errors": {
         "t306": "RATE_LIMITED",
@@ -1606,7 +1614,11 @@
         "t378": "USER_ACTIVITY_PRIVATE",
         "t379": "BLOCKED_BY_USER",
         "t380": "TOS_REQUIRED",
-        "t425": "SSO_USER_LIMIT_REACHED"
+        "t425": "SSO_USER_LIMIT_REACHED",
+        "t650": "SSO_EXPIRED",
+        "t651": "SSO_EXPIRED_LOG_IN",
+        "t652": "RELOAD_PAGE",
+        "t653": "LIVE_STOPPED"
     },
     "tenant-signup-welcome": {
         "t1": "INTRO",
@@ -2481,7 +2493,11 @@
         "t72": "SHOPIFY_BUSINESS_FEATURE_5",
         "t73": "SHOPIFY_BUSINESS_FEATURE_6",
         "t74": "SHOPIFY_BUSINESS_FEATURE_7",
-        "t75": "ADV_FEATURE_7"
+        "t75": "ADV_FEATURE_7",
+        "t76": "MINI_NAME",
+        "t77": "PLUS_NAME",
+        "t78": "PLUS_FOR_WHO",
+        "t79": "BUSINESS_NAME"
     },
     "amptest": {
         "t1": "PAGE_TITLE",
@@ -2561,7 +2577,11 @@
         "t46": "BUTTON_ADD_MODERATORS",
         "t47": "BUTTON_ADD_ADMINS",
         "t48": "HEADING_SETUP_COMPLETED",
-        "t49": "SUBHEADING_SETUP_LOG"
+        "t49": "SUBHEADING_SETUP_LOG",
+        "t50": "TITLE_SITE_MISMATCH_REFUSED",
+        "t51": "DESC_SITE_MISMATCH_REFUSED",
+        "t52": "TITLE_TOKEN_DOMAIN_UPDATED",
+        "t53": "DESC_TOKEN_DOMAIN_UPDATED"
     },
     "auth-my-account-integration-setup-failure": {
         "t1": "PAGE_TITLE",
@@ -3699,7 +3719,11 @@
         "t16": "ERROR_EMAIL_REQUIRED",
         "t17": "ERROR_EMAIL_TOO_LONG",
         "t18": "ERROR_INVALID_EMAIL",
-        "t19": "ERROR_USERNAME_TAKEN"
+        "t19": "ERROR_USERNAME_TAKEN",
+        "t20": "ERROR_2FA_SESSION_EXPIRED",
+        "t21": "ERROR_2FA_NO_METHODS",
+        "t22": "ERROR_2FA_TOO_MANY_ATTEMPTS",
+        "t23": "ERROR_2FA_LOAD_FAILED"
     },
     "login-request-region-confirm": {
         "t1": "PAGE_TITLE",
@@ -3755,7 +3779,17 @@
         "t19": "ATTEMPTS_REMAINING_O",
         "t20": "ATTEMPTS_REMAINING_F",
         "t21": "ATTEMPTS_REMAINING_T",
-        "t22": "ATTEMPTS_REMAINING_M"
+        "t22": "ATTEMPTS_REMAINING_M",
+        "t23": "ERROR_CODE_REQUIRED",
+        "t24": "ERROR_INVALID_CODE",
+        "t25": "ERROR_VERIFICATION_FAILED",
+        "t26": "ERROR_INVALID_METHOD",
+        "t27": "ERROR_SELECT_METHOD_FAILED",
+        "t28": "ERROR_SMS_SEND_FAILED",
+        "t29": "ERROR_SMS_SEND_FAILED_TRY_OTHER_METHOD",
+        "t30": "ERROR_NO_SMS_METHOD",
+        "t31": "ERROR_METHOD_NOT_SMS",
+        "t32": "SUCCESS_SMS_SENT"
     },
     "maintenance-page": {
         "t1": "PAGE_TITLE",
@@ -5422,7 +5456,51 @@
         "t122": "BACKEND_PHP_LABEL",
         "t123": "BACKEND_PHP_DESCRIPTION",
         "t124": "BACKEND_JAVA_LABEL",
-        "t125": "BACKEND_JAVA_DESCRIPTION"
+        "t125": "BACKEND_JAVA_DESCRIPTION",
+        "t126": "INTEGRATION_JOOMLA_LABEL",
+        "t127": "INTEGRATION_JOOMLA_DESCRIPTION",
+        "t128": "INTEGRATION_DRUPAL_LABEL",
+        "t129": "INTEGRATION_DRUPAL_DESCRIPTION",
+        "t130": "INTEGRATION_WP_ENGINE_LABEL",
+        "t131": "INTEGRATION_WP_ENGINE_DESCRIPTION",
+        "t132": "INTEGRATION_KINSTA_LABEL",
+        "t133": "INTEGRATION_KINSTA_DESCRIPTION",
+        "t134": "INTEGRATION_PAGELY_LABEL",
+        "t135": "INTEGRATION_PAGELY_DESCRIPTION",
+        "t136": "INTEGRATION_PANTHEON_LABEL",
+        "t137": "INTEGRATION_PANTHEON_DESCRIPTION",
+        "t138": "INTEGRATION_STRAPI_LABEL",
+        "t139": "INTEGRATION_STRAPI_DESCRIPTION",
+        "t140": "INTEGRATION_STORYBLOK_LABEL",
+        "t141": "INTEGRATION_STORYBLOK_DESCRIPTION",
+        "t142": "INTEGRATION_SANITY_LABEL",
+        "t143": "INTEGRATION_SANITY_DESCRIPTION",
+        "t144": "INTEGRATION_CONTENTFUL_LABEL",
+        "t145": "INTEGRATION_CONTENTFUL_DESCRIPTION",
+        "t146": "INTEGRATION_CRAFT_CMS_LABEL",
+        "t147": "INTEGRATION_CRAFT_CMS_DESCRIPTION",
+        "t148": "INTEGRATION_ITSLEARNING_LABEL",
+        "t149": "INTEGRATION_ITSLEARNING_DESCRIPTION",
+        "t150": "INTEGRATION_TUMBLR_LABEL",
+        "t151": "INTEGRATION_TUMBLR_DESCRIPTION",
+        "t152": "INTEGRATION_BLOGGER_LABEL",
+        "t153": "INTEGRATION_BLOGGER_DESCRIPTION",
+        "t154": "INTEGRATION_THINKIFIC_LABEL",
+        "t155": "INTEGRATION_THINKIFIC_DESCRIPTION",
+        "t156": "INTEGRATION_TEACHABLE_LABEL",
+        "t157": "INTEGRATION_TEACHABLE_DESCRIPTION",
+        "t158": "INTEGRATION_LEARNWORLDS_LABEL",
+        "t159": "INTEGRATION_LEARNWORLDS_DESCRIPTION",
+        "t160": "INTEGRATION_KAJABI_LABEL",
+        "t161": "INTEGRATION_KAJABI_DESCRIPTION",
+        "t162": "INTEGRATION_HUBSPOT_LABEL",
+        "t163": "INTEGRATION_HUBSPOT_DESCRIPTION",
+        "t164": "INTEGRATION_HEXO_LABEL",
+        "t165": "INTEGRATION_HEXO_DESCRIPTION",
+        "t166": "INTEGRATION_DUDA_LABEL",
+        "t167": "INTEGRATION_DUDA_DESCRIPTION",
+        "t168": "SEARCH_INTEGRATIONS_PLACEHOLDER",
+        "t169": "SEARCH_INTEGRATIONS_NO_RESULTS"
     },
     "my-account-licenses": {
         "t1": "TITLE",
@@ -5846,7 +5924,9 @@
         "t32": "CONNECT_WORDPRESS",
         "t33": "CONNECT_WORDPRESS_DESC",
         "t34": "CONNECT_ZAPIER",
-        "t35": "CONNECT_ZAPIER_DESC"
+        "t35": "CONNECT_ZAPIER_DESC",
+        "t36": "LAST_REFUSED_COPY",
+        "t37": "SITE_MOVED_HINT"
     },
     "my-account-manage-data-integrations-integration-delete": {
         "t1": "PAGE_TITLE",
@@ -6481,7 +6561,9 @@
         "t62": "LLM_MODEL_GLM",
         "t63": "REPEAT_COMMENT_MIN_LENGTH_LABEL",
         "t64": "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION",
-        "t65": "HUMAN_MODERATION_NOTE"
+        "t65": "HUMAN_MODERATION_NOTE",
+        "t66": "LLM_MODEL_GLM_LATEST",
+        "t67": "LLM_MODEL_DEEPSEEK_LATEST"
     },
     "my-account-moderate-comments-settings-update-failure": {
         "t1": "PAGE_TITLE",
@@ -7440,7 +7522,8 @@
         "t66": "PRICING_CURRENCY_LABEL",
         "t67": "PRICING_CURRENCY_APPLY",
         "t68": "PRICING_REGIONAL_NOTE",
-        "t69": "PRICING_FLEX_FX_NOTE"
+        "t69": "PRICING_FLEX_FX_NOTE",
+        "t70": "DESCRIPTION_PLANS_ALL"
     },
     "privacy-policy": {
         "t1": "PAGE_TITLE",
@@ -9915,7 +9998,8 @@
         "t115": "STEP2_REDIRECT_URI_INSTRUCTION",
         "t116": "STEP2_LMS_STEP_7",
         "t117": "TABLE_HEADER_CLIENT_ID",
-        "t118": "TABLE_HEADER_DEPLOYMENT_ID"
+        "t118": "TABLE_HEADER_DEPLOYMENT_ID",
+        "t119": "VALIDATION_CLIENT_ID_IN_USE"
     },
     "lti": {
         "t1": "PAGE_TITLE",
@@ -9989,7 +10073,12 @@
         "t69": "FINAL_CTA_DESCRIPTION"
     },
     "dashboard_nav": {
-        "t1": "NAV_LTI_CONFIG"
+        "t1": "NAV_LTI_CONFIG",
+        "t2": "NAV_GET_CODE",
+        "t3": "NAV_WIDGETS",
+        "t4": "NAV_INSTALL_SEARCH_TERMS",
+        "t5": "NAV_GET_CODE_SEARCH_TERMS",
+        "t6": "NAV_WIDGETS_SEARCH_TERMS"
     },
     "my-account-canvas-lti-config-connect": {
         "t1": "PAGE_TITLE"
@@ -11366,7 +11455,9 @@
         "t461": "REPLAY_CAPPED_AT_LIMIT_F",
         "t462": "REPLAY_CAPPED_AT_LIMIT_M",
         "t463": "REPLAY_ERRORS_BANNER_M",
-        "t464": "HUMAN_MODERATION_NOTE"
+        "t464": "HUMAN_MODERATION_NOTE",
+        "t465": "MODEL_OPTION_GLM_LATEST",
+        "t466": "MODEL_OPTION_DEEPSEEK_LATEST"
     },
     "block-confirm": {
         "t1": "BLOCK_CONFIRM_MESSAGE",
@@ -13682,11 +13773,11 @@
         "t14": "ERROR_LINK_EXPIRED"
     },
     "comment-ui-social-login": {
-        "t650": "FASTCOMMENTS_LOGIN",
-        "t651": "SOCIAL_LOGIN_GOOGLE",
-        "t652": "SOCIAL_LOGIN_GITHUB",
-        "t653": "SOCIAL_LOGIN_FACEBOOK",
-        "t654": "SOCIAL_LOGIN_X"
+        "t660": "FASTCOMMENTS_LOGIN",
+        "t661": "SOCIAL_LOGIN_GOOGLE",
+        "t662": "SOCIAL_LOGIN_GITHUB",
+        "t663": "SOCIAL_LOGIN_FACEBOOK",
+        "t664": "SOCIAL_LOGIN_X"
     },
     "oauth-facebook-link": {
         "t1": "FROM_NAME",
@@ -13696,5 +13787,28 @@
         "t5": "INFO",
         "t6": "LINK_INFO",
         "t7": "IGNORE_INFO"
+    },
+    "tenant-integration-site-moved": {
+        "t1": "SUBJECT",
+        "t2": "INTRO",
+        "t3": "SITE_MOVED_PARAGRAPH",
+        "t4": "SITE_MOVED_FROM_TO",
+        "t5": "OLD_SITE_NOTE",
+        "t6": "FLEX_BILLING_NOTE",
+        "t7": "BILLING_NOTE",
+        "t8": "NOT_YOU_PARAGRAPH",
+        "t9": "BUTTON_TEXT_REMOVE_DOMAIN",
+        "t10": "OUTRO"
+    },
+    "lti-v1p3-register-code": {
+        "t1": "PAGE_TITLE",
+        "t2": "HEADING",
+        "t3": "INSTRUCTION",
+        "t4": "DASHBOARD_LINK",
+        "t5": "CODE_LABEL",
+        "t6": "SUBMIT",
+        "t7": "ERROR_INVALID_CODE",
+        "t8": "CONNECTING_TO",
+        "t9": "ERROR_PLATFORM_NOT_ALLOWED"
     }
 }

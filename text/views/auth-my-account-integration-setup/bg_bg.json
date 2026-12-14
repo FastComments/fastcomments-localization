@@ -41,5 +41,9 @@
     "BUTTON_ADD_MODERATORS": "Добавяне на модератори",
     "BUTTON_ADD_ADMINS": "Добавяне на администратори",
     "HEADING_SETUP_COMPLETED": "Настройката е завършена.",
-    "SUBHEADING_SETUP_LOG": "Дневник на настройката"
+    "SUBHEADING_SETUP_LOG": "Дневник на настройката",
+    "TITLE_SITE_MISMATCH_REFUSED": "Блокирано копие на вашия сайт",
+    "TITLE_TOKEN_DOMAIN_UPDATED": "Адресът на сайта е променен",
+    "DESC_TOKEN_DOMAIN_UPDATED": "Интеграцията се премести от <b>[from]</b> на <b>[to]</b>.",
+    "DESC_SITE_MISMATCH_REFUSED": "Сайт на адрес <b>[refusedSite]</b> използва тази интеграция, която принадлежи на <b>[registeredSite]</b>, така че не синхронизирахме с него. Обикновено това е тестово копие. Ако сайтът ви е преместен на този адрес, отворете FastComments в администраторския панел на WordPress на новия адрес и изберете „Сайтът е преместен“."
 }

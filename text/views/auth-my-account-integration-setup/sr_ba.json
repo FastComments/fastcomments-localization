@@ -41,5 +41,9 @@
     "BUTTON_ADD_MODERATORS": "Додај модераторе",
     "BUTTON_ADD_ADMINS": "Додај администраторе",
     "HEADING_SETUP_COMPLETED": "Подешавање је завршено.",
-    "SUBHEADING_SETUP_LOG": "Дневник подешавања"
+    "SUBHEADING_SETUP_LOG": "Дневник подешавања",
+    "TITLE_SITE_MISMATCH_REFUSED": "Блокирана копија вашег сајта",
+    "DESC_SITE_MISMATCH_REFUSED": "Сајт на адреси <b>[refusedSite]</b> је користио ову интеграцију, која припада сајту <b>[registeredSite]</b>, па се нисмо синхронизовали са њим. Ово је обично тестна копија. Ако је ваш сајт премештен на ту адресу, отворите FastComments у његовој WordPress администрацији и изаберите „Сајт је премештен“.",
+    "DESC_TOKEN_DOMAIN_UPDATED": "Интеграција је премештена са <b>[from]</b> на <b>[to]</b>.",
+    "TITLE_TOKEN_DOMAIN_UPDATED": "Адреса сајта промењена"
 }

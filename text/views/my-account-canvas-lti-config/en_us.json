@@ -11,6 +11,7 @@
     "VALIDATION_PLATFORM_URL_PRIVATE_IP": "The Platform URL must not resolve to a private or reserved IP address.",
     "VALIDATION_PLATFORM_URL_DNS_FAILED": "Could not resolve the Platform URL hostname. Please check the URL and try again.",
     "VALIDATION_CLIENT_ID_REQUIRED": "Client ID is required.",
+    "VALIDATION_CLIENT_ID_IN_USE": "This Client ID is already connected to a different FastComments account. Check that you copied the Client ID of the Developer Key you created for this account.",
     "VALIDATION_AT_LEAST_ONE_PLACEMENT": "At least one placement must be enabled.",
     "SAVE_FAILED": "Failed to save LTI configuration.",
     "STEPPER_LABEL_1": "Create",

@@ -16,5 +16,15 @@
     "BUTTON_BACK": "返回",
     "BUTTON_RESEND_SMS": "重发短信验证码",
     "LINK_USE_BACKUP_CODE": "改用备用代码",
-    "LINK_BACK_TO_LOGIN": "← 返回登录"
+    "LINK_BACK_TO_LOGIN": "← 返回登录",
+    "ERROR_CODE_REQUIRED": "请输入验证码。",
+    "ERROR_INVALID_CODE": "验证码无效。",
+    "ERROR_VERIFICATION_FAILED": "验证失败，请重试。",
+    "ERROR_INVALID_METHOD": "所选的双因素身份验证方式无效。",
+    "ERROR_SELECT_METHOD_FAILED": "选择验证方式失败，请重试。",
+    "ERROR_SMS_SEND_FAILED": "短信验证码发送失败，请重试。",
+    "ERROR_SMS_SEND_FAILED_TRY_OTHER_METHOD": "短信验证码发送失败，请改用其他验证方式。",
+    "ERROR_NO_SMS_METHOD": "未选择短信验证方式。",
+    "ERROR_METHOD_NOT_SMS": "所选验证方式不是短信。",
+    "SUCCESS_SMS_SENT": "已发送新的短信验证码。"
 }

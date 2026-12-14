@@ -97,5 +97,6 @@
     "STEP2_LMS_STEP_6": "將金鑰設為“開啟”，並在出現提示時按一下“允許”。",
     "STEP2_LMS_STEP_7": "複製「詳細資料」列中的數字，這就是您的客戶 ID。",
     "TABLE_HEADER_CLIENT_ID": "客戶ID",
-    "TABLE_HEADER_DEPLOYMENT_ID": "部署 ID"
+    "TABLE_HEADER_DEPLOYMENT_ID": "部署 ID",
+    "VALIDATION_CLIENT_ID_IN_USE": "此用戶端 ID 已連結到另一個 FastComments 帳戶。請確認您複製的是為此帳戶建立的開發者金鑰的用戶端 ID。"
 }

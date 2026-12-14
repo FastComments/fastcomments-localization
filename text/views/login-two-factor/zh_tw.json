@@ -16,5 +16,15 @@
     "BUTTON_BACK": "返回",
     "BUTTON_RESEND_SMS": "重發簡訊驗證碼",
     "LINK_USE_BACKUP_CODE": "改用備用代碼",
-    "LINK_BACK_TO_LOGIN": "← 返回登入"
+    "LINK_BACK_TO_LOGIN": "← 返回登入",
+    "ERROR_CODE_REQUIRED": "請輸入驗證碼。",
+    "ERROR_INVALID_CODE": "驗證碼無效。",
+    "ERROR_VERIFICATION_FAILED": "驗證失敗，請再試一次。",
+    "ERROR_INVALID_METHOD": "所選的雙重身份驗證方式無效。",
+    "ERROR_SELECT_METHOD_FAILED": "選擇驗證方式失敗，請再試一次。",
+    "ERROR_SMS_SEND_FAILED": "簡訊驗證碼傳送失敗，請再試一次。",
+    "ERROR_SMS_SEND_FAILED_TRY_OTHER_METHOD": "簡訊驗證碼傳送失敗，請改用其他驗證方式。",
+    "ERROR_NO_SMS_METHOD": "未選擇簡訊驗證方式。",
+    "ERROR_METHOD_NOT_SMS": "所選驗證方式不是簡訊。",
+    "SUCCESS_SMS_SENT": "已傳送新的簡訊驗證碼。"
 }

@@ -13,7 +13,7 @@
     "TITLE_TOKEN_VALIDATED": "Token Doğrulandı!",
     "DESC_TOKEN_VALIDATED": "Entegrasyon başarıyla kuruldu. Gerekirse ardından veri senkronizasyonunu başlatacağız.",
     "TITLE_REQUESTED_SEND_COMMENTS": "Veri Bekleniyor...",
-    "DESC_REQUESTED_SEND_COMMENTS": "Entegrasyonun yorumlarınızı otomatik olarak göndermesini bekliyoruz. Veriler alındıkça bu sayfa güncellenecektir. Lütfen eklentinin kurulum sayfasını açık tutun.",
+    "DESC_REQUESTED_SEND_COMMENTS": "Entegrasyonun yorumlarınızı otomatik olarak göndermesini bekliyoruz. Veriler alındıkça bu sayfa güncellenecektir. Lütfen eklentinin kurulum sayfasını açık tutun. Kısa bir süreliğine WordPress sayfasına geçmeniz işlemi aslında daha da hızlandıracaktır!",
     "TITLE_ADDED_DOMAIN_ACCOUNT": "Hesabınıza Alan Adı Eklendi.",
     "DESC_ADDED_DOMAIN_ACCOUNT": "<b>[domain]</b> alan adını hesabınıza ekledik.",
     "TITLE_MIGRATED_WP_DOMAIN_ACCOUNT": "Mevcut WordPress Entegrasyonu Taşındı.",
@@ -39,5 +39,9 @@
     "BUTTON_ADD_MODERATORS": "Moderatör Ekle",
     "BUTTON_ADD_ADMINS": "Yönetici Ekle",
     "HEADING_SETUP_COMPLETED": "Kurulum Tamamlandı.",
-    "SUBHEADING_SETUP_LOG": "Kurulum Kaydı"
+    "SUBHEADING_SETUP_LOG": "Kurulum Kaydı",
+    "TITLE_SITE_MISMATCH_REFUSED": "Sitenizin Bir Kopyası Engellendi",
+    "DESC_SITE_MISMATCH_REFUSED": "<b>[refusedSite]</b> adresindeki bir site, <b>[registeredSite]</b> sitesine ait olan bu entegrasyonu kullandı, bu nedenle onunla senkronizasyon yapmadık. Bu genellikle bir test (staging) kopyasıdır. Siteniz bu adrese taşındıysa, o sitenin WordPress yönetim panelinde FastComments'ı açın ve \"Site taşındı\" seçeneğini seçin.",
+    "TITLE_TOKEN_DOMAIN_UPDATED": "Site Adresi Değişti",
+    "DESC_TOKEN_DOMAIN_UPDATED": "Entegrasyon <b>[from]</b> adresinden <b>[to]</b> adresine taşındı."
 }

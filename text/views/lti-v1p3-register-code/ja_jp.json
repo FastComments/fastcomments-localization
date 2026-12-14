@@ -1,0 +1,11 @@
+{
+    "CODE_LABEL": "登録コード",
+    "SUBMIT": "接続する",
+    "HEADING": "FastCommentsをLMSに接続する",
+    "DASHBOARD_LINK": "LTI 1.3 設定ページを新しいタブで開く",
+    "PAGE_TITLE": "FastComments - アカウントを接続する",
+    "INSTRUCTION": "インストールを完了するには、FastCommentsアカウントで取得した登録コードを貼り付けてください。登録コードを取得するには、FastCommentsにログインし、LTI 1.3設定ページを開いて登録URLを生成してください。URL全体を貼り付けることも、末尾のコードだけを貼り付けることもできます。コードは30分後に期限切れとなり、1回のみ有効です。",
+    "ERROR_INVALID_CODE": "そのコードは見つからないか、有効期限が切れているか、既に使用されています。新しい登録URLを生成して、もう一度お試しください。",
+    "CONNECTING_TO": "FastCommentsの接続先: [host]",
+    "ERROR_PLATFORM_NOT_ALLOWED": "このインストールリンクは、Instructure社のCanvasでのみ動作します。FastCommentsを他のLMSにインストールするには、FastCommentsアカウントのLTI 1.3設定ページで登録URLを生成し、それをLMSに貼り付けてください。"
+}

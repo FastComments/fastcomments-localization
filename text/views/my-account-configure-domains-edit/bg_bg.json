@@ -14,6 +14,6 @@
     "LABEL_MIGRATE_SITES": "Сайтове (<%= migrationCounts.sites %>)",
     "LABEL_MIGRATE_API_KEYS": "API ключове (<%= migrationCounts.apiKeys %>)",
     "LABEL_MIGRATE_EMAIL_TEMPLATES": "Шаблони за имейли (<%= migrationCounts.emailTemplates %>)",
-    "LABEL_MIGRATE_WIDGET_CONFIG": "Конфигурации на джаджи (<%= migrationCounts.widgetConfig %>)",
+    "LABEL_MIGRATE_WIDGET_CONFIG": "Конфигурации на уиджети (<%= migrationCounts.widgetConfig %>)",
     "LABEL_MIGRATE_WEBHOOKS": "Уеб кукички (<%= migrationCounts.webhooks %>)"
 }

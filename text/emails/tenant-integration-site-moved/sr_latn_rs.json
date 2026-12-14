@@ -1,0 +1,12 @@
+{
+    "INTRO": "Zdravo <%= user.username %>",
+    "SUBJECT": "Vaš WordPress sajt je premešten, a njegov novi domen je dodat na vaš FastComments nalog",
+    "FLEX_BILLING_NOTE": "<b>Napomena:</b> Pošto vaš nalog koristi fleksibilno određivanje cena, dodati domeni naplaćuju se, pri čemu je prvi besplatan. Proverite iznos za sve buduće fakture <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">ovde</a>.",
+    "SITE_MOVED_FROM_TO": "Sajt je premešten sa <b><%= movedFrom %></b> na <b><%= movedTo %></b>.",
+    "BUTTON_TEXT_REMOVE_DOMAIN": "Uklonite novi domen.",
+    "OLD_SITE_NOTE": "Sajt na staroj adresi više ne sinhronizuje komentare ni korisnike sa vašim nalogom. Njegov domen je i dalje na vašem nalogu i možete ga ukloniti u odeljku Domeni ako ga više ne koristite.",
+    "BILLING_NOTE": "<b>Napomena:</b> Pošto vaš nalog ne koristi fleksibilne cene, možete imati samo ograničen broj domena na svom nalogu. Proverite korišćenje vašeg plana <a href=\"<%= FC_DOMAIN %>/auth/my-account/analytics/billing\">ovde</a>.",
+    "NOT_YOU_PARAGRAPH": "Ako vaš sajt nije premešten, to je najverovatnije urađeno na njegovoj testnoj ili razvojnoj kopiji. Uklonite novi domen ispod, a zatim otvorite FastComments u WordPress administraciji vašeg pravog sajta i izaberite „Sajt je premešten“ da biste vratili vezu.",
+    "OUTRO": "Ako je vaš sajt zaista premešten, nije potrebna dalja radnja. Hvala što koristite FastComments!",
+    "SITE_MOVED_PARAGRAPH": "Administrator vašeg WordPress sajta je izabrao „Sajt je premešten“ u FastComments dodatku, tako da veza sada pripada novoj adresi sajta i dodali smo njegov domen na vaš nalog. Ovo je automatizovana e-pošta."
+}

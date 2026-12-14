@@ -17,5 +17,15 @@
     "BUTTON_BACK": "Retour",
     "BUTTON_RESEND_SMS": "Renvoyer le code SMS",
     "LINK_USE_BACKUP_CODE": "Utilisez plutôt un code de secours",
-    "LINK_BACK_TO_LOGIN": "← Retour à la page de connexion"
+    "LINK_BACK_TO_LOGIN": "← Retour à la page de connexion",
+    "ERROR_CODE_REQUIRED": "Veuillez saisir un code de vérification.",
+    "ERROR_INVALID_CODE": "Code invalide.",
+    "ERROR_VERIFICATION_FAILED": "La vérification a échoué. Veuillez réessayer.",
+    "ERROR_INVALID_METHOD": "La méthode de vérification sélectionnée n'est pas valide.",
+    "ERROR_SELECT_METHOD_FAILED": "Impossible de sélectionner la méthode. Veuillez réessayer.",
+    "ERROR_SMS_SEND_FAILED": "Impossible d'envoyer le code SMS. Veuillez réessayer.",
+    "ERROR_SMS_SEND_FAILED_TRY_OTHER_METHOD": "Impossible d'envoyer le code SMS. Veuillez essayer une autre méthode.",
+    "ERROR_NO_SMS_METHOD": "Aucune méthode SMS sélectionnée.",
+    "ERROR_METHOD_NOT_SMS": "La méthode sélectionnée n'est pas le SMS.",
+    "SUCCESS_SMS_SENT": "Un nouveau code SMS a été envoyé."
 }

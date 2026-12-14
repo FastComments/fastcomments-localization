@@ -41,5 +41,9 @@
     "BUTTON_ADD_MODERATORS": "Aggiungi moderatori",
     "BUTTON_ADD_ADMINS": "Aggiungi amministratori",
     "HEADING_SETUP_COMPLETED": "Configurazione completata.",
-    "SUBHEADING_SETUP_LOG": "Registro di configurazione"
+    "SUBHEADING_SETUP_LOG": "Registro di configurazione",
+    "TITLE_SITE_MISMATCH_REFUSED": "Copia del tuo sito bloccata",
+    "TITLE_TOKEN_DOMAIN_UPDATED": "Indirizzo del sito modificato",
+    "DESC_SITE_MISMATCH_REFUSED": "Un sito all'indirizzo <b>[refusedSite]</b> ha utilizzato questa integrazione, che appartiene a <b>[registeredSite]</b>, quindi non lo abbiamo sincronizzato. Di solito si tratta di una copia di staging. Se il tuo sito è stato spostato a quell'indirizzo, apri FastComments nell'area di amministrazione di WordPress di quel sito e seleziona \"Il sito è stato spostato\".",
+    "DESC_TOKEN_DOMAIN_UPDATED": "L'integrazione è passata da <b>[from]</b> a <b>[to]</b>."
 }

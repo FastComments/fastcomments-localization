@@ -97,5 +97,6 @@
     "STEP2_REDIRECT_URI_HEADING": "启动 URL（重定向 URI）",
     "STEP2_LMS_STEP_7": "复制“Details”列中的数字，即为您的客户端 ID。",
     "TABLE_HEADER_CLIENT_ID": "客户端 ID",
-    "TABLE_HEADER_DEPLOYMENT_ID": "部署 ID"
+    "TABLE_HEADER_DEPLOYMENT_ID": "部署 ID",
+    "VALIDATION_CLIENT_ID_IN_USE": "此客户端 ID 已关联到另一个 FastComments 帐户。请检查您是否复制了为此帐户创建的开发者密钥的客户端 ID。"
 }

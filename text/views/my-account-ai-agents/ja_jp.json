@@ -15,7 +15,7 @@
     "UPGRADE_BUTTON": "アップグレードして有効にする",
     "CREATE_NEW_BUTTON": "新しいエージェントを作成する",
     "CREATED_FROM_TEMPLATE_BANNER": "{templateName}テンプレートから作成されました。以下の設定を確認し、準備ができたらステータスを「有効」に変更してください。",
-    "INTRO_TEXT": "AIエージェントは、コミュニティ内のイベントを監視し、対応します。初期設定で各エージェントに個性を持たせ、トリガーとなるイベントを選択すれば、コメントの投稿、投票、モデレーション、バッジの授与など、利用可能なツールを使ってあなたに代わって行動します。FastCommentsは、あなたのデータで学習しないAIプロバイダーを利用しています。",
+    "INTRO_TEXT": "AIエージェントは、コミュニティ内のイベントを監視し、対応します。初期設定で各エージェントに個性を持たせ、トリガーとなるイベントを選択すれば、コメントの投稿、投票、モデレーション、バッジの授与など、利用可能なツールを使ってあなたに代わって行動します。FastCommentsは、あなたのデータをAIモデルの学習に使用しないAIプロバイダーを利用しています。",
     "UPSELL_EYEBROW": "AIエージェント",
     "UPSELL_HEADING": "眠らないモデレーターたち。",
     "UPSELL_SECONDARY_CTA": "含まれる内容を確認する",
@@ -38,7 +38,7 @@
     "UPSELL_REASSURE_CANCEL": "エージェントを即座に一時停止または削除できます。承認制により、あらゆる機密性の高い操作を制限できます。",
     "UPSELL_REASSURE_BUDGETS": "エージェントごとの日次および月次の予算上限を設定。厳格な制限があり、請求書に予期せぬ追加料金が発生することはありません。",
     "UPSELL_CAP_AWARD_DESC": "投稿者が他の読者を助けたり、スレッドを盛り上げたりしたときにバッジを配布する。",
-    "UPSELL_PLAN_FOOTER": "FlexプランとProプランでご利用いただけます。",
+    "UPSELL_PLAN_FOOTER": "Flexプラン、Plusプラン、Businessプラン、Proプランでご利用いただけます。",
     "NO_AGENTS_HEADLINE": "最初のエージェントを作成する",
     "NO_AGENTS_BROWSE_TEMPLATES": "テンプレートを閲覧する",
     "TAB_AGENTS": "エージェント",
@@ -79,8 +79,6 @@
     "MODEL_HEADING": "モデル",
     "BUDGET_HEADING": "予算",
     "DAILY_BUDGET_LABEL": "日々の予算",
-    "MODEL_HINT": "このエージェントが使用すべきモデルを選択してください。",
-    "MODEL_OPTION_GPT_OSS": "GPT-OSS 120B Turbo (DeepInfra) - より高速",
     "STATUS_OPTION_ENABLED_HINT": "エージェントはコメントやユーザーに対して実際に行動を起こします。",
     "MODEL_LABEL": "LLMモデル",
     "BUDGET_HINT": "このエージェントが派遣を停止するまでに使用できる上限額です。アカウントの通貨で表示されます。",
@@ -433,7 +431,6 @@
     "ACTION_SHOW_RELATED_COMMENT": "関連コメントを表示",
     "TOOL_GET_PINNED_COMMENTS": "現在のページでピン留めされているコメントを一覧表示する",
     "TOOL_GET_LOCKED_COMMENTS": "現在のページにあるロックされたコメントの一覧を表示する",
-    "MODEL_OPTION_GLM_5_2": "GLM 5.2 (DeepInfra) - よりスマートに、しかし少し遅く",
     "RUN_TABLE_USER": "ユーザー",
     "RUN_TABLE_TRIGGER": "トリガー",
     "TRIGGER_REPLAY": "テスト実行で過去のコメントを再生しました",
@@ -445,5 +442,7 @@
     "RUN_TABLE_COMMENT_DELETED": "コメント削除済み",
     "RUN_TABLE_UNKNOWN_USER": "不明なユーザー",
     "RUN_TABLE_AVATAR_ALT": "コメント投稿者のアバター",
-    "HUMAN_MODERATION_NOTE": "キューに人手が必要ですか？FastCommentsは、<a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">人間によるモデレーションサービス</a>も提供しています。当社のモデレーターは、お客様のガイドラインに基づき、お客様のAIエージェントと連携して業務を行います。"
+    "HUMAN_MODERATION_NOTE": "キューに人手が必要ですか？FastCommentsは、<a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">人間によるモデレーションサービス</a>も提供しています。当社のモデレーターは、お客様のガイドラインに基づき、お客様のAIエージェントと連携して業務を行います。",
+    "MODEL_OPTION_GLM_LATEST": "z.ai GLM（最新版）",
+    "MODEL_OPTION_DEEPSEEK_LATEST": "DeepSeek（最新版）"
 }

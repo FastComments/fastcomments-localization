@@ -39,5 +39,9 @@
     "BUTTON_ADD_MODERATORS": "모더레이터 추가",
     "BUTTON_ADD_ADMINS": "관리자 추가",
     "HEADING_SETUP_COMPLETED": "설정 완료.",
-    "SUBHEADING_SETUP_LOG": "설정 로그"
+    "SUBHEADING_SETUP_LOG": "설정 로그",
+    "TITLE_SITE_MISMATCH_REFUSED": "사이트 복제본 차단됨",
+    "TITLE_TOKEN_DOMAIN_UPDATED": "사이트 주소 변경됨",
+    "DESC_SITE_MISMATCH_REFUSED": "<b>[refusedSite]</b>의 사이트가 <b>[registeredSite]</b>에 속한 이 통합을 사용했으므로 해당 사이트와 동기화하지 않았습니다. 이는 보통 스테이징 복제본입니다. 사이트가 해당 주소로 이전되었다면 그 사이트의 WordPress 관리자 페이지에서 FastComments를 열고 \"사이트 이전됨\"을 선택하세요.",
+    "DESC_TOKEN_DOMAIN_UPDATED": "통합이 <b>[from]</b>에서 <b>[to]</b>(으)로 이전되었습니다."
 }

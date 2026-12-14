@@ -17,5 +17,15 @@
     "BUTTON_BACK": "Πίσω",
     "BUTTON_RESEND_SMS": "Επανάληψη αποστολής κωδικού SMS",
     "LINK_USE_BACKUP_CODE": "Χρησιμοποιήστε έναν εφεδρικό κωδικό αντ' αυτού",
-    "LINK_BACK_TO_LOGIN": "← Πίσω στη σύνδεση"
+    "LINK_BACK_TO_LOGIN": "← Πίσω στη σύνδεση",
+    "ERROR_CODE_REQUIRED": "Εισαγάγετε τον κωδικό επαλήθευσης.",
+    "ERROR_INVALID_CODE": "Μη έγκυρος κωδικός.",
+    "ERROR_VERIFICATION_FAILED": "Η επαλήθευση απέτυχε. Δοκιμάστε ξανά.",
+    "ERROR_INVALID_METHOD": "Επιλέχθηκε μη έγκυρη μέθοδος επαλήθευσης.",
+    "ERROR_SELECT_METHOD_FAILED": "Η επιλογή μεθόδου απέτυχε. Δοκιμάστε ξανά.",
+    "ERROR_SMS_SEND_FAILED": "Η αποστολή του κωδικού SMS απέτυχε. Δοκιμάστε ξανά.",
+    "ERROR_SMS_SEND_FAILED_TRY_OTHER_METHOD": "Η αποστολή του κωδικού SMS απέτυχε. Δοκιμάστε άλλη μέθοδο.",
+    "ERROR_NO_SMS_METHOD": "Δεν έχει επιλεγεί μέθοδος SMS.",
+    "ERROR_METHOD_NOT_SMS": "Η επιλεγμένη μέθοδος δεν είναι SMS.",
+    "SUCCESS_SMS_SENT": "Ο νέος κωδικός SMS στάλθηκε επιτυχώς."
 }

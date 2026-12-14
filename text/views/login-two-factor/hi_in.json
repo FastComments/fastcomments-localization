@@ -17,5 +17,15 @@
     "LINK_BACK_TO_LOGIN": "← लॉग इन पर वापस जाएँ",
     "BUTTON_RESEND_SMS": "SMS कोड दोबारा भेजें",
     "BUTTON_USE_BACKUP_CODE": "बैकअप कोड इस्तेमाल करें",
-    "LINK_USE_BACKUP_CODE": "इसके बजाय बैकअप कोड इस्तेमाल करें"
+    "LINK_USE_BACKUP_CODE": "इसके बजाय बैकअप कोड इस्तेमाल करें",
+    "ERROR_CODE_REQUIRED": "कृपया सत्यापन कोड डालें।",
+    "ERROR_INVALID_CODE": "अमान्य कोड।",
+    "ERROR_VERIFICATION_FAILED": "सत्यापन विफल रहा। कृपया फिर से कोशिश करें।",
+    "ERROR_INVALID_METHOD": "चुना गया सत्यापन का तरीका अमान्य है।",
+    "ERROR_SELECT_METHOD_FAILED": "तरीका नहीं चुना जा सका। कृपया फिर से कोशिश करें।",
+    "ERROR_SMS_SEND_FAILED": "SMS कोड नहीं भेजा जा सका। कृपया फिर से कोशिश करें।",
+    "ERROR_SMS_SEND_FAILED_TRY_OTHER_METHOD": "SMS कोड नहीं भेजा जा सका। कृपया कोई दूसरा तरीका आज़माएँ।",
+    "ERROR_NO_SMS_METHOD": "SMS का तरीका नहीं चुना गया है।",
+    "ERROR_METHOD_NOT_SMS": "चुना गया तरीका SMS नहीं है।",
+    "SUCCESS_SMS_SENT": "नया SMS कोड भेज दिया गया है।"
 }

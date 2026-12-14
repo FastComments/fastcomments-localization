@@ -16,5 +16,9 @@
     "ERROR_EMAIL_REQUIRED": "Morate da navedete e-mail!",
     "ERROR_EMAIL_TOO_LONG": "Vaša e-pošta mora biti manja od 1k znakova!",
     "ERROR_INVALID_EMAIL": "To nije važeća e-pošta!",
-    "ERROR_USERNAME_TAKEN": "To korisničko ime je već preuzeto drugom e-poštom. Probajte drugo korisničko ime."
+    "ERROR_USERNAME_TAKEN": "To korisničko ime je već preuzeto drugom e-poštom. Probajte drugo korisničko ime.",
+    "ERROR_2FA_SESSION_EXPIRED": "Sesija dvofaktorske autentifikacije je istekla. Prijavite se ponovo.",
+    "ERROR_2FA_NO_METHODS": "Nema dostupnih metoda verifikacije. Kontaktirajte podršku.",
+    "ERROR_2FA_TOO_MANY_ATTEMPTS": "Previše neuspešnih pokušaja. Prijavite se ponovo.",
+    "ERROR_2FA_LOAD_FAILED": "Učitavanje dvofaktorske verifikacije nije uspelo. Pokušajte ponovo."
 }

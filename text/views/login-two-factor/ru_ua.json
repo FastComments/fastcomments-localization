@@ -18,5 +18,15 @@
     "BUTTON_BACK": "Назад",
     "BUTTON_RESEND_SMS": "Повторная отправка SMS-кода",
     "LINK_USE_BACKUP_CODE": "Вместо этого используйте резервный код.",
-    "LINK_BACK_TO_LOGIN": "← Назад к входу"
+    "LINK_BACK_TO_LOGIN": "← Назад к входу",
+    "ERROR_CODE_REQUIRED": "Введите проверочный код.",
+    "ERROR_INVALID_CODE": "Неверный код.",
+    "ERROR_VERIFICATION_FAILED": "Не удалось выполнить проверку. Попробуйте еще раз.",
+    "ERROR_INVALID_METHOD": "Выбран недопустимый способ двухфакторной аутентификации.",
+    "ERROR_SELECT_METHOD_FAILED": "Не удалось выбрать способ проверки. Попробуйте еще раз.",
+    "ERROR_SMS_SEND_FAILED": "Не удалось отправить SMS-код. Попробуйте еще раз.",
+    "ERROR_SMS_SEND_FAILED_TRY_OTHER_METHOD": "Не удалось отправить SMS-код. Выберите другой способ проверки.",
+    "ERROR_NO_SMS_METHOD": "Способ проверки по SMS не выбран.",
+    "ERROR_METHOD_NOT_SMS": "Выбранный способ проверки не использует SMS.",
+    "SUCCESS_SMS_SENT": "Новый SMS-код успешно отправлен."
 }
