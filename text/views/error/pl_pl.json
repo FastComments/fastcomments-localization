@@ -9,5 +9,6 @@
     "COOKIE_ERROR": "Wystąpił problem z przetwarzaniem tokenu CSRF dla Twojego żądania. Wróć, odśwież stronę i spróbuj jeszcze raz.",
     "OAUTH_STATE_ERROR": "Twoja sesja logowania wygasła lub była nieprawidłowa. Wróć i spróbuj jeszcze raz.",
     "OAUTH_FAILED_ERROR": "Nie udało się dokończyć logowania u Twojego dostawcy. Spróbuj jeszcze raz.",
-    "OAUTH_NO_VERIFIED_EMAIL_ERROR": "Twoje konto u tego dostawcy nie ma zweryfikowanego adresu e-mail, a jest on nam potrzebny do zalogowania Cię. Zweryfikuj swój adres e-mail u dostawcy albo zarejestruj się za pomocą adresu e-mail."
+    "OAUTH_NO_VERIFIED_EMAIL_ERROR": "Twoje konto u tego dostawcy nie ma zweryfikowanego adresu e-mail, a jest on nam potrzebny do zalogowania Cię. Zweryfikuj swój adres e-mail u dostawcy albo zarejestruj się za pomocą adresu e-mail.",
+    "OAUTH_FACEBOOK_ALREADY_LINKED": "To konto Facebook jest już połączone z innym kontem FastComments."
 }

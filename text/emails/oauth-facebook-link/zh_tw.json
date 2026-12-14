@@ -1,0 +1,9 @@
+{
+    "FROM_NAME": "FastComments 安全性",
+    "SUBJECT": "要將 Facebook 連結到您的 FastComments 帳戶嗎？",
+    "BANNER_TEXT": "確認 Facebook 登入",
+    "INTRO": "你好 <%= displayName %>，",
+    "INFO": "有人嘗試使用 Facebook 帳戶 <b><%= facebookName %></b> 登入您的 FastComments 帳戶。",
+    "LINK_INFO": "如果是您本人，請<a href=\"<%= linkUrl %>\">點擊此處進行連結</a>。此操作也會讓您登入，之後即可直接使用該 Facebook 帳戶登入。",
+    "IGNORE_INFO": "如果不是您本人，請忽略此郵件。除非使用此連結，否則不會有任何變更。"
+}

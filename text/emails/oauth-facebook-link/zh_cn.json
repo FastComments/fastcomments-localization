@@ -1,0 +1,9 @@
+{
+    "FROM_NAME": "FastComments 安全性",
+    "SUBJECT": "要将 Facebook 关联到您的 FastComments 账户吗？",
+    "BANNER_TEXT": "确认 Facebook 登录",
+    "INTRO": "你好 <%= displayName %>，",
+    "INFO": "有人尝试使用 Facebook 账户 <b><%= facebookName %></b> 登录您的 FastComments 账户。",
+    "LINK_INFO": "如果是您本人，请<a href=\"<%= linkUrl %>\">点击此处进行关联</a>。此操作也会让您登录，之后即可直接使用该 Facebook 账户登录。",
+    "IGNORE_INFO": "如果不是您本人，请忽略此邮件。除非使用此链接，否则不会有任何更改。"
+}

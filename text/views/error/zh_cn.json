@@ -9,5 +9,6 @@
     "COOKIE_ERROR": "处理您的请求的 CSRF 令牌时出现问题。请返回并重新加载页面，然后重试。",
     "OAUTH_STATE_ERROR": "您的登录会话已过期或无效。请返回并重试。",
     "OAUTH_FAILED_ERROR": "我们无法通过您的提供商完成登录。请重试。",
-    "OAUTH_NO_VERIFIED_EMAIL_ERROR": "您在该提供商的账户没有已验证的电子邮件地址，而登录需要该地址。请先在提供商处验证您的电子邮件，或改用电子邮件地址注册。"
+    "OAUTH_NO_VERIFIED_EMAIL_ERROR": "您在该提供商的账户没有已验证的电子邮件地址，而登录需要该地址。请先在提供商处验证您的电子邮件，或改用电子邮件地址注册。",
+    "OAUTH_FACEBOOK_ALREADY_LINKED": "该 Facebook 账户已关联到另一个 FastComments 账户。"
 }

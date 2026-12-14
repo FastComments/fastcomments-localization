@@ -9,5 +9,6 @@
     "COOKIE_ERROR": "İsteğiniz için CSRF belirtecinin işlenmesinde bir sorun oluştu. Lütfen geri dönün, sayfayı yeniden yükleyin ve tekrar deneyin.",
     "OAUTH_STATE_ERROR": "Oturum açma oturumunuzun süresi doldu veya geçersizdi. Lütfen geri dönün ve tekrar deneyin.",
     "OAUTH_FAILED_ERROR": "Sağlayıcınızla oturum açma işlemini tamamlayamadık. Lütfen tekrar deneyin.",
-    "OAUTH_NO_VERIFIED_EMAIL_ERROR": "Bu sağlayıcıdaki hesabınızın doğrulanmış bir e-posta adresi yok; oturum açmanız için buna ihtiyacımız var. Lütfen e-posta adresinizi sağlayıcı üzerinden doğrulayın veya bunun yerine e-posta adresinizle kayıt olun."
+    "OAUTH_NO_VERIFIED_EMAIL_ERROR": "Bu sağlayıcıdaki hesabınızın doğrulanmış bir e-posta adresi yok; oturum açmanız için buna ihtiyacımız var. Lütfen e-posta adresinizi sağlayıcı üzerinden doğrulayın veya bunun yerine e-posta adresinizle kayıt olun.",
+    "OAUTH_FACEBOOK_ALREADY_LINKED": "Bu Facebook hesabı zaten farklı bir FastComments hesabına bağlı."
 }

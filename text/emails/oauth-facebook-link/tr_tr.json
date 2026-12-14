@@ -1,0 +1,9 @@
+{
+    "FROM_NAME": "FastComments Güvenliği",
+    "SUBJECT": "Facebook, FastComments hesabınıza bağlansın mı?",
+    "BANNER_TEXT": "Facebook ile Girişi Onaylayın",
+    "INTRO": "Merhaba <%= displayName %>,",
+    "INFO": "Birisi <b><%= facebookName %></b> Facebook hesabıyla FastComments hesabınıza giriş yapmayı denedi.",
+    "LINK_INFO": "Bu işlemi siz yaptıysanız, <a href=\"<%= linkUrl %>\">bağlamak için buraya tıklayın</a>. Bu işlem aynı zamanda giriş yapmanızı sağlar ve sonrasında Facebook hesabıyla doğrudan giriş yapabilirsiniz.",
+    "IGNORE_INFO": "Bu işlemi siz yapmadıysanız, bu e-postayı dikkate almayın. Bu bağlantı kullanılmadığı sürece hiçbir şey değişmez."
+}

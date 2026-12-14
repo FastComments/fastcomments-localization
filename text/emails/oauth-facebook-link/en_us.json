@@ -1,0 +1,9 @@
+{
+    "FROM_NAME": "FastComments Security",
+    "SUBJECT": "Connect Facebook to your FastComments account?",
+    "BANNER_TEXT": "Confirm Facebook Sign-In",
+    "INTRO": "Hello <%= displayName %>,",
+    "INFO": "Someone tried to sign in to your FastComments account with the Facebook account <b><%= facebookName %></b>.",
+    "LINK_INFO": "If this was you, <a href=\"<%= linkUrl %>\">click here to connect it</a>. This also signs you in, and after that the Facebook account signs you in directly.",
+    "IGNORE_INFO": "If this wasn't you, ignore this email. Nothing changes unless this link is used."
+}

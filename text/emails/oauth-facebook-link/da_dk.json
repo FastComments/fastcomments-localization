@@ -1,0 +1,9 @@
+{
+    "FROM_NAME": "FastComments Sikkerhed",
+    "SUBJECT": "Vil du forbinde Facebook til din FastComments-konto?",
+    "BANNER_TEXT": "Bekræft login med Facebook",
+    "INTRO": "Hej <%= displayName %>,",
+    "INFO": "Nogen forsøgte at logge ind på din FastComments-konto med Facebook-kontoen <b><%= facebookName %></b>.",
+    "LINK_INFO": "Hvis det var dig, så <a href=\"<%= linkUrl %>\">klik her for at forbinde den</a>. Du bliver samtidig logget ind, og derefter kan du logge direkte ind med Facebook-kontoen.",
+    "IGNORE_INFO": "Hvis det ikke var dig, kan du ignorere denne e-mail. Der ændres ikke noget, medmindre dette link bliver brugt."
+}

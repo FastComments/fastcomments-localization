@@ -1,0 +1,9 @@
+{
+    "FROM_NAME": "FastComments Beveiliging",
+    "SUBJECT": "Facebook koppelen aan uw FastComments-account?",
+    "BANNER_TEXT": "Aanmelden met Facebook bevestigen",
+    "INTRO": "Hallo <%= displayName %>,",
+    "INFO": "Iemand heeft geprobeerd zich aan te melden bij uw FastComments-account met het Facebook-account <b><%= facebookName %></b>.",
+    "LINK_INFO": "Als u dit was, <a href=\"<%= linkUrl %>\">klik dan hier om het te koppelen</a>. Hiermee wordt u ook aangemeld, en daarna kunt u zich rechtstreeks met het Facebook-account aanmelden.",
+    "IGNORE_INFO": "Als u dit niet was, kunt u deze e-mail negeren. Er verandert niets zolang deze link niet wordt gebruikt."
+}

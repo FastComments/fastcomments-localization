@@ -9,5 +9,6 @@
     "COOKIE_ERROR": "요청에 대한 CSRF 토큰 처리 중 문제가 발생했습니다. 뒤로 돌아가서 페이지를 새로고침한 후 다시 시도해 주세요.",
     "OAUTH_STATE_ERROR": "로그인 세션이 만료되었거나 유효하지 않습니다. 뒤로 돌아가서 다시 시도해 주세요.",
     "OAUTH_FAILED_ERROR": "해당 제공업체를 통한 로그인을 완료할 수 없습니다. 다시 시도해 주세요.",
-    "OAUTH_NO_VERIFIED_EMAIL_ERROR": "해당 제공업체 계정에 로그인에 필요한 인증된 이메일 주소가 없습니다. 제공업체에서 이메일을 인증하시거나, 대신 이메일 주소로 가입해 주세요."
+    "OAUTH_NO_VERIFIED_EMAIL_ERROR": "해당 제공업체 계정에 로그인에 필요한 인증된 이메일 주소가 없습니다. 제공업체에서 이메일을 인증하시거나, 대신 이메일 주소로 가입해 주세요.",
+    "OAUTH_FACEBOOK_ALREADY_LINKED": "해당 Facebook 계정은 이미 다른 FastComments 계정에 연결되어 있습니다."
 }

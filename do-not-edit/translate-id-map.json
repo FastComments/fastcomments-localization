@@ -114,7 +114,7 @@
         "create-conversation-success": 10,
         "dashboard_common": 127,
         "demo": 47,
-        "error": 11,
+        "error": 12,
         "global-distribution": 49,
         "homepage-email-opt-out": 5,
         "index": 459,
@@ -123,7 +123,7 @@
         "login-forgot-username": 12,
         "login-request-failure": 19,
         "login-request-region-confirm": 9,
-        "login-request-success": 7,
+        "login-request-success": 8,
         "login-success": 9,
         "login-two-factor": 22,
         "maintenance-page": 4,
@@ -447,7 +447,8 @@
         "auth-my-account-integration-site-conflict": 23,
         "my-account-billing-credits": 39,
         "subscription-cadence-check": 10,
-        "subscription-frequency": 14
+        "subscription-frequency": 14,
+        "oauth-facebook-link": 7
     },
     "commenter-comment-notification": {
         "t1": "INTRO",
@@ -973,12 +974,7 @@
         "t601": "NEW_COMMENTS_CLICK_SHOW_M",
         "t602": "REPLIES_COUNT_O",
         "t603": "USERS_ONLINE_O",
-        "t604": "USERS_ONLINE_M",
-        "t650": "FASTCOMMENTS_LOGIN",
-        "t651": "SOCIAL_LOGIN_GOOGLE",
-        "t652": "SOCIAL_LOGIN_GITHUB",
-        "t653": "SOCIAL_LOGIN_FACEBOOK",
-        "t654": "SOCIAL_LOGIN_X"
+        "t604": "USERS_ONLINE_M"
     },
     "recent-comments": {
         "t1": "AVATAR",
@@ -3137,7 +3133,8 @@
         "t8": "COOKIE_ERROR",
         "t9": "OAUTH_STATE_ERROR",
         "t10": "OAUTH_FAILED_ERROR",
-        "t11": "OAUTH_NO_VERIFIED_EMAIL_ERROR"
+        "t11": "OAUTH_NO_VERIFIED_EMAIL_ERROR",
+        "t12": "OAUTH_FACEBOOK_ALREADY_LINKED"
     },
     "global-distribution": {
         "t1": "PAGE_TITLE",
@@ -3722,7 +3719,8 @@
         "t4": "HERO_DESCRIPTION_DEFAULT",
         "t5": "HERO_DESCRIPTION_MODERATOR",
         "t6": "MODERATOR_INFO",
-        "t7": "THANK_YOU_MESSAGE"
+        "t7": "THANK_YOU_MESSAGE",
+        "t8": "HERO_DESCRIPTION_FACEBOOK_LINK"
     },
     "login-success": {
         "t1": "PAGE_TITLE",
@@ -13682,5 +13680,21 @@
         "t12": "NO_SUBSCRIPTIONS",
         "t13": "SAVE_CHANGES",
         "t14": "ERROR_LINK_EXPIRED"
+    },
+    "comment-ui-social-login": {
+        "t650": "FASTCOMMENTS_LOGIN",
+        "t651": "SOCIAL_LOGIN_GOOGLE",
+        "t652": "SOCIAL_LOGIN_GITHUB",
+        "t653": "SOCIAL_LOGIN_FACEBOOK",
+        "t654": "SOCIAL_LOGIN_X"
+    },
+    "oauth-facebook-link": {
+        "t1": "FROM_NAME",
+        "t2": "SUBJECT",
+        "t3": "BANNER_TEXT",
+        "t4": "INTRO",
+        "t5": "INFO",
+        "t6": "LINK_INFO",
+        "t7": "IGNORE_INFO"
     }
 }

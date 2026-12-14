@@ -1,0 +1,9 @@
+{
+    "FROM_NAME": "אבטחת FastComments",
+    "SUBJECT": "לקשר את Facebook לחשבון FastComments שלך?",
+    "BANNER_TEXT": "אישור התחברות באמצעות Facebook",
+    "INTRO": "שלום <%= displayName %>,",
+    "INFO": "מישהו ניסה להתחבר לחשבון FastComments שלך באמצעות חשבון ה-Facebook <b><%= facebookName %></b>.",
+    "LINK_INFO": "אם זה היית אתה, <a href=\"<%= linkUrl %>\">לחץ כאן כדי לקשר אותו</a>. פעולה זו גם תחבר אותך, ולאחר מכן תוכל להתחבר ישירות באמצעות חשבון ה-Facebook.",
+    "IGNORE_INFO": "אם זה לא היית אתה, התעלם מהאימייל הזה. שום דבר לא ישתנה אלא אם ייעשה שימוש בקישור הזה."
+}

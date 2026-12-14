@@ -1,0 +1,9 @@
+{
+    "FROM_NAME": "FastComments bezbednost",
+    "SUBJECT": "Povezati Facebook sa vašim FastComments nalogom?",
+    "BANNER_TEXT": "Potvrdite prijavu preko Facebook-a",
+    "INTRO": "Pozdrav <%= displayName %>,",
+    "INFO": "Neko je pokušao da se prijavi na vaš FastComments nalog pomoću Facebook naloga <b><%= facebookName %></b>.",
+    "LINK_INFO": "Ako ste to bili vi, <a href=\"<%= linkUrl %>\">kliknite ovde da ga povežete</a>. Time ćete se ujedno i prijaviti, a nakon toga ćete se preko Facebook naloga prijavljivati direktno.",
+    "IGNORE_INFO": "Ako to niste bili vi, zanemarite ovaj e-mail. Ništa se neće promeniti ako se ovaj link ne iskoristi."
+}

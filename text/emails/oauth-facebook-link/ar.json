@@ -1,0 +1,9 @@
+{
+    "FROM_NAME": "أمان FastComments",
+    "SUBJECT": "هل تريد ربط Facebook بحسابك في FastComments؟",
+    "BANNER_TEXT": "تأكيد تسجيل الدخول عبر Facebook",
+    "INTRO": "مرحبًا <%= displayName %>،",
+    "INFO": "حاول شخص ما تسجيل الدخول إلى حسابك في FastComments باستخدام حساب Facebook <b><%= facebookName %></b>.",
+    "LINK_INFO": "إذا كنت أنت من قام بذلك، <a href=\"<%= linkUrl %>\">فانقر هنا لربطه</a>. سيؤدي ذلك أيضًا إلى تسجيل دخولك، وبعدها يمكنك تسجيل الدخول مباشرةً باستخدام حساب Facebook.",
+    "IGNORE_INFO": "إذا لم تكن أنت من قام بذلك، فتجاهل هذه الرسالة. لن يتغير شيء ما لم يُستخدم هذا الرابط."
+}
