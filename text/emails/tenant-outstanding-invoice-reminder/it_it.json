@@ -3,5 +3,5 @@
     "SUBJECT": "Hai una fattura FastComments in sospeso",
     "FROM_NAME": "Robot FastComments",
     "DETAILS_LINE_ONE": "Questa è un'email automatica. Alcune delle tue fatture precedenti non sono state addebitate e non possono più essere riscosse nella loro forma originale, pertanto le abbiamo accorpate in un'unica nuova fattura per <%= amount %>.",
-    "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">Qui puoi visualizzare e pagare la fattura</a>, oppure <a href=\"<%= billingPageURL %>\">puoi aggiornare i tuoi dati di fatturazione qui</a> e l&#39;addebito verrà effettuato immediatamente."
+    "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">Qui puoi visualizzare e pagare la fattura</a>, oppure <a href=\"<%= billingPageURL %>\">puoi aggiornare i tuoi dati di fatturazione qui</a> e l'addebito verrà effettuato immediatamente."
 }

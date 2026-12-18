@@ -3,6 +3,6 @@
     "HEADING": "Ophæv udelukkelse af en bruger",
     "SUB_HEADING": "Ophæv udelukkelse af <%= bannedUser.username %>?",
     "CONFIRM_MESSAGE": "Er du sikker på, at du vil ophæve udelukkelsen af denne bruger?",
-    "BANNED_FOR_SAYING_TEXT": "Brugeren blev udelukket for at sige &quot;<span class=\"quote\"><%= bannedUser.bannedCommentText %></span>&quot;",
+    "BANNED_FOR_SAYING_TEXT": "Brugeren blev udelukket for at sige »<span class=\"quote\"><%= bannedUser.bannedCommentText %></span>«",
     "UN_BAN_BUTTON": "Ophæv udelukkelse af bruger"
 }

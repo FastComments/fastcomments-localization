@@ -3,6 +3,6 @@
     "HEADING": "Rimuovere il ban di un utente",
     "SUB_HEADING": "Rimuovere il ban di <%= bannedUser.username %>?",
     "CONFIRM_MESSAGE": "Sei sicuro di voler rimuovere il ban da questo utente?",
-    "BANNED_FOR_SAYING_TEXT": "È stato bannato per aver detto &quot;<span class=\"quote\"><%= bannedUser.bannedCommentText %></span>&quot;",
+    "BANNED_FOR_SAYING_TEXT": "È stato bannato per aver detto «<span class=\"quote\"><%= bannedUser.bannedCommentText %></span>»",
     "UN_BAN_BUTTON": "Rimuovi ban"
 }

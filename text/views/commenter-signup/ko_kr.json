@@ -13,7 +13,7 @@
     "PLACEHOLDER_EMAIL": "이메일을 입력하세요",
     "EMAIL_DESCRIPTION": "계정 생성 및 로그인을 완료할 수 있도록 이메일로 링크를 보내드리겠습니다.",
     "SIGNUP_EMAIL_TEXT": "<b><%= email %>을</b> 사용하여 가입하고 있습니다.",
-    "TERMS_AGREEMENT": "&#39;가입하기&#39;를 클릭하면 <a href=\"/terms-of-service\" target=\"_blank\">서비스 약관</a> 에 동의하는 것입니다.",
+    "TERMS_AGREEMENT": "'가입하기'를 클릭하면 <a href=\"/terms-of-service\" target=\"_blank\">서비스 약관</a> 에 동의하는 것입니다.",
     "BUTTON_SIGN_UP": "회원가입",
     "LABEL_CAPTCHA": "<%= captchaA %> + <%= captchaB %>는 무엇입니까?",
     "CAPTCHA_HELP": "사용자가 봇이 아닌지 확인하는 데 도움이 됩니다."

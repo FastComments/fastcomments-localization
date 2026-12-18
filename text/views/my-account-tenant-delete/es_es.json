@@ -9,7 +9,7 @@
     "WARNING_DELETE_CURRENT_USER": "¡Esto eliminará a este usuario (<%= user.username %>) y cerrará su sesión!",
     "MESSAGE_TENANT_DELETED": "Este tenant ha sido eliminado. Se ha cerrado la sesión. ¡Gracias por ser cliente de FastComments!",
     "MESSAGE_TENANT_DELETED_OTHER": "<%= targetTenant.name %> ha sido eliminado. ¡Gracias por ser cliente de FastComments!",
-    "CHECKBOX_CONFIRM": "Estoy seguro de que quiero eliminar el tenant llamado &quot;<b><%= targetTenant.name %></b>&quot; con el ID: &quot;<b><%= targetTenant._id %></b>&quot;.",
+    "CHECKBOX_CONFIRM": "Estoy seguro de que quiero eliminar el tenant llamado «<b><%= targetTenant.name %></b>» con el ID: «<b><%= targetTenant._id %></b>».",
     "HELP_CANNOT_UNDO": "Esto no se puede deshacer.",
     "BUTTON_NO": "No, no elimines este tenant",
     "BUTTON_YES": "Sí, eliminar este tenant.",

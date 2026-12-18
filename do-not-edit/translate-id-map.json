@@ -453,7 +453,9 @@
         "oauth-facebook-link": 7,
         "modern-guestbook": 125,
         "tenant-invoice-payment-failed": 5,
-        "tenant-outstanding-invoice-reminder": 5
+        "tenant-outstanding-invoice-reminder": 5,
+        "lti-deep-link-picker": 16,
+        "lti-reading-launch": 4
     },
     "commenter-comment-notification": {
         "t1": "INTRO",
@@ -13961,5 +13963,29 @@
         "t3": "SUBJECT",
         "t4": "DETAILS_LINE_ONE",
         "t5": "DETAILS_LINE_TWO"
+    },
+    "lti-deep-link-picker": {
+        "t1": "PAGE_TITLE",
+        "t2": "HEADING",
+        "t3": "OPTION_COMMENTS",
+        "t4": "OPTION_COMMENTS_DESCRIPTION",
+        "t5": "OPTION_COLLAB_CHAT",
+        "t6": "OPTION_COLLAB_CHAT_DESCRIPTION",
+        "t7": "OPTION_COLLAB_CHAT_COMMENTS",
+        "t8": "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION",
+        "t9": "TITLE_LABEL",
+        "t10": "READING_LABEL",
+        "t11": "READING_HINT",
+        "t12": "SUBMIT",
+        "t13": "ERROR_TITLE_REQUIRED",
+        "t14": "ERROR_READING_REQUIRED",
+        "t15": "ERROR_READING_TOO_LONG",
+        "t16": "NOSCRIPT_MESSAGE"
+    },
+    "lti-reading-launch": {
+        "t1": "PAGE_TITLE_SUFFIX",
+        "t2": "COMMENTS_HEADING",
+        "t3": "NOSCRIPT_HEADING",
+        "t4": "NOSCRIPT_MESSAGE"
     }
 }

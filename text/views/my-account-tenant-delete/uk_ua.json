@@ -9,7 +9,7 @@
     "WARNING_DELETE_CURRENT_USER": "Це видалить цього користувача (<%= user.username %>) та призведе до вашого виходу з системи!",
     "MESSAGE_TENANT_DELETED": "Цей акаунт видалено, ви вийшли з системи. Дякуємо, що були клієнтом FastComments!",
     "MESSAGE_TENANT_DELETED_OTHER": "<%= targetTenant.name %> видалено. Дякуємо, що ви є клієнтом FastComments!",
-    "CHECKBOX_CONFIRM": "Я впевнений, що хочу видалити акаунт під назвою &quot;<b><%= targetTenant.name %></b>&quot; з ідентифікатором: &quot;<b><%= targetTenant._id %></b>&quot;.",
+    "CHECKBOX_CONFIRM": "Я впевнений, що хочу видалити акаунт під назвою «<b><%= targetTenant.name %></b>» з ідентифікатором: «<b><%= targetTenant._id %></b>».",
     "HELP_CANNOT_UNDO": "Цього не можна скасувати.",
     "BUTTON_NO": "Ні, не видаляти цей акаунт",
     "BUTTON_YES": "Так, видалити цей акаунт.",

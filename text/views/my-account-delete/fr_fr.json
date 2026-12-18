@@ -5,7 +5,7 @@
     "TEXT_ALSO_DELETING_TENANT": "Suppression également du compte « <%= tenant ? tenant.name : '' %> ».",
     "TEXT_ACCOUNT_OWNER_WARNING": "Vous êtes le propriétaire du compte. La suppression de votre compte utilisateur entraîne la suppression de ce tenant.",
     "TEXT_SUBSCRIPTION_CANCELLED": "Votre abonnement sera également annulé.",
-    "TEXT_NO_SELL_DATA": "Veuillez noter que FastComments <b>ne vend ni ne partage</b> vos informations personnelles avec des tiers. La création d&#39;un compte est gratuite et proposée uniquement pour votre commodité.",
+    "TEXT_NO_SELL_DATA": "Veuillez noter que FastComments <b>ne vend ni ne partage</b> vos informations personnelles avec des tiers. La création d'un compte est gratuite et proposée uniquement pour votre commodité.",
     "HEADING_CONFIRMATION": "Confirmation",
     "LABEL_REMOVE_COMMENTS": "Supprimer les <%= commentCount %> commentaires ?",
     "LABEL_REMOVE_COMMENTS_O": "Supprimer <%= commentCount %> commentaire ?",

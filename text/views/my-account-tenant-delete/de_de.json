@@ -9,7 +9,7 @@
     "WARNING_DELETE_CURRENT_USER": "Dadurch wird dieser Benutzer (<%= user.username %>) gelöscht und Sie werden abgemeldet!",
     "MESSAGE_TENANT_DELETED": "Dieser Mandant wurde gelöscht. Sie wurden abgemeldet. Vielen Dank, dass Sie FastComments-Kunde sind!",
     "MESSAGE_TENANT_DELETED_OTHER": "<%= targetTenant.name %> wurde gelöscht. Vielen Dank, dass Sie FastComments-Kunde sind!",
-    "CHECKBOX_CONFIRM": "Ich möchte den Mandanten mit dem Namen &quot;<b><%= targetTenant.name %></b>&quot; und der ID &quot;<b><%= targetTenant._id %></b>&quot; löschen.",
+    "CHECKBOX_CONFIRM": "Ich möchte den Mandanten mit dem Namen „<b><%= targetTenant.name %></b>“ und der ID „<b><%= targetTenant._id %></b>“ löschen.",
     "HELP_CANNOT_UNDO": "Dies kann nicht rückgängig gemacht werden.",
     "BUTTON_NO": "Nein, diesen Mandanten nicht löschen",
     "BUTTON_YES": "Ja, diesen Mandanten löschen.",

@@ -9,7 +9,7 @@
     "WARNING_DELETE_CURRENT_USER": "Ovim ćete izbrisati ovog korisnika (<%= user.username %>) i odjaviti se!",
     "MESSAGE_TENANT_DELETED": "Ovaj je račun izbrisan, odjavljeni ste. Hvala što ste korisnik FastCommentsa!",
     "MESSAGE_TENANT_DELETED_OTHER": "<%= targetTenant.name %> je izbrisan. Hvala što ste korisnik FastCommentsa!",
-    "CHECKBOX_CONFIRM": "Potvrđujem da želim izbrisati račun pod nazivom &quot; <b><%= targetTenant.name %></b> &quot; s ID-om: &quot; <b><%= targetTenant._id %></b> &quot;.",
+    "CHECKBOX_CONFIRM": "Potvrđujem da želim izbrisati račun pod nazivom „ <b><%= targetTenant.name %></b> “ s ID-om: „ <b><%= targetTenant._id %></b> “.",
     "HELP_CANNOT_UNDO": "Ovo se ne može poništiti.",
     "BUTTON_NO": "Ne, nemoj izbrisati ovaj račun",
     "BUTTON_YES": "Da, izbriši ovaj račun.",

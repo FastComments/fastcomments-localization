@@ -9,7 +9,7 @@
     "WARNING_DELETE_CURRENT_USER": "Cela supprimera cet utilisateur (<%= user.username %>) et vous déconnectera !",
     "MESSAGE_TENANT_DELETED": "Ce compte a été supprimé. Vous avez été déconnecté. Merci d'avoir été client de FastComments !",
     "MESSAGE_TENANT_DELETED_OTHER": "<%= targetTenant.name %> a été supprimé. Merci d'avoir été client de FastComments !",
-    "CHECKBOX_CONFIRM": "Je suis sûr de vouloir supprimer le compte appelé « <b><%= targetTenant.name %></b> » avec l&#39;ID : « <b><%= targetTenant._id %></b> ».",
+    "CHECKBOX_CONFIRM": "Je suis sûr de vouloir supprimer le compte appelé « <b><%= targetTenant.name %></b> » avec l'ID : « <b><%= targetTenant._id %></b> ».",
     "HELP_CANNOT_UNDO": "Cela est irréversible.",
     "BUTTON_NO": "Non, ne supprimez pas ce compte",
     "BUTTON_YES": "Oui, supprimez ce compte.",

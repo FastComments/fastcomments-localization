@@ -11154,6 +11154,30 @@
                 "FROM_NAME": "FastComments Robot",
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
+            },
+            "lti-deep-link-picker": {
+                "OPTION_COMMENTS": "Comments",
+                "PAGE_TITLE": "Add FastComments",
+                "HEADING": "Choose a commenting style",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "TITLE_LABEL": "Title",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "READING_LABEL": "Reading",
+                "SUBMIT": "Add",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments."
+            },
+            "lti-reading-launch": {
+                "COMMENTS_HEADING": "Comments",
+                "NOSCRIPT_HEADING": "JavaScript is required",
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
             }
         },
         "es_es": {
@@ -22310,6 +22334,30 @@
                 "SUBJECT": "You Have an Outstanding FastComments Invoice",
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
+            },
+            "lti-deep-link-picker": {
+                "OPTION_COMMENTS": "Comments",
+                "HEADING": "Choose a commenting style",
+                "PAGE_TITLE": "Add FastComments",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "READING_LABEL": "Reading",
+                "TITLE_LABEL": "Title",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "SUBMIT": "Add",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately."
+            },
+            "lti-reading-launch": {
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "COMMENTS_HEADING": "Comments",
+                "NOSCRIPT_HEADING": "JavaScript is required",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
             }
         },
         "pl_pl": {
@@ -33452,6 +33500,30 @@
                 "SUBJECT": "You Have an Outstanding FastComments Invoice",
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
+            },
+            "lti-deep-link-picker": {
+                "OPTION_COMMENTS": "Comments",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "HEADING": "Choose a commenting style",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "PAGE_TITLE": "Add FastComments",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "TITLE_LABEL": "Title",
+                "SUBMIT": "Add",
+                "READING_LABEL": "Reading",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading.",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments.",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it."
+            },
+            "lti-reading-launch": {
+                "COMMENTS_HEADING": "Comments",
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "NOSCRIPT_HEADING": "JavaScript is required",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
             }
         },
         "de_de": {
@@ -44592,6 +44664,30 @@
                 "FROM_NAME": "FastComments Robot",
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
+            },
+            "lti-deep-link-picker": {
+                "PAGE_TITLE": "Add FastComments",
+                "HEADING": "Choose a commenting style",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "TITLE_LABEL": "Title",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "READING_LABEL": "Reading",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "SUBMIT": "Add",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately.",
+                "OPTION_COMMENTS": "Comments"
+            },
+            "lti-reading-launch": {
+                "COMMENTS_HEADING": "Comments",
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "NOSCRIPT_HEADING": "JavaScript is required",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
             }
         },
         "it_it": {
@@ -55721,6 +55817,30 @@
                 "FROM_NAME": "FastComments Robot",
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
+            },
+            "lti-deep-link-picker": {
+                "OPTION_COMMENTS": "Comments",
+                "PAGE_TITLE": "Add FastComments",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "HEADING": "Choose a commenting style",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "TITLE_LABEL": "Title",
+                "READING_LABEL": "Reading",
+                "SUBMIT": "Add",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading.",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately.",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments."
+            },
+            "lti-reading-launch": {
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "COMMENTS_HEADING": "Comments",
+                "NOSCRIPT_HEADING": "JavaScript is required",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
             }
         },
         "ru_ru": {
@@ -66861,6 +66981,30 @@
                 "SUBJECT": "You Have an Outstanding FastComments Invoice",
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
+            },
+            "lti-deep-link-picker": {
+                "OPTION_COMMENTS": "Comments",
+                "HEADING": "Choose a commenting style",
+                "PAGE_TITLE": "Add FastComments",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "READING_LABEL": "Reading",
+                "TITLE_LABEL": "Title",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "SUBMIT": "Add",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments.",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading."
+            },
+            "lti-reading-launch": {
+                "COMMENTS_HEADING": "Comments",
+                "NOSCRIPT_HEADING": "JavaScript is required",
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
             }
         },
         "pt_br": {
@@ -77321,6 +77465,30 @@
                 "SUBJECT": "You Have an Outstanding FastComments Invoice",
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
+            },
+            "lti-deep-link-picker": {
+                "PAGE_TITLE": "Add FastComments",
+                "OPTION_COMMENTS": "Comments",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "HEADING": "Choose a commenting style",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "TITLE_LABEL": "Title",
+                "SUBMIT": "Add",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "READING_LABEL": "Reading",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments."
+            },
+            "lti-reading-launch": {
+                "COMMENTS_HEADING": "Comments",
+                "NOSCRIPT_HEADING": "JavaScript is required",
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
             }
         },
         "ja_jp": {
@@ -88454,6 +88622,30 @@
                 "SUBJECT": "You Have an Outstanding FastComments Invoice",
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
+            },
+            "lti-deep-link-picker": {
+                "OPTION_COMMENTS": "Comments",
+                "HEADING": "Choose a commenting style",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "TITLE_LABEL": "Title",
+                "READING_LABEL": "Reading",
+                "PAGE_TITLE": "Add FastComments",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "SUBMIT": "Add",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately."
+            },
+            "lti-reading-launch": {
+                "COMMENTS_HEADING": "Comments",
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page.",
+                "NOSCRIPT_HEADING": "JavaScript is required"
             }
         },
         "tr_tr": {
@@ -99587,6 +99779,30 @@
                 "SUBJECT": "You Have an Outstanding FastComments Invoice",
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
+            },
+            "lti-deep-link-picker": {
+                "OPTION_COMMENTS": "Comments",
+                "HEADING": "Choose a commenting style",
+                "PAGE_TITLE": "Add FastComments",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "READING_LABEL": "Reading",
+                "TITLE_LABEL": "Title",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "SUBMIT": "Add",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading.",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately."
+            },
+            "lti-reading-launch": {
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "COMMENTS_HEADING": "Comments",
+                "NOSCRIPT_HEADING": "JavaScript is required",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
             }
         },
         "zh_cn": {
@@ -110719,6 +110935,30 @@
                 "SUBJECT": "You Have an Outstanding FastComments Invoice",
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
+            },
+            "lti-deep-link-picker": {
+                "PAGE_TITLE": "Add FastComments",
+                "OPTION_COMMENTS": "Comments",
+                "HEADING": "Choose a commenting style",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "TITLE_LABEL": "Title",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "READING_LABEL": "Reading",
+                "SUBMIT": "Add",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately.",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments."
+            },
+            "lti-reading-launch": {
+                "COMMENTS_HEADING": "Comments",
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "NOSCRIPT_HEADING": "JavaScript is required",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
             }
         },
         "ko_kr": {
@@ -121850,6 +122090,30 @@
                 "SUBJECT": "You Have an Outstanding FastComments Invoice",
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
+            },
+            "lti-deep-link-picker": {
+                "PAGE_TITLE": "Add FastComments",
+                "HEADING": "Choose a commenting style",
+                "OPTION_COMMENTS": "Comments",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "TITLE_LABEL": "Title",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "READING_LABEL": "Reading",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "SUBMIT": "Add",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments.",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately."
+            },
+            "lti-reading-launch": {
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "COMMENTS_HEADING": "Comments",
+                "NOSCRIPT_HEADING": "JavaScript is required",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
             }
         },
         "zh_tw": {
@@ -132980,6 +133244,30 @@
                 "FROM_NAME": "FastComments Robot",
                 "SUBJECT": "You Have an Outstanding FastComments Invoice",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
+            },
+            "lti-deep-link-picker": {
+                "OPTION_COMMENTS": "Comments",
+                "TITLE_LABEL": "Title",
+                "PAGE_TITLE": "Add FastComments",
+                "HEADING": "Choose a commenting style",
+                "READING_LABEL": "Reading",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "SUBMIT": "Add",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading.",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments."
+            },
+            "lti-reading-launch": {
+                "COMMENTS_HEADING": "Comments",
+                "NOSCRIPT_HEADING": "JavaScript is required",
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
             }
         },
         "he": {
@@ -144110,6 +144398,30 @@
                 "INTRO": "Hey <%= username %>,",
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
+            },
+            "lti-deep-link-picker": {
+                "PAGE_TITLE": "Add FastComments",
+                "OPTION_COMMENTS": "Comments",
+                "HEADING": "Choose a commenting style",
+                "READING_LABEL": "Reading",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "TITLE_LABEL": "Title",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "SUBMIT": "Add",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading.",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments."
+            },
+            "lti-reading-launch": {
+                "COMMENTS_HEADING": "Comments",
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "NOSCRIPT_HEADING": "JavaScript is required",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
             }
         },
         "hr_hr": {
@@ -155240,6 +155552,30 @@
                 "SUBJECT": "You Have an Outstanding FastComments Invoice",
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
+            },
+            "lti-deep-link-picker": {
+                "PAGE_TITLE": "Add FastComments",
+                "OPTION_COMMENTS": "Comments",
+                "HEADING": "Choose a commenting style",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "TITLE_LABEL": "Title",
+                "READING_LABEL": "Reading",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "SUBMIT": "Add",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately.",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading."
+            },
+            "lti-reading-launch": {
+                "COMMENTS_HEADING": "Comments",
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "NOSCRIPT_HEADING": "JavaScript is required",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
             }
         },
         "da_dk": {
@@ -166370,6 +166706,30 @@
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
                 "SUBJECT": "You Have an Outstanding FastComments Invoice",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
+            },
+            "lti-deep-link-picker": {
+                "PAGE_TITLE": "Add FastComments",
+                "OPTION_COMMENTS": "Comments",
+                "HEADING": "Choose a commenting style",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "TITLE_LABEL": "Title",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "READING_LABEL": "Reading",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "SUBMIT": "Add",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately."
+            },
+            "lti-reading-launch": {
+                "COMMENTS_HEADING": "Comments",
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "NOSCRIPT_HEADING": "JavaScript is required",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
             }
         },
         "ru_ua": {
@@ -177500,6 +177860,30 @@
                 "SUBJECT": "You Have an Outstanding FastComments Invoice",
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
+            },
+            "lti-deep-link-picker": {
+                "OPTION_COMMENTS": "Comments",
+                "HEADING": "Choose a commenting style",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "PAGE_TITLE": "Add FastComments",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "TITLE_LABEL": "Title",
+                "READING_LABEL": "Reading",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "SUBMIT": "Add",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately.",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading."
+            },
+            "lti-reading-launch": {
+                "COMMENTS_HEADING": "Comments",
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "NOSCRIPT_HEADING": "JavaScript is required",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
             }
         },
         "uk_ua": {
@@ -188630,6 +189014,30 @@
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
                 "SUBJECT": "You Have an Outstanding FastComments Invoice",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
+            },
+            "lti-deep-link-picker": {
+                "PAGE_TITLE": "Add FastComments",
+                "OPTION_COMMENTS": "Comments",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "HEADING": "Choose a commenting style",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "READING_LABEL": "Reading",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "TITLE_LABEL": "Title",
+                "SUBMIT": "Add",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately."
+            },
+            "lti-reading-launch": {
+                "COMMENTS_HEADING": "Comments",
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "NOSCRIPT_HEADING": "JavaScript is required",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
             }
         },
         "bg_bg": {
@@ -199749,6 +200157,30 @@
                 "INTRO": "Hey <%= username %>,",
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
+            },
+            "lti-deep-link-picker": {
+                "OPTION_COMMENTS": "Comments",
+                "PAGE_TITLE": "Add FastComments",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "HEADING": "Choose a commenting style",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "SUBMIT": "Add",
+                "TITLE_LABEL": "Title",
+                "READING_LABEL": "Reading",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading.",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments."
+            },
+            "lti-reading-launch": {
+                "COMMENTS_HEADING": "Comments",
+                "NOSCRIPT_HEADING": "JavaScript is required",
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
             }
         },
         "el_cy": {
@@ -210879,6 +211311,30 @@
                 "INTRO": "Hey <%= username %>,",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away.",
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>."
+            },
+            "lti-deep-link-picker": {
+                "PAGE_TITLE": "Add FastComments",
+                "HEADING": "Choose a commenting style",
+                "OPTION_COMMENTS": "Comments",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "TITLE_LABEL": "Title",
+                "READING_LABEL": "Reading",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "SUBMIT": "Add",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading.",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments.",
+                "OPTION_COLLAB_CHAT": "Collab Chat"
+            },
+            "lti-reading-launch": {
+                "COMMENTS_HEADING": "Comments",
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "NOSCRIPT_HEADING": "JavaScript is required",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
             }
         },
         "el_gr": {
@@ -222009,6 +222465,30 @@
                 "FROM_NAME": "FastComments Robot",
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
+            },
+            "lti-deep-link-picker": {
+                "OPTION_COMMENTS": "Comments",
+                "HEADING": "Choose a commenting style",
+                "PAGE_TITLE": "Add FastComments",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "TITLE_LABEL": "Title",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "READING_LABEL": "Reading",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "SUBMIT": "Add",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading.",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments."
+            },
+            "lti-reading-launch": {
+                "COMMENTS_HEADING": "Comments",
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page.",
+                "NOSCRIPT_HEADING": "JavaScript is required"
             }
         },
         "sr_ba": {
@@ -233139,6 +233619,30 @@
                 "SUBJECT": "You Have an Outstanding FastComments Invoice",
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
+            },
+            "lti-deep-link-picker": {
+                "OPTION_COMMENTS": "Comments",
+                "HEADING": "Choose a commenting style",
+                "PAGE_TITLE": "Add FastComments",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "TITLE_LABEL": "Title",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "SUBMIT": "Add",
+                "READING_LABEL": "Reading",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately.",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments.",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title."
+            },
+            "lti-reading-launch": {
+                "COMMENTS_HEADING": "Comments",
+                "NOSCRIPT_HEADING": "JavaScript is required",
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
             }
         },
         "sr_me": {
@@ -244269,6 +244773,30 @@
                 "SUBJECT": "You Have an Outstanding FastComments Invoice",
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
+            },
+            "lti-deep-link-picker": {
+                "PAGE_TITLE": "Add FastComments",
+                "OPTION_COMMENTS": "Comments",
+                "HEADING": "Choose a commenting style",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "TITLE_LABEL": "Title",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "READING_LABEL": "Reading",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "SUBMIT": "Add",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading.",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments."
+            },
+            "lti-reading-launch": {
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "COMMENTS_HEADING": "Comments",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page.",
+                "NOSCRIPT_HEADING": "JavaScript is required"
             }
         },
         "sr_rs": {
@@ -255399,6 +255927,30 @@
                 "FROM_NAME": "FastComments Robot",
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
+            },
+            "lti-deep-link-picker": {
+                "PAGE_TITLE": "Add FastComments",
+                "HEADING": "Choose a commenting style",
+                "OPTION_COMMENTS": "Comments",
+                "TITLE_LABEL": "Title",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "READING_LABEL": "Reading",
+                "SUBMIT": "Add",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading.",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments."
+            },
+            "lti-reading-launch": {
+                "COMMENTS_HEADING": "Comments",
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "NOSCRIPT_HEADING": "JavaScript is required",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
             }
         },
         "sl_sl": {
@@ -266529,6 +267081,30 @@
                 "INTRO": "Hey <%= username %>,",
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
+            },
+            "lti-deep-link-picker": {
+                "PAGE_TITLE": "Add FastComments",
+                "OPTION_COMMENTS": "Comments",
+                "HEADING": "Choose a commenting style",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "TITLE_LABEL": "Title",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "READING_LABEL": "Reading",
+                "SUBMIT": "Add",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately.",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments."
+            },
+            "lti-reading-launch": {
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "COMMENTS_HEADING": "Comments",
+                "NOSCRIPT_HEADING": "JavaScript is required",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
             }
         },
         "sr_latn_rs": {
@@ -277641,6 +278217,30 @@
                 "FROM_NAME": "FastComments Robot",
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
+            },
+            "lti-deep-link-picker": {
+                "OPTION_COMMENTS": "Comments",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "PAGE_TITLE": "Add FastComments",
+                "HEADING": "Choose a commenting style",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "TITLE_LABEL": "Title",
+                "READING_LABEL": "Reading",
+                "SUBMIT": "Add",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately.",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments."
+            },
+            "lti-reading-launch": {
+                "NOSCRIPT_HEADING": "JavaScript is required",
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page.",
+                "COMMENTS_HEADING": "Comments"
             }
         },
         "nl_nl": {
@@ -288770,6 +289370,30 @@
                 "FROM_NAME": "FastComments Robot",
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
+            },
+            "lti-deep-link-picker": {
+                "PAGE_TITLE": "Add FastComments",
+                "OPTION_COMMENTS": "Comments",
+                "HEADING": "Choose a commenting style",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "TITLE_LABEL": "Title",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "READING_LABEL": "Reading",
+                "SUBMIT": "Add",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately.",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading."
+            },
+            "lti-reading-launch": {
+                "COMMENTS_HEADING": "Comments",
+                "NOSCRIPT_HEADING": "JavaScript is required",
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
             }
         },
         "ar": {
@@ -300479,6 +301103,30 @@
                 "SUBJECT": "You Have an Outstanding FastComments Invoice",
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
+            },
+            "lti-deep-link-picker": {
+                "OPTION_COMMENTS": "Comments",
+                "TITLE_LABEL": "Title",
+                "READING_LABEL": "Reading",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "HEADING": "Choose a commenting style",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "SUBMIT": "Add",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading.",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments.",
+                "PAGE_TITLE": "Add FastComments"
+            },
+            "lti-reading-launch": {
+                "COMMENTS_HEADING": "Comments",
+                "NOSCRIPT_HEADING": "JavaScript is required",
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
             }
         },
         "hi_in": {
@@ -312713,6 +313361,30 @@
                 "SUBJECT": "You Have an Outstanding FastComments Invoice",
                 "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away.",
                 "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>."
+            },
+            "lti-deep-link-picker": {
+                "OPTION_COMMENTS": "Comments",
+                "HEADING": "Choose a commenting style",
+                "OPTION_COMMENTS_DESCRIPTION": "A threaded discussion on this page.",
+                "OPTION_COLLAB_CHAT": "Collab Chat",
+                "OPTION_COLLAB_CHAT_DESCRIPTION": "Paste a reading. Students highlight any part of it and discuss that passage right next to it.",
+                "OPTION_COLLAB_CHAT_COMMENTS": "Collab Chat + Comments",
+                "READING_LABEL": "Reading",
+                "PAGE_TITLE": "Add FastComments",
+                "SUBMIT": "Add",
+                "TITLE_LABEL": "Title",
+                "OPTION_COLLAB_CHAT_COMMENTS_DESCRIPTION": "A reading with inline discussion, and threaded comments below it.",
+                "READING_HINT": "Paste or type the text. Headings, lists, links and formatting are kept. Once students start discussing it, add a new reading for changes rather than editing this one.",
+                "ERROR_TITLE_REQUIRED": "Give the reading a title.",
+                "NOSCRIPT_MESSAGE": "Collab Chat needs JavaScript to add a reading. You can still add comments.",
+                "ERROR_READING_REQUIRED": "Paste or type the text of the reading.",
+                "ERROR_READING_TOO_LONG": "This reading is too long. Split it into parts and add each part separately."
+            },
+            "lti-reading-launch": {
+                "PAGE_TITLE_SUFFIX": "FastComments",
+                "NOSCRIPT_HEADING": "JavaScript is required",
+                "COMMENTS_HEADING": "Comments",
+                "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
             }
         }
     }

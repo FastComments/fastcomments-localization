@@ -3,6 +3,6 @@
     "HEADING": "ביטול הרחקה של משתמש",
     "SUB_HEADING": "לבטל את ההרחקה של <%= bannedUser.username %>?",
     "CONFIRM_MESSAGE": "האם אתה בטוח שברצונך לבטל את ההרחקה של משתמש זה?",
-    "BANNED_FOR_SAYING_TEXT": "המשתמש הורחק בגלל האמירה &quot;<span class=\"quote\"><%= bannedUser.bannedCommentText %></span>&quot;",
+    "BANNED_FOR_SAYING_TEXT": "המשתמש הורחק בגלל האמירה ״<span class=\"quote\"><%= bannedUser.bannedCommentText %></span>״",
     "UN_BAN_BUTTON": "בטל הרחקת משתמש"
 }

@@ -3,6 +3,6 @@
     "HEADING": "Einen Benutzer entsperren",
     "SUB_HEADING": "<%= bannedUser.username %> entsperren?",
     "CONFIRM_MESSAGE": "Möchten Sie diesen Benutzer wirklich entsperren?",
-    "BANNED_FOR_SAYING_TEXT": "Der Benutzer wurde wegen der Aussage &quot;<span class=\"quote\"><%= bannedUser.bannedCommentText %></span>&quot; gesperrt.",
+    "BANNED_FOR_SAYING_TEXT": "Der Benutzer wurde wegen der Aussage „<span class=\"quote\"><%= bannedUser.bannedCommentText %></span>“ gesperrt.",
     "UN_BAN_BUTTON": "Benutzer entsperren"
 }

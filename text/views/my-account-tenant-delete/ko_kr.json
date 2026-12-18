@@ -9,7 +9,7 @@
     "WARNING_DELETE_CURRENT_USER": "이렇게 하면 해당 사용자(<%= user.username %>)가 삭제되고 로그아웃됩니다!",
     "MESSAGE_TENANT_DELETED": "해당 테넌트가 삭제되었으며 로그아웃되었습니다. FastComments를 이용해 주셔서 감사합니다!",
     "MESSAGE_TENANT_DELETED_OTHER": "<%= targetTenant.name %>님이 삭제되었습니다. FastComments를 이용해 주셔서 감사합니다!",
-    "CHECKBOX_CONFIRM": "저는 ID가 &quot; <b><%= targetTenant.name %></b> &quot;인 &quot; <b><%= targetTenant._id %></b> &quot;이라는 이름의 테넌트를 삭제하고 싶습니다.",
+    "CHECKBOX_CONFIRM": "저는 ID가 ' <b><%= targetTenant.name %></b> '인 ' <b><%= targetTenant._id %></b> '이라는 이름의 테넌트를 삭제하고 싶습니다.",
     "HELP_CANNOT_UNDO": "이것은 되돌릴 수 없습니다.",
     "BUTTON_NO": "아니요, 이 테넌트를 삭제하지 않습니다",
     "BUTTON_YES": "네, 해당 테넌트를 삭제해 주세요.",

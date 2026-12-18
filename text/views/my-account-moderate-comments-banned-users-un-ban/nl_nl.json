@@ -3,6 +3,6 @@
     "HEADING": "Verbanning van een gebruiker opheffen",
     "SUB_HEADING": "Verbanning van <%= bannedUser.username %> opheffen?",
     "CONFIRM_MESSAGE": "Weet je zeker dat je de verbanning van deze gebruiker wilt opheffen?",
-    "BANNED_FOR_SAYING_TEXT": "Deze gebruiker is verbannen vanwege de reactie &quot;<span class=\"quote\"><%= bannedUser.bannedCommentText %></span>&quot;",
+    "BANNED_FOR_SAYING_TEXT": "Deze gebruiker is verbannen vanwege de reactie '<span class=\"quote\"><%= bannedUser.bannedCommentText %></span>'",
     "UN_BAN_BUTTON": "Verbanning opheffen"
 }
