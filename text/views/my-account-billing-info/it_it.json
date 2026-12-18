@@ -56,6 +56,7 @@
     "SECTION_BILLING_ADDRESS": "Indirizzo di fatturazione",
     "BUTTON_PAY_NOW_START_SUBSCRIPTION": "Paga ora e inizia l'abbonamento",
     "BUTTON_START_SUBSCRIPTION": "Inizia l'abbonamento",
+    "BUTTON_SAVE_AND_PAY_UNPAID": "Salva e paga [amount]",
     "FLEX_LIMIT_EDIT": "Modifica",
     "ERROR_NO_FLEX_PACKAGE": "Il tuo account non ha un piano Flex, quindi non ci sono limiti di utilizzo da configurare.",
     "ERROR_INVALID_LIMITS": "Uno o più dei limiti inseriti non sono numeri validi.",
@@ -69,5 +70,6 @@
     "BUTTON_MANAGE_CREDITS": "Gestisci i crediti",
     "TEXT_CREDIT_BALANCE": "Saldo a credito: [amount]",
     "TEXT_CARD_CHARGED_NOW_FIXED": "L'importo verrà addebitato sulla tua carta ora.",
-    "TEXT_CARD_CHARGED_NOW_FLEX": "Non verrà addebitato alcun importo sulla tua carta ora. Flex viene fatturato alla fine di ogni ciclo di fatturazione in base all'utilizzo."
+    "TEXT_CARD_CHARGED_NOW_FLEX": "Non verrà addebitato alcun importo sulla tua carta ora. Flex viene fatturato alla fine di ogni ciclo di fatturazione in base all'utilizzo.",
+    "TEXT_CARD_CHARGED_NOW_UNPAID_INVOICES": "L'importo di [amount] verrà addebitato sulla tua carta ora per le tue fatture non pagate."
 }

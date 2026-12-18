@@ -56,6 +56,7 @@
     "SECTION_PAYMENT_METHOD": "Način plaćanja",
     "BUTTON_PAY_NOW_START_SUBSCRIPTION": "Plati sada i započni pretplatu",
     "BUTTON_START_SUBSCRIPTION": "Započnite pretplatu",
+    "BUTTON_SAVE_AND_PAY_UNPAID": "Sačuvaj i plati [amount]",
     "FLEX_LIMIT_MAX_VALUE": "Do [amount]/mesečno",
     "ERROR_NO_FLEX_PACKAGE": "Vaš nalog nema Flex plan, tako da ne postoje ograničenja korišćenja za konfigurisanje.",
     "FLEX_LIMIT_NOT_CONFIGURED": "Nije konfigurisano ograničenje",
@@ -69,5 +70,6 @@
     "BUTTON_MANAGE_CREDITS": "Upravljanje kreditom",
     "TEXT_CREDIT_BALANCE": "Stanje kredita: [amount]",
     "TEXT_CARD_CHARGED_NOW_FIXED": "Vaša kartica će sada biti terećena.",
-    "TEXT_CARD_CHARGED_NOW_FLEX": "Vaša kartica sada neće biti terećena. Flex se naplaćuje na kraju svakog obračunskog perioda na osnovu korišćenja."
+    "TEXT_CARD_CHARGED_NOW_FLEX": "Vaša kartica sada neće biti terećena. Flex se naplaćuje na kraju svakog obračunskog perioda na osnovu korišćenja.",
+    "TEXT_CARD_CHARGED_NOW_UNPAID_INVOICES": "Vaša kartica će sada biti terećena iznosom od [amount] za vaše neplaćene fakture."
 }

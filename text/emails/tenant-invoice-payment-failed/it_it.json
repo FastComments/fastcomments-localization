@@ -1,0 +1,7 @@
+{
+    "INTRO": "Ehi <%= username %>,",
+    "FROM_NAME": "Robot FastComments",
+    "SUBJECT": "Non è stato possibile addebitare la fattura di FastComments",
+    "DETAILS_LINE_ONE": "Questa è un'email automatica. Abbiamo tentato di addebitare l'importo di <%= amount %> della tua ultima fattura sul metodo di pagamento registrato, ma il pagamento non è andato a buon fine.",
+    "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">Qui puoi aggiornare i tuoi dati di fatturazione</a> e l&#39;addebito verrà effettuato immediatamente, oppure <a href=\"<%= invoiceURL %>\">puoi visualizzare e pagare la fattura qui</a>."
+}

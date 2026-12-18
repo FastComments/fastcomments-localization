@@ -1,0 +1,7 @@
+{
+    "FROM_NAME": "Robot FastComments",
+    "SUBJECT": "Imate neporavnan račun FastComments",
+    "INTRO": "Zdravo <%= username %>,",
+    "DETAILS_LINE_ONE": "To je samodejno e-poštno sporočilo. Nekaterih vaših prejšnjih računov ni bilo mogoče zaračunati in jih v obstoječi obliki ni več mogoče poravnati, zato smo jih združili v en nov račun v znesku <%= amount %>.",
+    "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">Račun si lahko ogledate in plačate tukaj</a> ali pa <a href=\"<%= billingPageURL %>\">posodobite svoje podatke za obračun tukaj</a> in takoj vam bomo zaračunali znesek."
+}

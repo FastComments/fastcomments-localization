@@ -55,6 +55,7 @@
     "SECTION_BILLING_ADDRESS": "כתובת לחיוב",
     "PLAN_SUMMARY_MINIMUM_LABEL": "/לחודש מינימום",
     "BUTTON_START_SUBSCRIPTION": "התחל מנוי",
+    "BUTTON_SAVE_AND_PAY_UNPAID": "שמור ושלם [amount]",
     "BUTTON_PAY_NOW_START_SUBSCRIPTION": "שלם עכשיו והתחל מנוי",
     "FLEX_LIMIT_EDIT": "עריכה",
     "ERROR_NO_FLEX_PACKAGE": "לחשבונך אין תוכנית Flex, כך שאין מגבלות שימוש להגדרה.",
@@ -69,5 +70,6 @@
     "BUTTON_MANAGE_CREDITS": "ניהול זיכויים",
     "TEXT_CREDIT_BALANCE": "יתרת זיכוי: [amount]",
     "TEXT_CARD_CHARGED_NOW_FLEX": "הכרטיס שלך לא יחויב כעת. Flex מחויב בסוף כל מחזור חיוב על סמך השימוש.",
+    "TEXT_CARD_CHARGED_NOW_UNPAID_INVOICES": "הכרטיס שלך יחויב כעת בסך [amount] עבור החשבוניות שטרם שולמו.",
     "TEXT_CARD_CHARGED_NOW_FIXED": "הכרטיס שלך יחויב כעת."
 }

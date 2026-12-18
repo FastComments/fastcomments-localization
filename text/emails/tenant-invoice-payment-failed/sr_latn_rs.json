@@ -1,0 +1,7 @@
+{
+    "INTRO": "Zdravo <%= username %>,",
+    "FROM_NAME": "FastComments robot",
+    "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">Ovde možete ažurirati svoje podatke o naplati</a> i mi ćemo odmah naplatiti fakturu, ili <a href=\"<%= invoiceURL %>\">možete pogledati i platiti fakturu ovde</a>.",
+    "SUBJECT": "Nismo mogli da naplatimo vašu fakturu za FastComments",
+    "DETAILS_LINE_ONE": "Ovo je automatska e-pošta. Pokušali smo da teretimo vaš evidentirani način plaćanja za vašu poslednju fakturu u iznosu od <%= amount %>, ali uplata nije prošla."
+}

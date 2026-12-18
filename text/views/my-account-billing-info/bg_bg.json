@@ -55,6 +55,7 @@
     "PLAN_SUMMARY_MINIMUM_LABEL": "/месец минимум",
     "PLAN_SUMMARY_TITLE": "Вашият план",
     "BUTTON_START_SUBSCRIPTION": "Стартиране на абонамент",
+    "BUTTON_SAVE_AND_PAY_UNPAID": "Запазване и плащане на [amount]",
     "BUTTON_PAY_NOW_START_SUBSCRIPTION": "Платете сега и започнете абонамент",
     "ERROR_NO_FLEX_PACKAGE": "Вашият акаунт няма план Flex, така че няма ограничения за използване, които да конфигурирате.",
     "ERROR_INVALID_LIMITS": "Едно или повече от въведените ограничения не са валидно число.",
@@ -69,5 +70,6 @@
     "TEXT_CREDIT_BALANCE": "Баланс на средствата: [amount]",
     "BUTTON_MANAGE_CREDITS": "Управление на баланса",
     "TEXT_CARD_CHARGED_NOW_FIXED": "Картата ви ще бъде таксувана сега.",
-    "TEXT_CARD_CHARGED_NOW_FLEX": "Картата ви няма да бъде таксувана сега. Flex се таксува в края на всеки цикъл на фактуриране въз основа на потреблението."
+    "TEXT_CARD_CHARGED_NOW_FLEX": "Картата ви няма да бъде таксувана сега. Flex се таксува в края на всеки цикъл на фактуриране въз основа на потреблението.",
+    "TEXT_CARD_CHARGED_NOW_UNPAID_INVOICES": "Картата ви ще бъде таксувана сега с [amount] за неплатените ви фактури."
 }

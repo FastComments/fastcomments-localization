@@ -1,0 +1,7 @@
+{
+    "INTRO": "Ei <%= username %>,",
+    "FROM_NAME": "Robô FastComments",
+    "SUBJECT": "Você tem uma fatura FastComments pendente",
+    "DETAILS_LINE_ONE": "Este é um e-mail automático. Algumas de suas faturas anteriores não puderam ser cobradas e não podem mais ser recebidas da mesma forma, então as combinamos em uma nova fatura no valor de <%= amount %>.",
+    "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">Você pode visualizar e pagar a fatura aqui</a>, ou <a href=\"<%= billingPageURL %>\">pode atualizar suas informações de faturamento aqui</a> e faremos a cobrança imediatamente."
+}

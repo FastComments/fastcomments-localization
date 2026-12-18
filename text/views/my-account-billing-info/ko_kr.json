@@ -56,6 +56,7 @@
     "SECTION_BILLING_ADDRESS": "청구지 주소",
     "BUTTON_PAY_NOW_START_SUBSCRIPTION": "지금 결제하고 구독을 시작하세요",
     "BUTTON_START_SUBSCRIPTION": "구독 시작하기",
+    "BUTTON_SAVE_AND_PAY_UNPAID": "저장하고 [amount] 결제하기",
     "FLEX_LIMIT_TITLE": "월 지출 한도",
     "ERROR_NO_FLEX_PACKAGE": "고객님의 계정에는 Flex 플랜이 없으므로 설정할 사용량 제한이 없습니다.",
     "ERROR_INVALID_LIMITS": "입력된 제한값 중 하나 이상이 유효하지 않습니다.",
@@ -69,5 +70,6 @@
     "TEXT_CREDIT_BALANCE": "크레딧 잔액: [amount]",
     "BUTTON_MANAGE_CREDITS": "크레딧 관리",
     "TEXT_CARD_CHARGED_NOW_FIXED": "지금 카드에 요금이 청구됩니다.",
+    "TEXT_CARD_CHARGED_NOW_UNPAID_INVOICES": "미결제 청구서에 대해 지금 카드에 [amount]의 요금이 청구됩니다.",
     "TEXT_CARD_CHARGED_NOW_FLEX": "지금은 카드에 요금이 청구되지 않습니다. Flex 요금은 사용량에 따라 매 청구 주기 말에 청구됩니다."
 }

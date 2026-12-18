@@ -1,0 +1,7 @@
+{
+    "INTRO": "<%= username %> さん、",
+    "FROM_NAME": "FastComments ロボット",
+    "SUBJECT": "FastCommentsの未払い請求書があります",
+    "DETAILS_LINE_ONE": "これは自動送信メールです。以前の請求書の一部は請求できず、そのままでは回収できなくなったため、それらを1つの新しい請求書（金額：<%= amount %>）にまとめました。",
+    "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">こちらから請求書を確認して支払うことができます</a>。また、<a href=\"<%= billingPageURL %>\">こちらから請求情報を更新していただければ</a>、すぐに請求させていただきます。"
+}

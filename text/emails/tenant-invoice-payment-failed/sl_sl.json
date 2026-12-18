@@ -1,0 +1,7 @@
+{
+    "INTRO": "Zdravo <%= username %>,",
+    "FROM_NAME": "Robot FastComments",
+    "SUBJECT": "Vašega računa FastComments nismo mogli zaračunati",
+    "DETAILS_LINE_ONE": "To je samodejno e-poštno sporočilo. Poskušali smo bremeniti vaš shranjeni način plačila za vaš zadnji račun v znesku <%= amount %>, vendar plačilo ni bilo uspešno izvedeno.",
+    "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">Podatke za obračun lahko posodobite tukaj</a> in račun vam bomo takoj zaračunali, ali pa <a href=\"<%= invoiceURL %>\">si račun lahko ogledate in plačate tukaj</a>."
+}

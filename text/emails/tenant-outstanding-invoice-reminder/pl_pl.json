@@ -1,0 +1,7 @@
+{
+    "INTRO": "Hej <%= username %>,",
+    "FROM_NAME": "FastComments Robot",
+    "SUBJECT": "Masz nieuregulowaną fakturę FastComments",
+    "DETAILS_LINE_ONE": "To jest automatyczna wiadomość e-mail. Nie udało się pobrać płatności za niektóre z Twoich wcześniejszych faktur, a w dotychczasowej formie nie można ich już rozliczyć, dlatego połączyliśmy je w jedną nową fakturę na kwotę <%= amount %>.",
+    "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">Możesz wyświetlić i opłacić fakturę tutaj</a> lub <a href=\"<%= billingPageURL %>\">możesz zaktualizować swoje dane rozliczeniowe tutaj</a>, a my natychmiast pobierzemy za nią płatność."
+}

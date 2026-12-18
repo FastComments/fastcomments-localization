@@ -1,0 +1,7 @@
+{
+    "INTRO": "Hej <%= username %>,",
+    "FROM_NAME": "FastComments Robot",
+    "SUBJECT": "Nie udało nam się pobrać płatności za Twoją fakturę FastComments",
+    "DETAILS_LINE_ONE": "To jest automatyczna wiadomość e-mail. Próbowaliśmy obciążyć Twoją metodę płatności za ostatnią fakturę na kwotę <%= amount %>, ale płatność nie została zrealizowana.",
+    "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">Możesz zaktualizować swoje dane rozliczeniowe tutaj</a>, a my natychmiast pobierzemy płatność za fakturę, lub <a href=\"<%= invoiceURL %>\">możesz wyświetlić i opłacić fakturę tutaj</a>."
+}

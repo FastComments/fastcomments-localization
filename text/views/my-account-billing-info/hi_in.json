@@ -42,6 +42,7 @@
     "LABEL_CVC": "CVC",
     "BUTTON_SAVE_INFO": "जानकारी सहेजें",
     "BUTTON_START_SUBSCRIPTION": "सदस्यता शुरू करें",
+    "BUTTON_SAVE_AND_PAY_UNPAID": "सहेजें और [amount] का भुगतान करें",
     "HEADING_SUCCESS": "हो गया",
     "BUTTON_PAY_NOW_START_SUBSCRIPTION": "अभी भुगतान करें और सदस्यता शुरू करें",
     "ERROR_SELECT_PACKAGE": "आगे बढ़ने के लिए एक पैकेज चुनें।",
@@ -69,5 +70,6 @@
     "BUTTON_MANAGE_CREDITS": "क्रेडिट प्रबंधित करें",
     "TEXT_CREDIT_BALANCE": "क्रेडिट बैलेंस: [amount]",
     "TEXT_CARD_CHARGED_NOW_FIXED": "आपके कार्ड से अभी शुल्क लिया जाएगा।",
-    "TEXT_CARD_CHARGED_NOW_FLEX": "आपके कार्ड से अभी कोई शुल्क नहीं लिया जाएगा। Flex का बिल प्रत्येक बिलिंग चक्र के अंत में उपयोग के आधार पर लिया जाता है।"
+    "TEXT_CARD_CHARGED_NOW_FLEX": "आपके कार्ड से अभी कोई शुल्क नहीं लिया जाएगा। Flex का बिल प्रत्येक बिलिंग चक्र के अंत में उपयोग के आधार पर लिया जाता है।",
+    "TEXT_CARD_CHARGED_NOW_UNPAID_INVOICES": "आपके बकाया इनवॉइस के लिए आपके कार्ड से अभी [amount] का शुल्क लिया जाएगा।"
 }

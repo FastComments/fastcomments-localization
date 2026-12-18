@@ -55,6 +55,7 @@
     "SECTION_PAYMENT_METHOD": "Betaalmethode",
     "PLAN_SUMMARY_MINIMUM_LABEL": "/maand minimum",
     "BUTTON_START_SUBSCRIPTION": "Abonnement starten",
+    "BUTTON_SAVE_AND_PAY_UNPAID": "Opslaan en [amount] betalen",
     "BUTTON_PAY_NOW_START_SUBSCRIPTION": "Nu betalen en abonnement starten",
     "ERROR_INVALID_LIMITS": "Een of meer van de ingevoerde limieten zijn geen geldige getallen.",
     "ERROR_NO_FLEX_PACKAGE": "Uw account heeft geen Flex-abonnement, dus er zijn geen gebruikslimieten die u kunt instellen.",
@@ -69,5 +70,6 @@
     "TEXT_CREDIT_BALANCE": "Tegoed: [amount]",
     "BUTTON_MANAGE_CREDITS": "Tegoed beheren",
     "TEXT_CARD_CHARGED_NOW_FIXED": "Uw kaart wordt nu belast.",
-    "TEXT_CARD_CHARGED_NOW_FLEX": "Uw kaart wordt nu niet belast. Flex wordt aan het einde van elke factureringscyclus gefactureerd op basis van verbruik."
+    "TEXT_CARD_CHARGED_NOW_FLEX": "Uw kaart wordt nu niet belast. Flex wordt aan het einde van elke factureringscyclus gefactureerd op basis van verbruik.",
+    "TEXT_CARD_CHARGED_NOW_UNPAID_INVOICES": "Uw kaart wordt nu met [amount] belast voor uw openstaande facturen."
 }

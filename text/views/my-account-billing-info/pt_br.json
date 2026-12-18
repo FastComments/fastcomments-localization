@@ -56,6 +56,7 @@
     "SECTION_PAYMENT_METHOD": "Método de pagamento",
     "BUTTON_PAY_NOW_START_SUBSCRIPTION": "Pagar agora e iniciar assinatura",
     "BUTTON_START_SUBSCRIPTION": "Iniciar assinatura",
+    "BUTTON_SAVE_AND_PAY_UNPAID": "Salvar e pagar [amount]",
     "ERROR_NO_FLEX_PACKAGE": "Sua conta não possui um plano Flex, portanto não há limites de uso para configurar.",
     "ERROR_INVALID_LIMITS": "Um ou mais dos limites inseridos não são números válidos.",
     "FLEX_LIMIT_MAX_VALUE": "Até [amount]/mês",
@@ -69,5 +70,6 @@
     "TEXT_CREDIT_BALANCE": "Saldo de crédito: [amount]",
     "BUTTON_MANAGE_CREDITS": "Gerenciar créditos",
     "TEXT_CARD_CHARGED_NOW_FIXED": "Seu cartão será cobrado agora.",
-    "TEXT_CARD_CHARGED_NOW_FLEX": "Seu cartão não será cobrado agora. O Flex é cobrado no final de cada ciclo de faturamento com base no uso."
+    "TEXT_CARD_CHARGED_NOW_FLEX": "Seu cartão não será cobrado agora. O Flex é cobrado no final de cada ciclo de faturamento com base no uso.",
+    "TEXT_CARD_CHARGED_NOW_UNPAID_INVOICES": "Seu cartão será cobrado em [amount] agora pelas suas faturas em aberto."
 }

@@ -55,6 +55,7 @@
     "SECTION_PAYMENT_METHOD": "Método de pago",
     "PLAN_SUMMARY_MINIMUM_LABEL": "/mes mínimo",
     "BUTTON_START_SUBSCRIPTION": "Iniciar suscripción",
+    "BUTTON_SAVE_AND_PAY_UNPAID": "Guardar y pagar [amount]",
     "BUTTON_PAY_NOW_START_SUBSCRIPTION": "Pagar ahora e iniciar suscripción",
     "ERROR_NO_FLEX_PACKAGE": "Tu cuenta no tiene un plan Flex, por lo que no hay límites de uso que configurar.",
     "ERROR_INVALID_LIMITS": "Uno o más de los límites introducidos no son números válidos.",
@@ -69,5 +70,6 @@
     "BUTTON_MANAGE_CREDITS": "Gestionar créditos",
     "TEXT_CREDIT_BALANCE": "Saldo de crédito: [amount]",
     "TEXT_CARD_CHARGED_NOW_FIXED": "Se realizará el cargo en su tarjeta ahora.",
-    "TEXT_CARD_CHARGED_NOW_FLEX": "No se realizará ningún cargo en su tarjeta ahora. Flex se factura al final de cada ciclo de facturación según el uso."
+    "TEXT_CARD_CHARGED_NOW_FLEX": "No se realizará ningún cargo en su tarjeta ahora. Flex se factura al final de cada ciclo de facturación según el uso.",
+    "TEXT_CARD_CHARGED_NOW_UNPAID_INVOICES": "Se realizará un cargo de [amount] en su tarjeta ahora por sus facturas pendientes de pago."
 }

@@ -55,6 +55,7 @@
     "SECTION_PAYMENT_METHOD": "支払方法",
     "SECTION_BILLING_ADDRESS": "請求先住所",
     "BUTTON_START_SUBSCRIPTION": "購読を開始する",
+    "BUTTON_SAVE_AND_PAY_UNPAID": "保存して [amount] を支払う",
     "BUTTON_PAY_NOW_START_SUBSCRIPTION": "今すぐ支払って定期購読を開始",
     "FLEX_LIMIT_EDIT": "編集",
     "FLEX_LIMIT_MAX_VALUE": "最大[amount]/月",
@@ -69,5 +70,6 @@
     "BUTTON_MANAGE_CREDITS": "クレジットの管理",
     "TEXT_CREDIT_BALANCE": "クレジット残高：[amount]",
     "TEXT_CARD_CHARGED_NOW_FIXED": "カードには今すぐ料金が請求されます。",
+    "TEXT_CARD_CHARGED_NOW_UNPAID_INVOICES": "未払いの請求書について、カードには今すぐ [amount] が請求されます。",
     "TEXT_CARD_CHARGED_NOW_FLEX": "カードには現時点では料金は請求されません。Flexの料金は、各請求期間の終わりに利用状況に基づいて請求されます。"
 }

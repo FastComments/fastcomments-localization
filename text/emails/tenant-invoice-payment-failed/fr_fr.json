@@ -1,0 +1,7 @@
+{
+    "INTRO": "Bonjour <%= username %>,",
+    "FROM_NAME": "Robot FastComments",
+    "SUBJECT": "Nous n'avons pas pu débiter le montant de votre facture FastComments",
+    "DETAILS_LINE_ONE": "Ceci est un courriel automatique. Nous avons tenté de débiter votre moyen de paiement enregistré pour votre dernière facture d'un montant de <%= amount %>, mais le paiement n'a pas abouti.",
+    "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">Vous pouvez mettre à jour vos informations de facturation ici</a> et nous procéderons immédiatement au prélèvement, ou <a href=\"<%= invoiceURL %>\">vous pouvez consulter et payer la facture ici</a>."
+}

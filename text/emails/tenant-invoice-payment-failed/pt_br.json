@@ -1,0 +1,7 @@
+{
+    "INTRO": "Ei <%= username %>,",
+    "FROM_NAME": "Robô FastComments",
+    "SUBJECT": "Não foi possível cobrar sua fatura do FastComments",
+    "DETAILS_LINE_ONE": "Este é um e-mail automático. Tentamos cobrar o valor da sua última fatura de <%= amount %> no método de pagamento cadastrado, mas o pagamento não foi processado.",
+    "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">Você pode atualizar suas informações de faturamento aqui</a> e cobraremos a fatura imediatamente, ou <a href=\"<%= invoiceURL %>\">você pode visualizar e pagar a fatura aqui</a>."
+}

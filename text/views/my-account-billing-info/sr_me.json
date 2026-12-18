@@ -55,6 +55,7 @@
     "PLAN_SUMMARY_MINIMUM_LABEL": "/месечно минимум",
     "PLAN_SUMMARY_TITLE": "Ваш план",
     "BUTTON_START_SUBSCRIPTION": "Покрени претплату",
+    "BUTTON_SAVE_AND_PAY_UNPAID": "Сачувај и плати [amount]",
     "BUTTON_PAY_NOW_START_SUBSCRIPTION": "Плати сада и започни претплату",
     "ERROR_NO_FLEX_PACKAGE": "Ваш налог нема Flex план, тако да нема ограничења коришћења за конфигурисање.",
     "FLEX_LIMIT_TITLE": "Месечно ограничење потрошње",
@@ -69,5 +70,6 @@
     "BUTTON_MANAGE_CREDITS": "Управљање кредитом",
     "TEXT_CREDIT_BALANCE": "Стање кредита: [amount]",
     "TEXT_CARD_CHARGED_NOW_FIXED": "Ваша картица ће сада бити терећена.",
-    "TEXT_CARD_CHARGED_NOW_FLEX": "Ваша картица сада неће бити терећена. Flex се наплаћује на крају сваког обрачунског периода на основу коришћења."
+    "TEXT_CARD_CHARGED_NOW_FLEX": "Ваша картица сада неће бити терећена. Flex се наплаћује на крају сваког обрачунског периода на основу коришћења.",
+    "TEXT_CARD_CHARGED_NOW_UNPAID_INVOICES": "Ваша картица ће сада бити терећена износом од [amount] за ваше неплаћене фактуре."
 }

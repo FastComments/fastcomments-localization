@@ -1,0 +1,7 @@
+{
+    "INTRO": "嘿 <%= username %>，",
+    "FROM_NAME": "FastComments 机器人",
+    "SUBJECT": "您有一张未结的 FastComments 发票",
+    "DETAILS_LINE_ONE": "这是一封自动发送的电子邮件。您之前的部分发票扣款失败，且已无法再按原发票收款，因此我们已将它们合并为一张金额为<%= amount %>的新发票。",
+    "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">您可以在这里查看并支付该发票</a>，或者<a href=\"<%= billingPageURL %>\">您可以在这里更新您的账单信息</a>，我们将立即扣款。"
+}

@@ -55,6 +55,7 @@
     "SECTION_BILLING_ADDRESS": "Fatura Adresi",
     "SECTION_PAYMENT_METHOD": "Ödeme yöntemi",
     "BUTTON_START_SUBSCRIPTION": "Aboneliği Başlat",
+    "BUTTON_SAVE_AND_PAY_UNPAID": "Kaydet ve [amount] Öde",
     "BUTTON_PAY_NOW_START_SUBSCRIPTION": "Şimdi Öde ve Aboneliğe Başla",
     "ERROR_INVALID_LIMITS": "Girilen limitlerden bir veya daha fazlası geçerli bir sayı değil.",
     "ERROR_NO_FLEX_PACKAGE": "Hesabınızda Flex planı bulunmadığından, yapılandırılacak kullanım limitleri yoktur.",
@@ -69,5 +70,6 @@
     "BUTTON_MANAGE_CREDITS": "Bakiyeyi Yönet",
     "TEXT_CREDIT_BALANCE": "Mevcut bakiye: [amount]",
     "TEXT_CARD_CHARGED_NOW_FIXED": "Kartınızdan şimdi ödeme alınacak.",
-    "TEXT_CARD_CHARGED_NOW_FLEX": "Kartınızdan şu an herhangi bir ücret alınmayacak. Flex planı, kullanım miktarına bağlı olarak her fatura döneminin sonunda faturalandırılır."
+    "TEXT_CARD_CHARGED_NOW_FLEX": "Kartınızdan şu an herhangi bir ücret alınmayacak. Flex planı, kullanım miktarına bağlı olarak her fatura döneminin sonunda faturalandırılır.",
+    "TEXT_CARD_CHARGED_NOW_UNPAID_INVOICES": "Ödenmemiş faturalarınız için kartınızdan şimdi [amount] ödeme alınacak."
 }

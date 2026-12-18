@@ -1,0 +1,7 @@
+{
+    "INTRO": "<%= username %> さん、",
+    "SUBJECT": "FastCommentsの請求書のお支払いを処理できませんでした",
+    "FROM_NAME": "FastComments ロボット",
+    "DETAILS_LINE_ONE": "これは自動送信メールです。お客様の最新の請求書（金額：<%= amount %>）について、ご登録のお支払い方法に請求を試みましたが、お支払いが完了しませんでした。",
+    "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">こちらで請求情報を更新していただく</a>と、すぐに請求させていただきます。または、<a href=\"<%= invoiceURL %>\">こちらで請求書を確認して支払うこともできます</a>。"
+}

@@ -1,0 +1,7 @@
+{
+    "INTRO": "Bonjour <%= username %>,",
+    "SUBJECT": "Vous avez une facture FastComments impayée",
+    "FROM_NAME": "Robot FastComments",
+    "DETAILS_LINE_ONE": "Ceci est un courriel automatique. Certaines de vos factures précédentes n'ont pas pu être réglées et ne peuvent plus être recouvrées telles quelles ; nous les avons donc regroupées en une seule nouvelle facture d'un montant de <%= amount %>.",
+    "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">Vous pouvez consulter et payer la facture ici</a>, ou <a href=\"<%= billingPageURL %>\">vous pouvez mettre à jour vos informations de facturation ici</a> et nous procéderons au prélèvement immédiatement."
+}

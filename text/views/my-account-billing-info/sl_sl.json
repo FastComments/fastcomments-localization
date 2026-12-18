@@ -55,6 +55,7 @@
     "SECTION_BILLING_ADDRESS": "Naslov za izstavitev računa",
     "PLAN_SUMMARY_TITLE": "Vaš paket",
     "BUTTON_START_SUBSCRIPTION": "Začni naročnino",
+    "BUTTON_SAVE_AND_PAY_UNPAID": "Shrani in plačaj [amount]",
     "BUTTON_PAY_NOW_START_SUBSCRIPTION": "Plačaj zdaj in začni naročnino",
     "FLEX_LIMIT_EDIT": "Uredi",
     "FLEX_LIMIT_NOT_CONFIGURED": "Ni konfigurirane omejitve",
@@ -69,5 +70,6 @@
     "TEXT_CREDIT_BALANCE": "Stanje dobroimetja: [amount]",
     "BUTTON_MANAGE_CREDITS": "Upravljanje dobroimetja",
     "TEXT_CARD_CHARGED_NOW_FLEX": "Vaša kartica zdaj ne bo bremenjena. Paket Flex se zaračuna na koncu vsakega obračunskega cikla glede na porabo.",
+    "TEXT_CARD_CHARGED_NOW_UNPAID_INVOICES": "Vaša kartica bo zdaj bremenjena v znesku [amount] za vaše neplačane račune.",
     "TEXT_CARD_CHARGED_NOW_FIXED": "Vaša kartica bo zdaj bremenjena."
 }

@@ -55,6 +55,7 @@
     "PLAN_SUMMARY_TITLE": "您的套餐",
     "PLAN_SUMMARY_MINIMUM_LABEL": "/月最低",
     "BUTTON_START_SUBSCRIPTION": "开始订阅",
+    "BUTTON_SAVE_AND_PAY_UNPAID": "保存并付款 [amount]",
     "BUTTON_PAY_NOW_START_SUBSCRIPTION": "立即付款并开始订阅",
     "FLEX_LIMIT_TITLE": "每月消费限额",
     "FLEX_LIMIT_EDIT": "编辑",
@@ -69,5 +70,6 @@
     "BUTTON_MANAGE_CREDITS": "管理余额",
     "TEXT_CREDIT_BALANCE": "账户余额：[amount]",
     "TEXT_CARD_CHARGED_NOW_FLEX": "您的卡现在不会被扣款。Flex 的费用将在每个账单周期结束时根据使用情况收取。",
+    "TEXT_CARD_CHARGED_NOW_UNPAID_INVOICES": "您的卡现在将被扣款 [amount]，用于支付您的未付发票。",
     "TEXT_CARD_CHARGED_NOW_FIXED": "您的卡现在将被扣款。"
 }

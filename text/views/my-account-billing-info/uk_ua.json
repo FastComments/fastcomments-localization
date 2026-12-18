@@ -55,6 +55,7 @@
     "SECTION_PAYMENT_METHOD": "Спосіб оплати",
     "PLAN_SUMMARY_MINIMUM_LABEL": "/місяць мінімум",
     "BUTTON_START_SUBSCRIPTION": "Почати підписку",
+    "BUTTON_SAVE_AND_PAY_UNPAID": "Зберегти та оплатити [amount]",
     "BUTTON_PAY_NOW_START_SUBSCRIPTION": "Оплатіть зараз та розпочніть підписку",
     "FLEX_LIMIT_EDIT": "Редагувати",
     "ERROR_NO_FLEX_PACKAGE": "Ваш обліковий запис не має плану Flex, тому немає обмежень на використання для налаштування.",
@@ -69,5 +70,6 @@
     "BUTTON_MANAGE_CREDITS": "Керування балансом",
     "TEXT_CREDIT_BALANCE": "Баланс коштів: [amount]",
     "TEXT_CARD_CHARGED_NOW_FIXED": "З вашої картки зараз буде списано кошти.",
-    "TEXT_CARD_CHARGED_NOW_FLEX": "З вашої картки зараз не буде списано кошти. План Flex оплачується в кінці кожного розрахункового періоду залежно від використання."
+    "TEXT_CARD_CHARGED_NOW_FLEX": "З вашої картки зараз не буде списано кошти. План Flex оплачується в кінці кожного розрахункового періоду залежно від використання.",
+    "TEXT_CARD_CHARGED_NOW_UNPAID_INVOICES": "З вашої картки зараз буде списано [amount] за ваші неоплачені рахунки-фактури."
 }

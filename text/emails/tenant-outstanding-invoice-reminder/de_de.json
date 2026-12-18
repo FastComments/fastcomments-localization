@@ -1,0 +1,7 @@
+{
+    "INTRO": "Hey <%= username %>,",
+    "SUBJECT": "Sie haben eine offene FastComments-Rechnung",
+    "FROM_NAME": "FastComments-Roboter",
+    "DETAILS_LINE_ONE": "Dies ist eine automatische E-Mail. Für einige Ihrer früheren Rechnungen ist die Abbuchung fehlgeschlagen, und sie können in ihrer bisherigen Form nicht mehr eingezogen werden. Daher haben wir sie zu einer neuen Rechnung über <%= amount %> zusammengefasst.",
+    "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">Sie können die Rechnung hier einsehen und bezahlen</a>, oder <a href=\"<%= billingPageURL %>\">Sie können Ihre Rechnungsinformationen hier aktualisieren</a>, und wir ziehen den Betrag sofort ein."
+}

@@ -1,0 +1,7 @@
+{
+    "INTRO": "Hey <%= username %>,",
+    "FROM_NAME": "FastComments Robotu",
+    "SUBJECT": "FastComments faturanızın ödemesini alamadık",
+    "DETAILS_LINE_ONE": "Bu otomatik bir e-postadır. <%= amount %> tutarındaki son faturanız için kayıtlı ödeme yönteminizden ödeme almaya çalıştık ancak ödeme gerçekleşmedi.",
+    "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">Fatura bilgilerinizi buradan güncelleyebilirsiniz</a> ve faturayı hemen tahsil edeceğiz veya <a href=\"<%= invoiceURL %>\">faturayı buradan görüntüleyip ödeyebilirsiniz</a>."
+}

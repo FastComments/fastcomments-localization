@@ -112,7 +112,7 @@
         "create-conversation": 24,
         "create-conversation-failure": 12,
         "create-conversation-success": 10,
-        "dashboard_common": 127,
+        "dashboard_common": 129,
         "demo": 50,
         "error": 12,
         "global-distribution": 49,
@@ -144,7 +144,7 @@
         "my-account-badge-users": 15,
         "my-account-billing-analytics": 14,
         "my-account-billing-history": 28,
-        "my-account-billing-info": 73,
+        "my-account-billing-info": 75,
         "my-account-cancel": 8,
         "my-account-cancel-failure": 4,
         "my-account-cancel-success": 5,
@@ -451,7 +451,9 @@
         "tenant-integration-site-moved": 10,
         "lti-v1p3-register-code": 9,
         "oauth-facebook-link": 7,
-        "modern-guestbook": 125
+        "modern-guestbook": 125,
+        "tenant-invoice-payment-failed": 5,
+        "tenant-outstanding-invoice-reminder": 5
     },
     "commenter-comment-notification": {
         "t1": "INTRO",
@@ -3092,7 +3094,9 @@
         "t124": "FREE_TRIAL_REMAINING_F",
         "t125": "FREE_TRIAL_REMAINING_T",
         "t126": "FREE_TRIAL_REMAINING_M",
-        "t127": "HEADER_IMPORTANT"
+        "t127": "HEADER_IMPORTANT",
+        "t128": "FREE_TRIAL_UNPAID_INVOICE",
+        "t129": "FREE_TRIAL_DEACTIVATED_UNPAID"
     },
     "demo": {
         "t1": "PAGE_TITLE",
@@ -4328,7 +4332,9 @@
         "t70": "BUTTON_MANAGE_CREDITS",
         "t71": "TEXT_CREDIT_BALANCE",
         "t72": "TEXT_CARD_CHARGED_NOW_FIXED",
-        "t73": "TEXT_CARD_CHARGED_NOW_FLEX"
+        "t73": "TEXT_CARD_CHARGED_NOW_FLEX",
+        "t74": "BUTTON_SAVE_AND_PAY_UNPAID",
+        "t75": "TEXT_CARD_CHARGED_NOW_UNPAID_INVOICES"
     },
     "my-account-cancel": {
         "t1": "PAGE_TITLE",
@@ -13941,5 +13947,19 @@
         "t123": "PLAN_START",
         "t124": "GET_STARTED_NOTE",
         "t125": "GET_STARTED_NOTE_LINK"
+    },
+    "tenant-invoice-payment-failed": {
+        "t1": "INTRO",
+        "t2": "FROM_NAME",
+        "t3": "SUBJECT",
+        "t4": "DETAILS_LINE_ONE",
+        "t5": "DETAILS_LINE_TWO"
+    },
+    "tenant-outstanding-invoice-reminder": {
+        "t1": "INTRO",
+        "t2": "FROM_NAME",
+        "t3": "SUBJECT",
+        "t4": "DETAILS_LINE_ONE",
+        "t5": "DETAILS_LINE_TWO"
     }
 }

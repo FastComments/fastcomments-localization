@@ -56,6 +56,7 @@
     "PLAN_SUMMARY_MINIMUM_LABEL": "/月最低",
     "BUTTON_PAY_NOW_START_SUBSCRIPTION": "立即付款並開始訂閱",
     "BUTTON_START_SUBSCRIPTION": "開始訂閱",
+    "BUTTON_SAVE_AND_PAY_UNPAID": "儲存並付款 [amount]",
     "FLEX_LIMIT_TITLE": "每月消費限額",
     "FLEX_LIMIT_EDIT": "編輯",
     "FLEX_LIMIT_MAX_VALUE": "每月最高可達[amount]",
@@ -69,5 +70,6 @@
     "BUTTON_MANAGE_CREDITS": "管理餘額",
     "TEXT_CREDIT_BALANCE": "帳戶餘額：[amount]",
     "TEXT_CARD_CHARGED_NOW_FLEX": "您的卡片現在不會被扣款。Flex 的費用將在每個帳單週期結束時根據使用情況收取。",
+    "TEXT_CARD_CHARGED_NOW_UNPAID_INVOICES": "您的卡片現在將被扣款 [amount]，用於支付您的未付發票。",
     "TEXT_CARD_CHARGED_NOW_FIXED": "您的卡片現在將被扣款。"
 }

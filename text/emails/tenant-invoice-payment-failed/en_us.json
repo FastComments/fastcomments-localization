@@ -1,0 +1,7 @@
+{
+    "INTRO": "Hey <%= username %>,",
+    "FROM_NAME": "FastComments Robot",
+    "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+    "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through.",
+    "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>."
+}

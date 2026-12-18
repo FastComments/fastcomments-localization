@@ -55,6 +55,7 @@
     "SECTION_PAYMENT_METHOD": "Μέθοδος πληρωμής",
     "SECTION_BILLING_ADDRESS": "Διεύθυνση χρέωσης",
     "BUTTON_START_SUBSCRIPTION": "Έναρξη συνδρομής",
+    "BUTTON_SAVE_AND_PAY_UNPAID": "Αποθήκευση και πληρωμή [amount]",
     "BUTTON_PAY_NOW_START_SUBSCRIPTION": "Πληρώστε τώρα και ξεκινήστε τη συνδρομή",
     "ERROR_INVALID_LIMITS": "Ένα ή περισσότερα από τα όρια που έχουν εισαχθεί δεν είναι έγκυρος αριθμός.",
     "ERROR_NO_FLEX_PACKAGE": "Ο λογαριασμός σας δεν διαθέτει πρόγραμμα Flex, επομένως δεν υπάρχουν όρια χρήσης για διαμόρφωση.",
@@ -69,5 +70,6 @@
     "TEXT_CREDIT_BALANCE": "Πιστωτικό υπόλοιπο: [amount]",
     "BUTTON_MANAGE_CREDITS": "Διαχείριση πιστώσεων",
     "TEXT_CARD_CHARGED_NOW_FIXED": "Η κάρτα σας θα χρεωθεί τώρα.",
-    "TEXT_CARD_CHARGED_NOW_FLEX": "Η κάρτα σας δεν θα χρεωθεί τώρα. Το πρόγραμμα Flex χρεώνεται στο τέλος κάθε κύκλου χρέωσης με βάση τη χρήση."
+    "TEXT_CARD_CHARGED_NOW_FLEX": "Η κάρτα σας δεν θα χρεωθεί τώρα. Το πρόγραμμα Flex χρεώνεται στο τέλος κάθε κύκλου χρέωσης με βάση τη χρήση.",
+    "TEXT_CARD_CHARGED_NOW_UNPAID_INVOICES": "Η κάρτα σας θα χρεωθεί τώρα με [amount] για τα ανεξόφλητα τιμολόγιά σας."
 }

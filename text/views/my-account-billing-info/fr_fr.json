@@ -55,6 +55,7 @@
     "SECTION_BILLING_ADDRESS": "Adresse de facturation",
     "SECTION_PAYMENT_METHOD": "Mode de paiement",
     "BUTTON_START_SUBSCRIPTION": "Démarrer l'abonnement",
+    "BUTTON_SAVE_AND_PAY_UNPAID": "Enregistrer et payer [amount]",
     "BUTTON_PAY_NOW_START_SUBSCRIPTION": "Payer maintenant et démarrer l'abonnement",
     "ERROR_NO_FLEX_PACKAGE": "Votre compte ne dispose pas d'un forfait Flex, il n'y a donc aucune limite d'utilisation à configurer.",
     "ERROR_INVALID_LIMITS": "Une ou plusieurs des limites saisies ne constituent pas un nombre valide.",
@@ -69,5 +70,6 @@
     "BUTTON_MANAGE_CREDITS": "Gérer les crédits",
     "TEXT_CREDIT_BALANCE": "Solde de crédit : [amount]",
     "TEXT_CARD_CHARGED_NOW_FIXED": "Votre carte va être débitée maintenant.",
-    "TEXT_CARD_CHARGED_NOW_FLEX": "Votre carte ne sera pas débitée maintenant. Flex est facturé à la fin de chaque cycle de facturation en fonction de votre consommation."
+    "TEXT_CARD_CHARGED_NOW_FLEX": "Votre carte ne sera pas débitée maintenant. Flex est facturé à la fin de chaque cycle de facturation en fonction de votre consommation.",
+    "TEXT_CARD_CHARGED_NOW_UNPAID_INVOICES": "Votre carte va être débitée de [amount] maintenant pour vos factures impayées."
 }

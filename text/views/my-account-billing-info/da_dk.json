@@ -56,6 +56,7 @@
     "PLAN_SUMMARY_MINIMUM_LABEL": "/måned minimum",
     "BUTTON_PAY_NOW_START_SUBSCRIPTION": "Betal nu og start abonnementet",
     "BUTTON_START_SUBSCRIPTION": "Start abonnement",
+    "BUTTON_SAVE_AND_PAY_UNPAID": "Gem og betal [amount]",
     "FLEX_LIMIT_TITLE": "Månedlig forbrugsgrænse",
     "ERROR_NO_FLEX_PACKAGE": "Din konto har ikke en Flex-plan, så der er ingen forbrugsgrænser at konfigurere.",
     "ERROR_INVALID_LIMITS": "En eller flere af de indtastede grænser er ikke et gyldigt tal.",
@@ -69,5 +70,6 @@
     "TEXT_CREDIT_BALANCE": "Kreditsaldo: [amount]",
     "BUTTON_MANAGE_CREDITS": "Administrer kredit",
     "TEXT_CARD_CHARGED_NOW_FIXED": "Dit kort bliver debiteret nu.",
-    "TEXT_CARD_CHARGED_NOW_FLEX": "Dit kort bliver ikke debiteret nu. Flex faktureres ved udgangen af hver faktureringsperiode baseret på forbrug."
+    "TEXT_CARD_CHARGED_NOW_FLEX": "Dit kort bliver ikke debiteret nu. Flex faktureres ved udgangen af hver faktureringsperiode baseret på forbrug.",
+    "TEXT_CARD_CHARGED_NOW_UNPAID_INVOICES": "Dit kort bliver debiteret [amount] nu for dine udestående fakturaer."
 }

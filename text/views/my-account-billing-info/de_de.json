@@ -56,6 +56,7 @@
     "SECTION_BILLING_ADDRESS": "Rechnungsadresse",
     "BUTTON_PAY_NOW_START_SUBSCRIPTION": "Jetzt bezahlen & Abonnement starten",
     "BUTTON_START_SUBSCRIPTION": "Jetzt abonnieren",
+    "BUTTON_SAVE_AND_PAY_UNPAID": "Speichern & [amount] bezahlen",
     "ERROR_NO_FLEX_PACKAGE": "Ihr Konto verfügt nicht über einen Flex-Tarif, daher können keine Nutzungslimits konfiguriert werden.",
     "FLEX_LIMIT_NOT_CONFIGURED": "Kein Limit konfiguriert",
     "FLEX_LIMIT_TITLE": "Monatliches Ausgabenlimit",
@@ -69,5 +70,6 @@
     "BUTTON_MANAGE_CREDITS": "Guthaben verwalten",
     "TEXT_CREDIT_BALANCE": "Guthaben: [amount]",
     "TEXT_CARD_CHARGED_NOW_FIXED": "Ihre Karte wird jetzt belastet.",
-    "TEXT_CARD_CHARGED_NOW_FLEX": "Ihre Karte wird jetzt nicht belastet. Flex wird am Ende jedes Abrechnungszeitraums nutzungsabhängig abgerechnet."
+    "TEXT_CARD_CHARGED_NOW_FLEX": "Ihre Karte wird jetzt nicht belastet. Flex wird am Ende jedes Abrechnungszeitraums nutzungsabhängig abgerechnet.",
+    "TEXT_CARD_CHARGED_NOW_UNPAID_INVOICES": "Ihre Karte wird jetzt für Ihre offenen Rechnungen mit [amount] belastet."
 }

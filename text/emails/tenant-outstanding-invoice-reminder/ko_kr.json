@@ -1,0 +1,7 @@
+{
+    "INTRO": "여기요 <%= username %>,",
+    "FROM_NAME": "FastComments 로봇",
+    "SUBJECT": "FastComments에 미결제 청구서가 있습니다",
+    "DETAILS_LINE_ONE": "이 이메일은 자동 발송되었습니다. 이전에 발행된 일부 청구서는 결제가 이루어지지 않았고 더 이상 기존 청구서 그대로는 수금할 수 없어,해당 청구서들을 하나의 새로운 청구서(<%= amount %>)로 통합했습니다.",
+    "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">여기에서 청구서를 확인하고 결제하실 수 있으며</a>,<a href=\"<%= billingPageURL %>\">여기에서 결제 정보를 업데이트하시면</a> 즉시 요금이 청구됩니다."
+}

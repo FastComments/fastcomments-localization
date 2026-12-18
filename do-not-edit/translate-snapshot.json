@@ -11140,6 +11140,20 @@
                 "PLAN_START": "Start with [plan]",
                 "GET_STARTED_NOTE": "Need more websites or team members?",
                 "GET_STARTED_NOTE_LINK": "Compare every plan"
+            },
+            "tenant-invoice-payment-failed": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "FROM_NAME": "FastComments Robot",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
             }
         },
         "es_es": {
@@ -22282,6 +22296,20 @@
                 "PLAN_BEST_FOR_FIXED": "A predictable bill that never changes",
                 "GET_STARTED_NOTE": "Need more websites or team members?",
                 "GET_STARTED_NOTE_LINK": "Compare every plan"
+            },
+            "tenant-invoice-payment-failed": {
+                "INTRO": "Hey <%= username %>,",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "FROM_NAME": "FastComments Robot",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>.",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
             }
         },
         "pl_pl": {
@@ -33410,6 +33438,20 @@
                 "PLAN_BEST_FOR_FLEX": "The lowest bill for a small or quiet site",
                 "GET_STARTED_NOTE": "Need more websites or team members?",
                 "GET_STARTED_NOTE_LINK": "Compare every plan"
+            },
+            "tenant-invoice-payment-failed": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
             }
         },
         "de_de": {
@@ -44536,6 +44578,20 @@
                 "PLAN_BEST_FOR_FIXED": "A predictable bill that never changes",
                 "GET_STARTED_NOTE_LINK": "Compare every plan",
                 "PLAN_START": "Start with [plan]"
+            },
+            "tenant-invoice-payment-failed": {
+                "INTRO": "Hey <%= username %>,",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "FROM_NAME": "FastComments Robot",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "FROM_NAME": "FastComments Robot",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
             }
         },
         "it_it": {
@@ -55651,6 +55707,20 @@
                 "PLAN_BEST_FOR_FIXED": "A predictable bill that never changes",
                 "GET_STARTED_NOTE": "Need more websites or team members?",
                 "PLAN_BEST_FOR_FLEX": "The lowest bill for a small or quiet site"
+            },
+            "tenant-invoice-payment-failed": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "FROM_NAME": "FastComments Robot",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
             }
         },
         "ru_ru": {
@@ -66777,6 +66847,20 @@
                 "PLAN_START": "Start with [plan]",
                 "GET_STARTED_NOTE": "Need more websites or team members?",
                 "GET_STARTED_NOTE_LINK": "Compare every plan"
+            },
+            "tenant-invoice-payment-failed": {
+                "INTRO": "Hey <%= username %>,",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "FROM_NAME": "FastComments Robot",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
             }
         },
         "pt_br": {
@@ -77223,6 +77307,20 @@
                 "PLAN_BEST_FOR_FIXED": "A predictable bill that never changes",
                 "GET_STARTED_NOTE": "Need more websites or team members?",
                 "GET_STARTED_NOTE_LINK": "Compare every plan"
+            },
+            "tenant-invoice-payment-failed": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
             }
         },
         "ja_jp": {
@@ -88342,6 +88440,20 @@
                 "PLAN_START": "Start with [plan]",
                 "GET_STARTED_NOTE_LINK": "Compare every plan",
                 "GET_STARTED_NOTE": "Need more websites or team members?"
+            },
+            "tenant-invoice-payment-failed": {
+                "INTRO": "Hey <%= username %>,",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "FROM_NAME": "FastComments Robot",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
             }
         },
         "tr_tr": {
@@ -99461,6 +99573,20 @@
                 "GET_STARTED_NOTE": "Need more websites or team members?",
                 "PLAN_START": "Start with [plan]",
                 "GET_STARTED_NOTE_LINK": "Compare every plan"
+            },
+            "tenant-invoice-payment-failed": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
             }
         },
         "zh_cn": {
@@ -110579,6 +110705,20 @@
                 "PLAN_BEST_FOR_FLEX": "The lowest bill for a small or quiet site",
                 "GET_STARTED_NOTE_LINK": "Compare every plan",
                 "GET_STARTED_NOTE": "Need more websites or team members?"
+            },
+            "tenant-invoice-payment-failed": {
+                "INTRO": "Hey <%= username %>,",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "FROM_NAME": "FastComments Robot",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
             }
         },
         "ko_kr": {
@@ -121696,6 +121836,20 @@
                 "PLAN_BEST_FOR_FIXED": "A predictable bill that never changes",
                 "GET_STARTED_NOTE": "Need more websites or team members?",
                 "PLAN_BEST_FOR_FLEX": "The lowest bill for a small or quiet site"
+            },
+            "tenant-invoice-payment-failed": {
+                "INTRO": "Hey <%= username %>,",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "FROM_NAME": "FastComments Robot",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
             }
         },
         "zh_tw": {
@@ -132812,6 +132966,20 @@
                 "PLAN_START": "Start with [plan]",
                 "GET_STARTED_NOTE": "Need more websites or team members?",
                 "GET_STARTED_NOTE_LINK": "Compare every plan"
+            },
+            "tenant-invoice-payment-failed": {
+                "INTRO": "Hey <%= username %>,",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "FROM_NAME": "FastComments Robot",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
             }
         },
         "he": {
@@ -143928,6 +144096,20 @@
                 "GET_STARTED_NOTE_LINK": "Compare every plan",
                 "GET_STARTED_NOTE": "Need more websites or team members?",
                 "PLAN_START": "Start with [plan]"
+            },
+            "tenant-invoice-payment-failed": {
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "INTRO": "Hey <%= username %>,",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
             }
         },
         "hr_hr": {
@@ -155044,6 +155226,20 @@
                 "PLAN_START": "Start with [plan]",
                 "GET_STARTED_NOTE_LINK": "Compare every plan",
                 "GET_STARTED_NOTE": "Need more websites or team members?"
+            },
+            "tenant-invoice-payment-failed": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
             }
         },
         "da_dk": {
@@ -166160,6 +166356,20 @@
                 "PLAN_ROW_BEST_FOR": "Best for",
                 "GET_STARTED_NOTE": "Need more websites or team members?",
                 "GET_STARTED_NOTE_LINK": "Compare every plan"
+            },
+            "tenant-invoice-payment-failed": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
             }
         },
         "ru_ua": {
@@ -177276,6 +177486,20 @@
                 "GET_STARTED_NOTE_LINK": "Compare every plan",
                 "GET_STARTED_NOTE": "Need more websites or team members?",
                 "PLAN_BEST_FOR_FIXED": "A predictable bill that never changes"
+            },
+            "tenant-invoice-payment-failed": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through.",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
             }
         },
         "uk_ua": {
@@ -188392,6 +188616,20 @@
                 "PLAN_BEST_FOR_FLEX": "The lowest bill for a small or quiet site",
                 "PLAN_BEST_FOR_FIXED": "A predictable bill that never changes",
                 "GET_STARTED_NOTE_LINK": "Compare every plan"
+            },
+            "tenant-invoice-payment-failed": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through.",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "FROM_NAME": "FastComments Robot",
+                "INTRO": "Hey <%= username %>,",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
             }
         },
         "bg_bg": {
@@ -199497,6 +199735,20 @@
                 "PLAN_LIMIT_FIXED": "Up to [count] a month",
                 "GET_STARTED_NOTE": "Need more websites or team members?",
                 "GET_STARTED_NOTE_LINK": "Compare every plan"
+            },
+            "tenant-invoice-payment-failed": {
+                "INTRO": "Hey <%= username %>,",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>.",
+                "FROM_NAME": "FastComments Robot"
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "INTRO": "Hey <%= username %>,",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
             }
         },
         "el_cy": {
@@ -210613,6 +210865,20 @@
                 "PLAN_START": "Start with [plan]",
                 "GET_STARTED_NOTE_LINK": "Compare every plan",
                 "GET_STARTED_NOTE": "Need more websites or team members?"
+            },
+            "tenant-invoice-payment-failed": {
+                "INTRO": "Hey <%= username %>,",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "FROM_NAME": "FastComments Robot",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "FROM_NAME": "FastComments Robot",
+                "INTRO": "Hey <%= username %>,",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away.",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>."
             }
         },
         "el_gr": {
@@ -221729,6 +221995,20 @@
                 "GET_STARTED_NOTE": "Need more websites or team members?",
                 "PLAN_START": "Start with [plan]",
                 "GET_STARTED_NOTE_LINK": "Compare every plan"
+            },
+            "tenant-invoice-payment-failed": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "FROM_NAME": "FastComments Robot",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
             }
         },
         "sr_ba": {
@@ -232845,6 +233125,20 @@
                 "PLAN_START": "Start with [plan]",
                 "GET_STARTED_NOTE": "Need more websites or team members?",
                 "GET_STARTED_NOTE_LINK": "Compare every plan"
+            },
+            "tenant-invoice-payment-failed": {
+                "INTRO": "Hey <%= username %>,",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "FROM_NAME": "FastComments Robot",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>.",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
             }
         },
         "sr_me": {
@@ -243961,6 +244255,20 @@
                 "PLAN_BEST_FOR_FLEX": "The lowest bill for a small or quiet site",
                 "GET_STARTED_NOTE": "Need more websites or team members?",
                 "GET_STARTED_NOTE_LINK": "Compare every plan"
+            },
+            "tenant-invoice-payment-failed": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
             }
         },
         "sr_rs": {
@@ -255077,6 +255385,20 @@
                 "PLAN_BEST_FOR_FLEX": "The lowest bill for a small or quiet site",
                 "GET_STARTED_NOTE": "Need more websites or team members?",
                 "GET_STARTED_NOTE_LINK": "Compare every plan"
+            },
+            "tenant-invoice-payment-failed": {
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "INTRO": "Hey <%= username %>,",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "FROM_NAME": "FastComments Robot",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
             }
         },
         "sl_sl": {
@@ -266193,6 +266515,20 @@
                 "GET_STARTED_NOTE": "Need more websites or team members?",
                 "PLAN_START": "Start with [plan]",
                 "PLAN_BEST_FOR_FLEX": "The lowest bill for a small or quiet site"
+            },
+            "tenant-invoice-payment-failed": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "INTRO": "Hey <%= username %>,",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
             }
         },
         "sr_latn_rs": {
@@ -277291,6 +277627,20 @@
                 "PLAN_SITES_FIXED": "[count] included",
                 "PLAN_ROW_BEST_FOR": "Best for",
                 "PLAN_ROW_PAGE_LOADS": "Page loads"
+            },
+            "tenant-invoice-payment-failed": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>.",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
             }
         },
         "nl_nl": {
@@ -288406,6 +288756,20 @@
                 "PLAN_START": "Start with [plan]",
                 "GET_STARTED_NOTE": "Need more websites or team members?",
                 "GET_STARTED_NOTE_LINK": "Compare every plan"
+            },
+            "tenant-invoice-payment-failed": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>.",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "FROM_NAME": "FastComments Robot",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
             }
         },
         "ar": {
@@ -300101,6 +300465,20 @@
                 "PLAN_START": "Start with [plan]",
                 "GET_STARTED_NOTE_LINK": "Compare every plan",
                 "GET_STARTED_NOTE": "Need more websites or team members?"
+            },
+            "tenant-invoice-payment-failed": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away."
             }
         },
         "hi_in": {
@@ -312321,6 +312699,20 @@
                 "PLAN_BEST_FOR_FLEX": "The lowest bill for a small or quiet site",
                 "GET_STARTED_NOTE": "Need more websites or team members?",
                 "GET_STARTED_NOTE_LINK": "Compare every plan"
+            },
+            "tenant-invoice-payment-failed": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "We Could Not Charge Your FastComments Invoice",
+                "DETAILS_LINE_ONE": "This is an automated email. We tried to charge your payment method on file for your latest invoice of <%= amount %>, and the payment did not go through.",
+                "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">You can update your billing information here</a> and we will charge the invoice right away, or <a href=\"<%= invoiceURL %>\">you can view and pay the invoice here</a>."
+            },
+            "tenant-outstanding-invoice-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments Robot",
+                "SUBJECT": "You Have an Outstanding FastComments Invoice",
+                "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">You can view and pay the invoice here</a>, or <a href=\"<%= billingPageURL %>\">you can update your billing information here</a> and we will charge it right away.",
+                "DETAILS_LINE_ONE": "This is an automated email. Some of your earlier invoices could not be charged and can no longer be collected as they were, so we have combined them into one new invoice for <%= amount %>."
             }
         }
     }

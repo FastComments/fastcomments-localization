@@ -1,0 +1,7 @@
+{
+    "INTRO": "Hey <%= username %>,",
+    "SUBJECT": "Wir konnten den Betrag Ihrer FastComments-Rechnung nicht einziehen",
+    "FROM_NAME": "FastComments-Roboter",
+    "DETAILS_LINE_ONE": "Dies ist eine automatische E-Mail. Wir haben versucht, Ihre hinterlegte Zahlungsmethode mit dem Betrag Ihrer letzten Rechnung über <%= amount %> zu belasten, aber die Zahlung konnte nicht durchgeführt werden.",
+    "DETAILS_LINE_TWO": "<a href=\"<%= billingPageURL %>\">Sie können hier Ihre Rechnungsinformationen aktualisieren</a> und wir ziehen den Rechnungsbetrag sofort ein, oder <a href=\"<%= invoiceURL %>\">Sie können die Rechnung hier einsehen und bezahlen</a>."
+}

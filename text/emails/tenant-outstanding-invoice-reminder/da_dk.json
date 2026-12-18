@@ -1,0 +1,7 @@
+{
+    "INTRO": "Hej <%= username %>,",
+    "FROM_NAME": "FastComments Robot",
+    "DETAILS_LINE_ONE": "Dette er en automatisk e-mail. Betalingen for nogle af dine tidligere fakturaer kunne ikke gennemføres, og de kan ikke længere opkræves i deres nuværende form, så vi har samlet dem i én ny faktura på <%= amount %>.",
+    "SUBJECT": "Du har en udestående FastComments-faktura",
+    "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">Du kan se og betale fakturaen her</a>, eller <a href=\"<%= billingPageURL %>\">du kan opdatere dine faktureringsoplysninger her</a>, så opkræver vi betalingen med det samme."
+}

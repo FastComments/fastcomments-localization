@@ -1,0 +1,7 @@
+{
+    "INTRO": "Hoi <%= username %>,",
+    "SUBJECT": "U heeft een openstaande FastComments-factuur",
+    "FROM_NAME": "FastComments-robot",
+    "DETAILS_LINE_ONE": "Dit is een geautomatiseerd e-mailbericht. Een aantal van uw eerdere facturen konden niet worden verwerkt en kunnen niet langer afzonderlijk worden geïncasseerd. Daarom hebben we deze samengevoegd tot één nieuwe factuur voor <%= amount %>.",
+    "DETAILS_LINE_TWO": "<a href=\"<%= invoiceURL %>\">U kunt de factuur hier bekijken en betalen</a>, of <a href=\"<%= billingPageURL %>\">u kunt hier uw factuurgegevens bijwerken</a>, waarna wij het bedrag direct zullen afschrijven."
+}

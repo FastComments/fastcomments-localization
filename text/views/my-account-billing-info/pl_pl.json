@@ -55,6 +55,7 @@
     "SECTION_BILLING_ADDRESS": "Adres rozliczeniowy",
     "SECTION_PAYMENT_METHOD": "Metoda płatności",
     "BUTTON_START_SUBSCRIPTION": "Rozpocznij subskrypcję",
+    "BUTTON_SAVE_AND_PAY_UNPAID": "Zapisz i zapłać [amount]",
     "BUTTON_PAY_NOW_START_SUBSCRIPTION": "Zapłać teraz i rozpocznij subskrypcję",
     "FLEX_LIMIT_TITLE": "Miesięczny limit wydatków",
     "FLEX_LIMIT_EDIT": "Edytuj",
@@ -69,5 +70,6 @@
     "BUTTON_MANAGE_CREDITS": "Zarządzaj środkami",
     "TEXT_CREDIT_BALANCE": "Saldo środków: [amount]",
     "TEXT_CARD_CHARGED_NOW_FIXED": "Twoja karta zostanie teraz obciążona.",
-    "TEXT_CARD_CHARGED_NOW_FLEX": "Twoja karta nie zostanie teraz obciążona. Opłata za plan Flex jest naliczana na koniec każdego cyklu rozliczeniowego na podstawie zużycia."
+    "TEXT_CARD_CHARGED_NOW_FLEX": "Twoja karta nie zostanie teraz obciążona. Opłata za plan Flex jest naliczana na koniec każdego cyklu rozliczeniowego na podstawie zużycia.",
+    "TEXT_CARD_CHARGED_NOW_UNPAID_INVOICES": "Twoja karta zostanie teraz obciążona kwotą [amount] za nieopłacone faktury."
 }

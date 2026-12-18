@@ -42,6 +42,7 @@
     "OPTION_SELECT_COUNTRY": "اختر",
     "BUTTON_SAVE_INFO": "حفظ المعلومات",
     "BUTTON_START_SUBSCRIPTION": "ابدأ الاشتراك",
+    "BUTTON_SAVE_AND_PAY_UNPAID": "احفظ وادفع [amount]",
     "BUTTON_PAY_NOW_START_SUBSCRIPTION": "ادفع الآن وابدأ الاشتراك",
     "HEADING_SUCCESS": "تم بنجاح",
     "TEXT_SUCCESS_MESSAGE": "تم حفظ معلومات الفوترة الخاصة بك وتحديث اشتراكك.",
@@ -69,5 +70,6 @@
     "BUTTON_MANAGE_CREDITS": "إدارة الرصيد",
     "TEXT_CREDIT_BALANCE": "الرصيد المدفوع مسبقًا: [amount]",
     "TEXT_CARD_CHARGED_NOW_FIXED": "سيتم خصم المبلغ من بطاقتك الآن.",
-    "TEXT_CARD_CHARGED_NOW_FLEX": "لن يتم خصم أي مبلغ من بطاقتك الآن. يتم إصدار فاتورة باقة Flex في نهاية كل دورة فوترة بناءً على الاستخدام."
+    "TEXT_CARD_CHARGED_NOW_FLEX": "لن يتم خصم أي مبلغ من بطاقتك الآن. يتم إصدار فاتورة باقة Flex في نهاية كل دورة فوترة بناءً على الاستخدام.",
+    "TEXT_CARD_CHARGED_NOW_UNPAID_INVOICES": "سيتم خصم [amount] من بطاقتك الآن مقابل فواتيرك غير المدفوعة."
 }
