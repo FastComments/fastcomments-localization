@@ -22,7 +22,7 @@
     "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "AI-आधारित स्पैम पहचान के लिए कोई LLM विकल्प चुनें (शुल्क: $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> प्रति 10 लाख टोकन)। लागत कम रखने के लिए केवल वही स्पैम LLM को भेजा जाता है जो साफ़ तौर पर स्पैम नहीं दिखता।",
     "SPAM_FILTER_DESCRIPTION_BAYES": "Naïve Bayes के साथ आप वह स्पैम फ़िल्टर इस्तेमाल कर सकते हैं जो बाकी सभी उपयोग करते हैं, या अपने स्पैम फ़िल्टर की ट्रेनिंग को सिर्फ़ अपने टेनेंट तक सीमित रख सकते हैं। दोनों लगातार सीखते रहते हैं।",
     "TRY_AI_AGENTS_MESSAGE": "बेहतर अनुभव के लिए मॉडरेशन में <a href=\"/auth/my-account/ai-agents\">AI एजेंट</a> आज़माएँ।",
-    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-आधारित स्पैम पहचान Flex प्लान पर उपलब्ध है (कस्टम पैकेज भी उपलब्ध हैं)।",
+    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-आधारित स्पैम पहचान Flex और Unlimited प्लान पर उपलब्ध है (कस्टम पैकेज भी उपलब्ध हैं)।",
     "LLM_CONTEXT_LABEL": "LLM के लिए अतिरिक्त संदर्भ (वैकल्पिक)",
     "LLM_CONTEXT_PLACEHOLDER": "जैसे, 'हम एक गेमिंग फ़ोरम हैं, हिंसा के ज़िक्र आमतौर पर गेम से जुड़ी चर्चा होते हैं'",
     "AUTO_APPROVE_COMMENTS_LABEL": "टिप्पणियाँ अपने-आप स्वीकृत करें",
@@ -60,5 +60,6 @@
     "COPY_TO_SUB_TENANTS_DESCRIPTION": "इसे चेक करने पर ये सेटिंग्स सभी सब-टेनेंट में कॉपी हो जाएँगी।",
     "AUTO_REMOVE_UNVERIFIED_LABEL": "असत्यापित टिप्पणियाँ अपने-आप हटाएँ",
     "LLM_MODEL_GLM_LATEST": "z.ai GLM (नवीनतम)",
-    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (नवीनतम)"
+    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (नवीनतम)",
+    "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "अपने प्लान में शामिल AI-आधारित स्पैम पहचान के लिए कोई LLM विकल्प चुनें। केवल वही स्पैम LLM को भेजा जाता है जो साफ़ तौर पर स्पैम नहीं दिखता।"
 }

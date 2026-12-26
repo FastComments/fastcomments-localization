@@ -20,7 +20,7 @@
     "SPAM_FILTER_LLM": "LLM",
     "SPAM_FILTER_DESCRIPTION_BAYES": "Avec Naïve Bayes, vous pouvez utiliser le filtre anti-spam commun à tous ou limiter l'entraînement de votre filtre à votre seul compte. Dans les deux cas, l'apprentissage est continu.",
     "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Choisissez une option LLM pour la détection de spam par IA (facturée à <%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> $ par million de jetons). Seuls les spams non évidents sont envoyés au LLM afin de réduire les coûts.",
-    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "La détection de spam basée sur LLM est disponible pour Flex (packages personnalisés disponibles).",
+    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "La détection de spam basée sur LLM est disponible pour Flex et Unlimited (packages personnalisés disponibles).",
     "COMMENT_APPROVAL_HEADING": "Approbation des commentaires",
     "AUTO_APPROVE_COMMENTS_LABEL": "Approbation automatique des commentaires",
     "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Modifier ce paramètre n'affectera pas les commentaires précédents.",
@@ -60,5 +60,6 @@
     "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Les commentaires plus courts que ce nombre de caractères ne sont pas soumis à la vérification des doublons. Laissez la valeur à 0 pour vérifier chaque commentaire (recommandé, cela permet de détecter les spams comme les répétitions de caractères uniques). Augmentez cette valeur (par exemple à 10) si vous organisez des webinaires ou des séances de questions-réponses où les commentaires courts et répétés comme « oui » ou « non » sont fréquents.",
     "HUMAN_MODERATION_NOTE": "Besoin de modérateurs ? FastComments propose également les <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Services de modération humaine</a> : nos modérateurs travaillent aux côtés de vos agents IA en suivant vos directives.",
     "LLM_MODEL_GLM_LATEST": "z.ai GLM (dernière version)",
-    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (dernière version)"
+    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (dernière version)",
+    "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Choisissez une option LLM pour la détection de spam par IA, incluse dans votre forfait. Seuls les spams non évidents sont envoyés au LLM."
 }

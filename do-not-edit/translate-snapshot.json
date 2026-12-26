@@ -1952,7 +1952,11 @@
                 "SHOPIFY_BUSINESS_FEATURE_6": "Larger AI agent budgets",
                 "SHOPIFY_BUSINESS_FEATURE_7": "Direct developer support",
                 "ADV_FEATURE_7": "Branding Removed",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_NAME": "FastComments Unlimited",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support"
             },
             "badge-edit-dynamic": {
                 "HEADING_EDITING_BADGE": "Editing <%= badge.displayLabel %>",
@@ -5531,7 +5535,7 @@
                 "SPAM_FILTER_LLM": "LLM",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "COMMENT_APPROVAL_HEADING": "Comment Approval",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
                 "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Changing this setting will not affect past comments.",
@@ -5576,7 +5580,8 @@
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -6272,7 +6277,8 @@
                 "LETS_TALK_STATUS_ONLINE": "Online Now",
                 "FIXED_PRICING_LINK": "Fixed pricing also available",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "PAGE_TITLE": "FastComments - Collab Chat Demo",
@@ -8963,7 +8969,7 @@
                 "UPSELL_CAP_AWARD_DESC": "Hand out badges when a contributor helps another reader or lifts the thread.",
                 "UPSELL_REASSURE_HEADING": "You stay in control",
                 "NO_AGENTS_HEADLINE": "Create your first agent",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "UPSELL_REASSURE_CANCEL": "Pause or delete any agent instantly. Approvals can gate every sensitive action.",
                 "UPSELL_REASSURE_BUDGETS": "Daily and monthly budget caps per agent. Hard stop, no surprises on the invoice.",
                 "UPSELL_REASSURE_DRYRUN": "Every agent starts in dry-run mode so you can watch what it would do before going live.",
@@ -13143,7 +13149,11 @@
                 "SHOPIFY_BUSINESS_FOR_WHO": "For high-volume merchants",
                 "SHOPIFY_BUSINESS_NAME": "Shopify Business",
                 "ADV_FEATURE_7": "Branding Removed",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price",
+                "UNLIMITED_NAME": "FastComments Unlimited",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support"
             },
             "badge-edit-dynamic": {
                 "HEADING_EDITING_BADGE": "Editing <%= badge.displayLabel %>",
@@ -16722,7 +16732,7 @@
                 "SPAM_FILTER_LLM": "LLM",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "COMMENT_APPROVAL_HEADING": "Comment Approval",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
                 "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Changing this setting will not affect past comments.",
@@ -16767,7 +16777,8 @@
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -17463,7 +17474,8 @@
                 "LETS_TALK_STATUS_OFFLINE": "Off Hours - Will Reply Next Day",
                 "FIXED_PRICING_LINK": "Fixed pricing also available",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "PAGE_TITLE": "FastComments - Collab Chat Demo",
@@ -20156,7 +20168,7 @@
                 "UPSELL_REASSURE_DRYRUN": "Every agent starts in dry-run mode so you can watch what it would do before going live.",
                 "UPSELL_REASSURE_BUDGETS": "Daily and monthly budget caps per agent. Hard stop, no surprises on the invoice.",
                 "NO_AGENTS_HEADLINE": "Create your first agent",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "UPSELL_REASSURE_CANCEL": "Pause or delete any agent instantly. Approvals can gate every sensitive action.",
                 "NO_AGENTS_BROWSE_TEMPLATES": "Browse templates",
                 "NO_AGENTS_BLANK_AGENT": "Start from scratch",
@@ -24320,7 +24332,11 @@
                 "SHOPIFY_BUSINESS_FEATURE_2": "White labeling",
                 "SHOPIFY_BUSINESS_FEATURE_6": "Larger AI agent budgets",
                 "ADV_FEATURE_7": "Branding Removed",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens",
+                "UNLIMITED_NAME": "FastComments Unlimited",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support"
             },
             "badge-edit-dynamic": {
                 "HEADING_EDITING_BADGE": "Editing <%= badge.displayLabel %>",
@@ -27899,7 +27915,7 @@
                 "SPAM_FILTER_LLM": "LLM",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "COMMENT_APPROVAL_HEADING": "Comment Approval",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
                 "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Changing this setting will not affect past comments.",
@@ -27944,7 +27960,8 @@
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -28640,7 +28657,8 @@
                 "LETS_TALK_STATUS_OFFLINE": "Off Hours - Will Reply Next Day",
                 "FIXED_PRICING_LINK": "Fixed pricing also available",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "PAGE_TITLE": "FastComments - Collab Chat Demo",
@@ -31333,7 +31351,7 @@
                 "UPSELL_CAP_AWARD_DESC": "Hand out badges when a contributor helps another reader or lifts the thread.",
                 "UPSELL_REASSURE_BUDGETS": "Daily and monthly budget caps per agent. Hard stop, no surprises on the invoice.",
                 "NO_AGENTS_HEADLINE": "Create your first agent",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "UPSELL_REASSURE_CANCEL": "Pause or delete any agent instantly. Approvals can gate every sensitive action.",
                 "NO_AGENTS_BLANK_AGENT": "Start from scratch",
                 "NO_AGENTS_BROWSE_TEMPLATES": "Browse templates",
@@ -35495,7 +35513,11 @@
                 "SHOPIFY_BUSINESS_FEATURE_4": "Audit logging",
                 "SHOPIFY_BUSINESS_FEATURE_6": "Larger AI agent budgets",
                 "ADV_FEATURE_7": "Branding Removed",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens",
+                "UNLIMITED_NAME": "FastComments Unlimited"
             },
             "badge-edit-dynamic": {
                 "HEADING_EDITING_BADGE": "Editing <%= badge.displayLabel %>",
@@ -39074,7 +39096,7 @@
                 "SPAM_FILTER_LLM": "LLM",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "COMMENT_APPROVAL_HEADING": "Comment Approval",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
                 "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Changing this setting will not affect past comments.",
@@ -39119,7 +39141,8 @@
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -39815,7 +39838,8 @@
                 "LETS_TALK_STATUS_OFFLINE": "Off Hours - Will Reply Next Day",
                 "FIXED_PRICING_LINK": "Fixed pricing also available",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "PAGE_TITLE": "FastComments - Collab Chat Demo",
@@ -42508,7 +42532,7 @@
                 "UPSELL_REASSURE_HEADING": "You stay in control",
                 "UPSELL_CAP_AWARD_TITLE": "Reward the regulars",
                 "UPSELL_REASSURE_CANCEL": "Pause or delete any agent instantly. Approvals can gate every sensitive action.",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "NO_AGENTS_HEADLINE": "Create your first agent",
                 "NO_AGENTS_SUB": "Start from a ready-made template or write a custom personality from scratch. Every agent launches in dry-run so you can watch it work before going live.",
                 "AGENT_LIMIT_BANNER_CTA": "Upgrade plan",
@@ -46659,7 +46683,11 @@
                 "SHOPIFY_BUSINESS_FEATURE_2": "White labeling",
                 "SHOPIFY_BUSINESS_FEATURE_5": "Up to 15 connected sites",
                 "ADV_FEATURE_7": "Branding Removed",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support",
+                "UNLIMITED_NAME": "FastComments Unlimited",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price"
             },
             "badge-edit-dynamic": {
                 "HEADING_EDITING_BADGE": "Editing <%= badge.displayLabel %>",
@@ -50238,7 +50266,7 @@
                 "SPAM_FILTER_LLM": "LLM",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "COMMENT_APPROVAL_HEADING": "Comment Approval",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
                 "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Changing this setting will not affect past comments.",
@@ -50283,7 +50311,8 @@
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -50979,7 +51008,8 @@
                 "LETS_TALK_STATUS_OFFLINE": "Off Hours - Will Reply Next Day",
                 "FIXED_PRICING_LINK": "Fixed pricing also available",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "PAGE_TITLE": "FastComments - Collab Chat Demo",
@@ -53672,7 +53702,7 @@
                 "UPSELL_CAP_AWARD_DESC": "Hand out badges when a contributor helps another reader or lifts the thread.",
                 "UPSELL_REASSURE_DRYRUN": "Every agent starts in dry-run mode so you can watch what it would do before going live.",
                 "NO_AGENTS_HEADLINE": "Create your first agent",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "UPSELL_REASSURE_CANCEL": "Pause or delete any agent instantly. Approvals can gate every sensitive action.",
                 "NO_AGENTS_SUB": "Start from a ready-made template or write a custom personality from scratch. Every agent launches in dry-run so you can watch it work before going live.",
                 "NO_AGENTS_BLANK_AGENT": "Start from scratch",
@@ -57834,7 +57864,11 @@
                 "SHOPIFY_BUSINESS_FOR_WHO": "For high-volume merchants",
                 "SHOPIFY_BUSINESS_FEATURE_7": "Direct developer support",
                 "ADV_FEATURE_7": "Branding Removed",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price",
+                "UNLIMITED_NAME": "FastComments Unlimited",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support"
             },
             "badge-edit-dynamic": {
                 "HEADING_EDITING_BADGE": "Editing <%= badge.displayLabel %>",
@@ -61413,7 +61447,7 @@
                 "SPAM_FILTER_LLM": "LLM",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "COMMENT_APPROVAL_HEADING": "Comment Approval",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
                 "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Changing this setting will not affect past comments.",
@@ -61458,7 +61492,8 @@
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -62154,7 +62189,8 @@
                 "LETS_TALK_STATUS_OFFLINE": "Off Hours - Will Reply Next Day",
                 "FIXED_PRICING_LINK": "Fixed pricing also available",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "PAGE_TITLE": "FastComments - Collab Chat Demo",
@@ -64848,7 +64884,7 @@
                 "UPSELL_REASSURE_CANCEL": "Pause or delete any agent instantly. Approvals can gate every sensitive action.",
                 "UPSELL_REASSURE_BUDGETS": "Daily and monthly budget caps per agent. Hard stop, no surprises on the invoice.",
                 "NO_AGENTS_HEADLINE": "Create your first agent",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "NO_AGENTS_BLANK_AGENT": "Start from scratch",
                 "NO_AGENTS_BROWSE_TEMPLATES": "Browse templates",
                 "NO_AGENTS_SUB": "Start from a ready-made template or write a custom personality from scratch. Every agent launches in dry-run so you can watch it work before going live.",
@@ -68652,7 +68688,11 @@
                 "SHOPIFY_BUSINESS_FEATURE_5": "Up to 15 connected sites",
                 "SHOPIFY_BUSINESS_FEATURE_7": "Direct developer support",
                 "ADV_FEATURE_7": "Branding Removed",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price",
+                "UNLIMITED_NAME": "FastComments Unlimited",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support"
             },
             "amptest": {
                 "PAGE_TITLE": "Hello, AMPs",
@@ -71758,7 +71798,7 @@
                 "SPAM_FILTER_LLM": "LLM",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "COMMENT_APPROVAL_HEADING": "Comment Approval",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
                 "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Changing this setting will not affect past comments.",
@@ -71803,7 +71843,8 @@
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -72422,7 +72463,8 @@
                 "LETS_TALK_STATUS_OFFLINE": "Off Hours - Will Reply Next Day",
                 "FIXED_PRICING_LINK": "Fixed pricing also available",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "privacy-policy": {
                 "PAGE_TITLE": "FastComments - Privacy Policy",
@@ -75337,7 +75379,7 @@
                 "UPSELL_REASSURE_BUDGETS": "Daily and monthly budget caps per agent. Hard stop, no surprises on the invoice.",
                 "UPSELL_CAP_AWARD_DESC": "Hand out badges when a contributor helps another reader or lifts the thread.",
                 "UPSELL_CAP_REPLY_DESC": "Write considered, on-brand replies using your style prompt and the full thread context.",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "UPSELL_REASSURE_CANCEL": "Pause or delete any agent instantly. Approvals can gate every sensitive action.",
                 "NO_AGENTS_HEADLINE": "Create your first agent",
                 "NO_AGENTS_BROWSE_TEMPLATES": "Browse templates",
@@ -79497,7 +79539,11 @@
                 "SHOPIFY_BUSINESS_FEATURE_7": "Direct developer support",
                 "SHOPIFY_BUSINESS_FEATURE_6": "Larger AI agent budgets",
                 "ADV_FEATURE_7": "Branding Removed",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price",
+                "UNLIMITED_NAME": "FastComments Unlimited",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support"
             },
             "badge-edit-dynamic": {
                 "HEADING_EDITING_BADGE": "Editing <%= badge.displayLabel %>",
@@ -83076,7 +83122,7 @@
                 "SPAM_FILTER_LLM": "LLM",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "COMMENT_APPROVAL_HEADING": "Comment Approval",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
                 "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Changing this setting will not affect past comments.",
@@ -83121,7 +83167,8 @@
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -83817,7 +83864,8 @@
                 "LETS_TALK_STATUS_OFFLINE": "Off Hours - Will Reply Next Day",
                 "FIXED_PRICING_LINK": "Fixed pricing also available",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "PAGE_TITLE": "FastComments - Collab Chat Demo",
@@ -86510,7 +86558,7 @@
                 "UPSELL_REASSURE_CANCEL": "Pause or delete any agent instantly. Approvals can gate every sensitive action.",
                 "UPSELL_REASSURE_BUDGETS": "Daily and monthly budget caps per agent. Hard stop, no surprises on the invoice.",
                 "UPSELL_CAP_AWARD_DESC": "Hand out badges when a contributor helps another reader or lifts the thread.",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "NO_AGENTS_HEADLINE": "Create your first agent",
                 "NO_AGENTS_BROWSE_TEMPLATES": "Browse templates",
                 "TAB_AGENTS": "Agents",
@@ -90665,7 +90713,11 @@
                 "SHOPIFY_BUSINESS_FEATURE_5": "Up to 15 connected sites",
                 "SHOPIFY_BUSINESS_FOR_WHO": "For high-volume merchants",
                 "ADV_FEATURE_7": "Branding Removed",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price",
+                "UNLIMITED_NAME": "FastComments Unlimited",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens"
             },
             "badge-edit-dynamic": {
                 "HEADING_EDITING_BADGE": "Editing <%= badge.displayLabel %>",
@@ -94244,7 +94296,7 @@
                 "SPAM_FILTER_LLM": "LLM",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "COMMENT_APPROVAL_HEADING": "Comment Approval",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
                 "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Changing this setting will not affect past comments.",
@@ -94289,7 +94341,8 @@
                 "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Minimum Length for Repeat Check",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -94985,7 +95038,8 @@
                 "LETS_TALK_STATUS_OFFLINE": "Off Hours - Will Reply Next Day",
                 "FIXED_PRICING_LINK": "Fixed pricing also available",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "PAGE_TITLE": "FastComments - Collab Chat Demo",
@@ -97682,7 +97736,7 @@
                 "NO_AGENTS_BLANK_AGENT": "Start from scratch",
                 "NO_AGENTS_SUB": "Start from a ready-made template or write a custom personality from scratch. Every agent launches in dry-run so you can watch it work before going live.",
                 "AGENT_LIMIT_BANNER_CTA": "Upgrade plan",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "NO_AGENTS_HEADLINE": "Create your first agent",
                 "TAB_AGENTS": "Agents",
                 "AGENT_LIMIT_BANNER_HEADING": "You've filled every agent slot on this plan.",
@@ -101832,7 +101886,11 @@
                 "SHOPIFY_BUSINESS_FEATURE_6": "Larger AI agent budgets",
                 "SHOPIFY_BUSINESS_FEATURE_7": "Direct developer support",
                 "ADV_FEATURE_7": "Branding Removed",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens",
+                "UNLIMITED_NAME": "FastComments Unlimited",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support"
             },
             "badge-edit-dynamic": {
                 "HEADING_EDITING_BADGE": "Editing <%= badge.displayLabel %>",
@@ -105411,7 +105469,7 @@
                 "SPAM_FILTER_LLM": "LLM",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "COMMENT_APPROVAL_HEADING": "Comment Approval",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
                 "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Changing this setting will not affect past comments.",
@@ -105456,7 +105514,8 @@
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -106152,7 +106211,8 @@
                 "LETS_TALK_STATUS_OFFLINE": "Off Hours - Will Reply Next Day",
                 "FIXED_PRICING_LINK": "Fixed pricing also available",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "PAGE_TITLE": "FastComments - Collab Chat Demo",
@@ -108845,7 +108905,7 @@
                 "UPSELL_REASSURE_CANCEL": "Pause or delete any agent instantly. Approvals can gate every sensitive action.",
                 "UPSELL_CAP_AWARD_DESC": "Hand out badges when a contributor helps another reader or lifts the thread.",
                 "NO_AGENTS_HEADLINE": "Create your first agent",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "NO_AGENTS_BROWSE_TEMPLATES": "Browse templates",
                 "UPSELL_REASSURE_DRYRUN": "Every agent starts in dry-run mode so you can watch what it would do before going live.",
                 "NO_AGENTS_BLANK_AGENT": "Start from scratch",
@@ -112998,7 +113058,11 @@
                 "SHOPIFY_BUSINESS_FEATURE_7": "Direct developer support",
                 "SHOPIFY_BUSINESS_FEATURE_2": "White labeling",
                 "ADV_FEATURE_7": "Branding Removed",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens",
+                "UNLIMITED_NAME": "FastComments Unlimited",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price"
             },
             "badge-edit-dynamic": {
                 "HEADING_EDITING_BADGE": "Editing <%= badge.displayLabel %>",
@@ -116577,7 +116641,7 @@
                 "SPAM_FILTER_LLM": "LLM",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "COMMENT_APPROVAL_HEADING": "Comment Approval",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
                 "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Changing this setting will not affect past comments.",
@@ -116622,7 +116686,8 @@
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -117318,7 +117383,8 @@
                 "LETS_TALK_STATUS_OFFLINE": "Off Hours - Will Reply Next Day",
                 "FIXED_PRICING_LINK": "Fixed pricing also available",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "PAGE_TITLE": "FastComments - Collab Chat Demo",
@@ -120007,7 +120073,7 @@
                 "UPSELL_CAP_REPLY_DESC": "Write considered, on-brand replies using your style prompt and the full thread context.",
                 "UPSELL_CAP_AWARD_TITLE": "Reward the regulars",
                 "UPSELL_REASSURE_HEADING": "You stay in control",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "UPSELL_CAP_AWARD_DESC": "Hand out badges when a contributor helps another reader or lifts the thread.",
                 "UPSELL_REASSURE_DRYRUN": "Every agent starts in dry-run mode so you can watch what it would do before going live.",
                 "UPSELL_REASSURE_BUDGETS": "Daily and monthly budget caps per agent. Hard stop, no surprises on the invoice.",
@@ -124163,7 +124229,11 @@
                 "SHOPIFY_BUSINESS_FEATURE_7": "Direct developer support",
                 "SHOPIFY_BUSINESS_FEATURE_5": "Up to 15 connected sites",
                 "ADV_FEATURE_7": "Branding Removed",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens",
+                "UNLIMITED_NAME": "FastComments Unlimited"
             },
             "badge-edit-dynamic": {
                 "HEADING_EDITING_BADGE": "Editing <%= badge.displayLabel %>",
@@ -127742,7 +127812,7 @@
                 "SPAM_FILTER_LLM": "LLM",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "COMMENT_APPROVAL_HEADING": "Comment Approval",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
                 "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Changing this setting will not affect past comments.",
@@ -127787,7 +127857,8 @@
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -128483,7 +128554,8 @@
                 "LETS_TALK_STATUS_OFFLINE": "Off Hours - Will Reply Next Day",
                 "FIXED_PRICING_LINK": "Fixed pricing also available",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "PAGE_TITLE": "FastComments - Collab Chat Demo",
@@ -131171,7 +131243,7 @@
                 "UPSELL_CAP_WELCOME_DESC": "Greet first-time commenters, answer onboarding questions, and point them to your community guidelines.",
                 "UPSELL_REASSURE_HEADING": "You stay in control",
                 "UPSELL_CAP_REPLY_DESC": "Write considered, on-brand replies using your style prompt and the full thread context.",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "UPSELL_REASSURE_DRYRUN": "Every agent starts in dry-run mode so you can watch what it would do before going live.",
                 "UPSELL_CAP_AWARD_TITLE": "Reward the regulars",
                 "UPSELL_CAP_AWARD_DESC": "Hand out badges when a contributor helps another reader or lifts the thread.",
@@ -135328,7 +135400,11 @@
                 "SHOPIFY_BUSINESS_FEATURE_4": "Audit logging",
                 "SHOPIFY_BUSINESS_FEATURE_7": "Direct developer support",
                 "ADV_FEATURE_7": "Branding Removed",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens",
+                "UNLIMITED_NAME": "FastComments Unlimited",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price"
             },
             "badge-edit-dynamic": {
                 "HEADING_EDITING_BADGE": "Editing <%= badge.displayLabel %>",
@@ -138907,7 +138983,7 @@
                 "SPAM_FILTER_LLM": "LLM",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "COMMENT_APPROVAL_HEADING": "Comment Approval",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
                 "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Changing this setting will not affect past comments.",
@@ -138952,7 +139028,8 @@
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -139648,7 +139725,8 @@
                 "LETS_TALK_STATUS_ONLINE": "Online Now",
                 "FIXED_PRICING_LINK": "Fixed pricing also available",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "PAGE_TITLE": "FastComments - Collab Chat Demo",
@@ -142337,7 +142415,7 @@
                 "UPSELL_CAP_REPLY_DESC": "Write considered, on-brand replies using your style prompt and the full thread context.",
                 "UPSELL_CAP_AWARD_TITLE": "Reward the regulars",
                 "UPSELL_REASSURE_HEADING": "You stay in control",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "UPSELL_REASSURE_BUDGETS": "Daily and monthly budget caps per agent. Hard stop, no surprises on the invoice.",
                 "UPSELL_REASSURE_CANCEL": "Pause or delete any agent instantly. Approvals can gate every sensitive action.",
                 "UPSELL_CAP_AWARD_DESC": "Hand out badges when a contributor helps another reader or lifts the thread.",
@@ -146493,7 +146571,11 @@
                 "SHOPIFY_BUSINESS_FEATURE_4": "Audit logging",
                 "SHOPIFY_BUSINESS_FEATURE_6": "Larger AI agent budgets",
                 "ADV_FEATURE_7": "Branding Removed",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens",
+                "UNLIMITED_NAME": "FastComments Unlimited",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support"
             },
             "badge-edit-dynamic": {
                 "HEADING_EDITING_BADGE": "Editing <%= badge.displayLabel %>",
@@ -150072,7 +150154,7 @@
                 "SPAM_FILTER_LLM": "LLM",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "COMMENT_APPROVAL_HEADING": "Comment Approval",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
                 "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Changing this setting will not affect past comments.",
@@ -150117,7 +150199,8 @@
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -150813,7 +150896,8 @@
                 "LETS_TALK_STATUS_ONLINE": "Online Now",
                 "FIXED_PRICING_LINK": "Fixed pricing also available",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "PAGE_TITLE": "FastComments - Collab Chat Demo",
@@ -153502,7 +153586,7 @@
                 "UPSELL_CAP_AWARD_DESC": "Hand out badges when a contributor helps another reader or lifts the thread.",
                 "UPSELL_CAP_REPLY_DESC": "Write considered, on-brand replies using your style prompt and the full thread context.",
                 "UPSELL_REASSURE_BUDGETS": "Daily and monthly budget caps per agent. Hard stop, no surprises on the invoice.",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "UPSELL_REASSURE_HEADING": "You stay in control",
                 "UPSELL_CAP_AWARD_TITLE": "Reward the regulars",
                 "UPSELL_REASSURE_CANCEL": "Pause or delete any agent instantly. Approvals can gate every sensitive action.",
@@ -157658,7 +157742,11 @@
                 "SHOPIFY_BUSINESS_FEATURE_6": "Larger AI agent budgets",
                 "SHOPIFY_BUSINESS_FEATURE_7": "Direct developer support",
                 "ADV_FEATURE_7": "Branding Removed",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price",
+                "UNLIMITED_NAME": "FastComments Unlimited",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support"
             },
             "badge-edit-dynamic": {
                 "HEADING_EDITING_BADGE": "Editing <%= badge.displayLabel %>",
@@ -161237,7 +161325,7 @@
                 "SPAM_FILTER_LLM": "LLM",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "COMMENT_APPROVAL_HEADING": "Comment Approval",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
                 "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Changing this setting will not affect past comments.",
@@ -161282,7 +161370,8 @@
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -161978,7 +162067,8 @@
                 "LETS_TALK_STATUS_OFFLINE": "Off Hours - Will Reply Next Day",
                 "FIXED_PRICING_LINK": "Fixed pricing also available",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "PAGE_TITLE": "FastComments - Collab Chat Demo",
@@ -164669,7 +164759,7 @@
                 "UPSELL_REASSURE_BUDGETS": "Daily and monthly budget caps per agent. Hard stop, no surprises on the invoice.",
                 "UPSELL_CAP_AWARD_DESC": "Hand out badges when a contributor helps another reader or lifts the thread.",
                 "UPSELL_REASSURE_HEADING": "You stay in control",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "UPSELL_REASSURE_DRYRUN": "Every agent starts in dry-run mode so you can watch what it would do before going live.",
                 "UPSELL_REASSURE_CANCEL": "Pause or delete any agent instantly. Approvals can gate every sensitive action.",
                 "NO_AGENTS_BLANK_AGENT": "Start from scratch",
@@ -168823,7 +168913,11 @@
                 "SHOPIFY_BUSINESS_FEATURE_7": "Direct developer support",
                 "SHOPIFY_BUSINESS_FEATURE_6": "Larger AI agent budgets",
                 "ADV_FEATURE_7": "Branding Removed",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_NAME": "FastComments Unlimited",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens"
             },
             "badge-edit-dynamic": {
                 "HEADING_EDITING_BADGE": "Editing <%= badge.displayLabel %>",
@@ -172402,7 +172496,7 @@
                 "SPAM_FILTER_LLM": "LLM",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "COMMENT_APPROVAL_HEADING": "Comment Approval",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
                 "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Changing this setting will not affect past comments.",
@@ -172447,7 +172541,8 @@
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -173143,7 +173238,8 @@
                 "LETS_TALK_STATUS_OFFLINE": "Off Hours - Will Reply Next Day",
                 "FIXED_PRICING_LINK": "Fixed pricing also available",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "PAGE_TITLE": "FastComments - Collab Chat Demo",
@@ -175836,7 +175932,7 @@
                 "UPSELL_CAP_AWARD_DESC": "Hand out badges when a contributor helps another reader or lifts the thread.",
                 "NO_AGENTS_BROWSE_TEMPLATES": "Browse templates",
                 "NO_AGENTS_HEADLINE": "Create your first agent",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "UPSELL_REASSURE_DRYRUN": "Every agent starts in dry-run mode so you can watch what it would do before going live.",
                 "NO_AGENTS_SUB": "Start from a ready-made template or write a custom personality from scratch. Every agent launches in dry-run so you can watch it work before going live.",
                 "NO_AGENTS_BLANK_AGENT": "Start from scratch",
@@ -179988,7 +180084,11 @@
                 "SHOPIFY_BUSINESS_FEATURE_7": "Direct developer support",
                 "SHOPIFY_BUSINESS_FEATURE_6": "Larger AI agent budgets",
                 "ADV_FEATURE_7": "Branding Removed",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_NAME": "FastComments Unlimited",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support"
             },
             "badge-edit-dynamic": {
                 "HEADING_EDITING_BADGE": "Editing <%= badge.displayLabel %>",
@@ -183567,7 +183667,7 @@
                 "SPAM_FILTER_LLM": "LLM",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "COMMENT_APPROVAL_HEADING": "Comment Approval",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
                 "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Changing this setting will not affect past comments.",
@@ -183612,7 +183712,8 @@
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -184308,7 +184409,8 @@
                 "LETS_TALK_STATUS_OFFLINE": "Off Hours - Will Reply Next Day",
                 "FIXED_PRICING_LINK": "Fixed pricing also available",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "PAGE_TITLE": "FastComments - Collab Chat Demo",
@@ -187001,7 +187103,7 @@
                 "UPSELL_REASSURE_DRYRUN": "Every agent starts in dry-run mode so you can watch what it would do before going live.",
                 "UPSELL_REASSURE_CANCEL": "Pause or delete any agent instantly. Approvals can gate every sensitive action.",
                 "UPSELL_REASSURE_BUDGETS": "Daily and monthly budget caps per agent. Hard stop, no surprises on the invoice.",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "NO_AGENTS_HEADLINE": "Create your first agent",
                 "NO_AGENTS_SUB": "Start from a ready-made template or write a custom personality from scratch. Every agent launches in dry-run so you can watch it work before going live.",
                 "NO_AGENTS_BLANK_AGENT": "Start from scratch",
@@ -191142,7 +191244,11 @@
                 "SHOPIFY_BUSINESS_FEATURE_4": "Audit logging",
                 "SHOPIFY_BUSINESS_FEATURE_6": "Larger AI agent budgets",
                 "ADV_FEATURE_7": "Branding Removed",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens",
+                "UNLIMITED_NAME": "FastComments Unlimited"
             },
             "badge-edit-dynamic": {
                 "HEADING_EDITING_BADGE": "Editing <%= badge.displayLabel %>",
@@ -194721,7 +194827,7 @@
                 "SPAM_FILTER_LLM": "LLM",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "COMMENT_APPROVAL_HEADING": "Comment Approval",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
                 "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Changing this setting will not affect past comments.",
@@ -194766,7 +194872,8 @@
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -195462,7 +195569,8 @@
                 "LETS_TALK_STATUS_OFFLINE": "Off Hours - Will Reply Next Day",
                 "FIXED_PRICING_LINK": "Fixed pricing also available",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "PAGE_TITLE": "FastComments - Collab Chat Demo",
@@ -198154,7 +198262,7 @@
                 "UPSELL_CAP_REPLY_DESC": "Write considered, on-brand replies using your style prompt and the full thread context.",
                 "UPSELL_REASSURE_BUDGETS": "Daily and monthly budget caps per agent. Hard stop, no surprises on the invoice.",
                 "UPSELL_REASSURE_DRYRUN": "Every agent starts in dry-run mode so you can watch what it would do before going live.",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "NO_AGENTS_BROWSE_TEMPLATES": "Browse templates",
                 "NO_AGENTS_HEADLINE": "Create your first agent",
                 "UPSELL_REASSURE_CANCEL": "Pause or delete any agent instantly. Approvals can gate every sensitive action.",
@@ -202307,7 +202415,11 @@
                 "SHOPIFY_BUSINESS_FEATURE_7": "Direct developer support",
                 "SHOPIFY_BUSINESS_FEATURE_3": "LLM-powered spam detection",
                 "ADV_FEATURE_7": "Branding Removed",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_NAME": "FastComments Unlimited",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price"
             },
             "badge-edit-dynamic": {
                 "HEADING_EDITING_BADGE": "Editing <%= badge.displayLabel %>",
@@ -205886,7 +205998,7 @@
                 "SPAM_FILTER_LLM": "LLM",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "COMMENT_APPROVAL_HEADING": "Comment Approval",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
                 "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Changing this setting will not affect past comments.",
@@ -205931,7 +206043,8 @@
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -206627,7 +206740,8 @@
                 "LETS_TALK_STATUS_ONLINE": "Online Now",
                 "FIXED_PRICING_LINK": "Fixed pricing also available",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "PAGE_TITLE": "FastComments - Collab Chat Demo",
@@ -209320,7 +209434,7 @@
                 "UPSELL_REASSURE_CANCEL": "Pause or delete any agent instantly. Approvals can gate every sensitive action.",
                 "UPSELL_REASSURE_DRYRUN": "Every agent starts in dry-run mode so you can watch what it would do before going live.",
                 "UPSELL_REASSURE_BUDGETS": "Daily and monthly budget caps per agent. Hard stop, no surprises on the invoice.",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "NO_AGENTS_HEADLINE": "Create your first agent",
                 "NO_AGENTS_BROWSE_TEMPLATES": "Browse templates",
                 "NO_AGENTS_BLANK_AGENT": "Start from scratch",
@@ -213472,7 +213586,11 @@
                 "SHOPIFY_BUSINESS_FEATURE_4": "Audit logging",
                 "SHOPIFY_BUSINESS_FEATURE_3": "LLM-powered spam detection",
                 "ADV_FEATURE_7": "Branding Removed",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_NAME": "FastComments Unlimited",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens"
             },
             "badge-edit-dynamic": {
                 "HEADING_EDITING_BADGE": "Editing <%= badge.displayLabel %>",
@@ -217051,7 +217169,7 @@
                 "SPAM_FILTER_LLM": "LLM",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "COMMENT_APPROVAL_HEADING": "Comment Approval",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
                 "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Changing this setting will not affect past comments.",
@@ -217096,7 +217214,8 @@
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -217792,7 +217911,8 @@
                 "LETS_TALK_STATUS_OFFLINE": "Off Hours - Will Reply Next Day",
                 "FIXED_PRICING_LINK": "Fixed pricing also available",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "PAGE_TITLE": "FastComments - Collab Chat Demo",
@@ -220483,7 +220603,7 @@
                 "UPSELL_CAP_AWARD_TITLE": "Reward the regulars",
                 "UPSELL_REASSURE_HEADING": "You stay in control",
                 "NO_AGENTS_HEADLINE": "Create your first agent",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "UPSELL_REASSURE_BUDGETS": "Daily and monthly budget caps per agent. Hard stop, no surprises on the invoice.",
                 "UPSELL_REASSURE_CANCEL": "Pause or delete any agent instantly. Approvals can gate every sensitive action.",
                 "UPSELL_REASSURE_DRYRUN": "Every agent starts in dry-run mode so you can watch what it would do before going live.",
@@ -224637,7 +224757,11 @@
                 "SHOPIFY_BUSINESS_FEATURE_6": "Larger AI agent budgets",
                 "SHOPIFY_BUSINESS_FEATURE_5": "Up to 15 connected sites",
                 "ADV_FEATURE_7": "Branding Removed",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens",
+                "UNLIMITED_NAME": "FastComments Unlimited",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support"
             },
             "badge-edit-dynamic": {
                 "HEADING_EDITING_BADGE": "Editing <%= badge.displayLabel %>",
@@ -228216,7 +228340,7 @@
                 "SPAM_FILTER_LLM": "LLM",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "COMMENT_APPROVAL_HEADING": "Comment Approval",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
                 "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Changing this setting will not affect past comments.",
@@ -228261,7 +228385,8 @@
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -228957,7 +229082,8 @@
                 "LETS_TALK_STATUS_ONLINE": "Online Now",
                 "FIXED_PRICING_LINK": "Fixed pricing also available",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "PAGE_TITLE": "FastComments - Collab Chat Demo",
@@ -231650,7 +231776,7 @@
                 "UPSELL_REASSURE_CANCEL": "Pause or delete any agent instantly. Approvals can gate every sensitive action.",
                 "UPSELL_REASSURE_DRYRUN": "Every agent starts in dry-run mode so you can watch what it would do before going live.",
                 "UPSELL_REASSURE_BUDGETS": "Daily and monthly budget caps per agent. Hard stop, no surprises on the invoice.",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "NO_AGENTS_SUB": "Start from a ready-made template or write a custom personality from scratch. Every agent launches in dry-run so you can watch it work before going live.",
                 "NO_AGENTS_BROWSE_TEMPLATES": "Browse templates",
                 "NO_AGENTS_HEADLINE": "Create your first agent",
@@ -235802,7 +235928,11 @@
                 "SHOPIFY_BUSINESS_FEATURE_5": "Up to 15 connected sites",
                 "SHOPIFY_BUSINESS_FEATURE_7": "Direct developer support",
                 "ADV_FEATURE_7": "Branding Removed",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price",
+                "UNLIMITED_NAME": "FastComments Unlimited",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens"
             },
             "badge-edit-dynamic": {
                 "HEADING_EDITING_BADGE": "Editing <%= badge.displayLabel %>",
@@ -239381,7 +239511,7 @@
                 "SPAM_FILTER_LLM": "LLM",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "COMMENT_APPROVAL_HEADING": "Comment Approval",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
                 "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Changing this setting will not affect past comments.",
@@ -239426,7 +239556,8 @@
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -240122,7 +240253,8 @@
                 "LETS_TALK_STATUS_ONLINE": "Online Now",
                 "FIXED_PRICING_LINK": "Fixed pricing also available",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "PAGE_TITLE": "FastComments - Collab Chat Demo",
@@ -242816,7 +242948,7 @@
                 "UPSELL_REASSURE_CANCEL": "Pause or delete any agent instantly. Approvals can gate every sensitive action.",
                 "UPSELL_REASSURE_DRYRUN": "Every agent starts in dry-run mode so you can watch what it would do before going live.",
                 "NO_AGENTS_HEADLINE": "Create your first agent",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "NO_AGENTS_BROWSE_TEMPLATES": "Browse templates",
                 "NO_AGENTS_BLANK_AGENT": "Start from scratch",
                 "NO_AGENTS_SUB": "Start from a ready-made template or write a custom personality from scratch. Every agent launches in dry-run so you can watch it work before going live.",
@@ -246967,7 +247099,11 @@
                 "SHOPIFY_BUSINESS_FEATURE_5": "Up to 15 connected sites",
                 "SHOPIFY_BUSINESS_FEATURE_7": "Direct developer support",
                 "ADV_FEATURE_7": "Branding Removed",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price",
+                "UNLIMITED_NAME": "FastComments Unlimited",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support"
             },
             "badge-edit-dynamic": {
                 "HEADING_EDITING_BADGE": "Editing <%= badge.displayLabel %>",
@@ -250546,7 +250682,7 @@
                 "SPAM_FILTER_LLM": "LLM",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "COMMENT_APPROVAL_HEADING": "Comment Approval",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
                 "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Changing this setting will not affect past comments.",
@@ -250591,7 +250727,8 @@
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -251287,7 +251424,8 @@
                 "LETS_TALK_STATUS_ONLINE": "Online Now",
                 "FIXED_PRICING_LINK": "Fixed pricing also available",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "PAGE_TITLE": "FastComments - Collab Chat Demo",
@@ -253980,7 +254118,7 @@
                 "UPSELL_REASSURE_DRYRUN": "Every agent starts in dry-run mode so you can watch what it would do before going live.",
                 "UPSELL_REASSURE_BUDGETS": "Daily and monthly budget caps per agent. Hard stop, no surprises on the invoice.",
                 "NO_AGENTS_HEADLINE": "Create your first agent",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "UPSELL_REASSURE_CANCEL": "Pause or delete any agent instantly. Approvals can gate every sensitive action.",
                 "NO_AGENTS_SUB": "Start from a ready-made template or write a custom personality from scratch. Every agent launches in dry-run so you can watch it work before going live.",
                 "NO_AGENTS_BROWSE_TEMPLATES": "Browse templates",
@@ -258132,7 +258270,11 @@
                 "SHOPIFY_BUSINESS_FEATURE_4": "Audit logging",
                 "SHOPIFY_BUSINESS_FEATURE_6": "Larger AI agent budgets",
                 "ADV_FEATURE_7": "Branding Removed",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_NAME": "FastComments Unlimited",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support"
             },
             "badge-edit-dynamic": {
                 "HEADING_EDITING_BADGE": "Editing <%= badge.displayLabel %>",
@@ -261711,7 +261853,7 @@
                 "SPAM_FILTER_LLM": "LLM",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "COMMENT_APPROVAL_HEADING": "Comment Approval",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
                 "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Changing this setting will not affect past comments.",
@@ -261756,7 +261898,8 @@
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -262452,7 +262595,8 @@
                 "LETS_TALK_STATUS_OFFLINE": "Off Hours - Will Reply Next Day",
                 "FIXED_PRICING_LINK": "Fixed pricing also available",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "PAGE_TITLE": "FastComments - Collab Chat Demo",
@@ -265142,7 +265286,7 @@
                 "UPSELL_CAP_AWARD_TITLE": "Reward the regulars",
                 "UPSELL_CAP_AWARD_DESC": "Hand out badges when a contributor helps another reader or lifts the thread.",
                 "UPSELL_REASSURE_HEADING": "You stay in control",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "UPSELL_REASSURE_DRYRUN": "Every agent starts in dry-run mode so you can watch what it would do before going live.",
                 "UPSELL_REASSURE_BUDGETS": "Daily and monthly budget caps per agent. Hard stop, no surprises on the invoice.",
                 "UPSELL_REASSURE_CANCEL": "Pause or delete any agent instantly. Approvals can gate every sensitive action.",
@@ -269279,7 +269423,11 @@
                 "SHOPIFY_BUSINESS_FOR_WHO": "For high-volume merchants",
                 "SHOPIFY_BUSINESS_FEATURE_7": "Direct developer support",
                 "ADV_FEATURE_7": "Branding Removed",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens",
+                "UNLIMITED_NAME": "FastComments Unlimited"
             },
             "badge-edit-dynamic": {
                 "HEADING_EDITING_BADGE": "Editing <%= badge.displayLabel %>",
@@ -272858,7 +273006,7 @@
                 "SPAM_FILTER_LLM": "LLM",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "COMMENT_APPROVAL_HEADING": "Comment Approval",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
                 "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Changing this setting will not affect past comments.",
@@ -272903,7 +273051,8 @@
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -273599,7 +273748,8 @@
                 "LETS_TALK_STATUS_OFFLINE": "Off Hours - Will Reply Next Day",
                 "FIXED_PRICING_LINK": "Fixed pricing also available",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "PAGE_TITLE": "FastComments - Collab Chat Demo",
@@ -276272,7 +276422,7 @@
                 "UPSELL_CAP_WELCOME_DESC": "Greet first-time commenters, answer onboarding questions, and point them to your community guidelines.",
                 "UPSELL_REASSURE_CANCEL": "Pause or delete any agent instantly. Approvals can gate every sensitive action.",
                 "UPSELL_REASSURE_BUDGETS": "Daily and monthly budget caps per agent. Hard stop, no surprises on the invoice.",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "NO_AGENTS_BROWSE_TEMPLATES": "Browse templates",
                 "NO_AGENTS_BLANK_AGENT": "Start from scratch",
                 "NO_AGENTS_SUB": "Start from a ready-made template or write a custom personality from scratch. Every agent launches in dry-run so you can watch it work before going live.",
@@ -280443,7 +280593,11 @@
                 "SHOPIFY_BUSINESS_FEATURE_4": "Audit logging",
                 "SHOPIFY_BUSINESS_FEATURE_7": "Direct developer support",
                 "ADV_FEATURE_7": "Branding Removed",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens",
+                "UNLIMITED_NAME": "FastComments Unlimited",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price"
             },
             "badge-edit-dynamic": {
                 "HEADING_EDITING_BADGE": "Editing <%= badge.displayLabel %>",
@@ -284022,7 +284176,7 @@
                 "SPAM_FILTER_LLM": "LLM",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "COMMENT_APPROVAL_HEADING": "Comment Approval",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
                 "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Changing this setting will not affect past comments.",
@@ -284067,7 +284221,8 @@
                 "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comments shorter than this many characters are not checked for repeats. Leave at 0 to check every comment (recommended, catches spam like repeated single characters). Increase this (e.g. to 10) if you run webinars or Q&A where short repeated comments like \"yes\" or \"no\" are expected.",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -284763,7 +284918,8 @@
                 "LETS_TALK_STATUS_OFFLINE": "Off Hours - Will Reply Next Day",
                 "FIXED_PRICING_LINK": "Fixed pricing also available",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "PAGE_TITLE": "FastComments - Collab Chat Demo",
@@ -287462,7 +287618,7 @@
                 "NO_AGENTS_HEADLINE": "Create your first agent",
                 "NO_AGENTS_BLANK_AGENT": "Start from scratch",
                 "NO_AGENTS_BROWSE_TEMPLATES": "Browse templates",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "AGENT_LIMIT_BANNER_SUB": "Upgrade to add more agents, or edit an existing one.",
                 "TAB_ANALYTICS": "Analytics",
                 "TAB_AGENTS": "Agents",
@@ -291648,7 +291804,11 @@
                 "FLEX_PROPERTY_SSO_ADMINS": "SSO Admin(s)",
                 "FLEX_PROPERTY_CHATGPT": "AI Tokens",
                 "FLEX_PROPERTY_SSO_MODERATORS": "SSO Moderator(s)",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_NAME": "FastComments Unlimited",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support"
             },
             "packages-bigcommerce": {
                 "BIGCOMMERCE_STARTER_FEATURE_1": "Comments on every product page",
@@ -294894,7 +295054,7 @@
                 "UPSELL_CAP_REPLY_DESC": "Write considered, on-brand replies using your style prompt and the full thread context.",
                 "UPSELL_CAP_WELCOME_DESC": "Greet first-time commenters, answer onboarding questions, and point them to your community guidelines.",
                 "UPSELL_REASSURE_BUDGETS": "Daily and monthly budget caps per agent. Hard stop, no surprises on the invoice.",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "NO_AGENTS_BROWSE_TEMPLATES": "Browse templates",
                 "NO_AGENTS_BLANK_AGENT": "Start from scratch",
                 "UPSELL_REASSURE_CANCEL": "Pause or delete any agent instantly. Approvals can gate every sensitive action.",
@@ -298004,7 +298164,7 @@
                 "LLM_MODEL_GLM": "GLM 5.2 (DeepInfra)",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "LLM_CONTEXT_LABEL": "Additional LLM Context (Optional)",
                 "LLM_CONTEXT_PLACEHOLDER": "E.g., 'We are a gaming forum, references to violence are usually in-game discussion'",
                 "TRY_AI_AGENTS_MESSAGE": "Try using <a href=\"/auth/my-account/ai-agents\">AI Agents</a> for moderation which can provide a better experience.",
@@ -298043,7 +298203,8 @@
                 "COPY_TO_SUB_TENANTS_LABEL": "Copy to Sub Tenants",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -299359,7 +299520,8 @@
                 "LETS_TALK_STATUS_ONLINE": "Online Now",
                 "LETS_TALK_STATUS_OFFLINE": "Off Hours - Will Reply Next Day",
                 "LETS_TALK_HUMAN_MODERATION": "Need humans on the queue? Ask about <a href=\"/human-moderation\">Human Moderation Services</a>: our moderators work your queue, in your dashboard, under your guidelines.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "HEADING_BOLD": "Demo",
@@ -303495,7 +303657,11 @@
                 "FLEX_PROPERTY_SMALL_WIDGETS_CREDITS": "Small Widgets Credits",
                 "FLEX_PROPERTY_SSO_MODERATORS": "SSO Moderator(s)",
                 "FLEX_PROPERTY_SSO_ADMINS": "SSO Admin(s)",
-                "BUSINESS_NAME": "FastComments Business"
+                "BUSINESS_NAME": "FastComments Business",
+                "UNLIMITED_FOR_WHO": "No Limits, One Flat Price",
+                "UNLIMITED_NAME": "FastComments Unlimited",
+                "UNLIMITED_FEATURE_2": "SSO & SAML Access & Support",
+                "UNLIMITED_FEATURE_1": "Unlimited AI Agents & AI Tokens"
             },
             "packages-bigcommerce": {
                 "BIGCOMMERCE_STARTER_NAME": "BigCommerce Starter",
@@ -307034,7 +307200,7 @@
                 "UPSELL_CAP_REPLY_DESC": "Write considered, on-brand replies using your style prompt and the full thread context.",
                 "UPSELL_REASSURE_BUDGETS": "Daily and monthly budget caps per agent. Hard stop, no surprises on the invoice.",
                 "UPSELL_REASSURE_CANCEL": "Pause or delete any agent instantly. Approvals can gate every sensitive action.",
-                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Plus and Business plans.",
+                "UPSELL_PLAN_FOOTER": "Available on the Flex, Pro, Unlimited, Plus and Business plans.",
                 "HUMAN_MODERATION_NOTE": "Need people on the queue? FastComments also offers <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Human Moderation Services</a>: our moderators work alongside your AI agents under your guidelines.",
                 "NO_AGENTS_HEADLINE": "Create your first agent",
                 "NO_AGENTS_BROWSE_TEMPLATES": "Browse templates",
@@ -310199,7 +310365,7 @@
                 "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Select an LLM option for AI-powered spam detection (billed $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1M tokens). Only non-obvious spam is sent to the LLM to reduce costs.",
                 "SPAM_FILTER_DESCRIPTION_BAYES": "With Naïve Bayes, you can use the spam filter everyone else uses, or isolate your spam filter training to just your tenant. Both continuously learn.",
                 "TRY_AI_AGENTS_MESSAGE": "Try using <a href=\"/auth/my-account/ai-agents\">AI Agents</a> for moderation which can provide a better experience.",
-                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex (custom packages available).",
+                "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-based spam detection is available for Flex and Unlimited (custom packages available).",
                 "LLM_CONTEXT_LABEL": "Additional LLM Context (Optional)",
                 "LLM_CONTEXT_PLACEHOLDER": "E.g., 'We are a gaming forum, references to violence are usually in-game discussion'",
                 "AUTO_APPROVE_COMMENTS_LABEL": "Automatically Approve Comments",
@@ -310237,7 +310403,8 @@
                 "COPY_TO_SUB_TENANTS_DESCRIPTION": "Checking this will copy the settings to all sub tenants.",
                 "AUTO_REMOVE_UNVERIFIED_LABEL": "Automatically Remove Unverified Comments",
                 "LLM_MODEL_GLM_LATEST": "z.ai GLM (latest)",
-                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)"
+                "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (latest)",
+                "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Select an LLM option for AI-powered spam detection, included in your plan. Only non-obvious spam is sent to the LLM."
             },
             "my-account-moderate-comments-settings-update-failure": {
                 "PAGE_TITLE": "Settings Not Updated",
@@ -311744,7 +311911,8 @@
                 "LETS_TALK_STATUS_ONLINE": "Online Now",
                 "LETS_TALK_STATUS_OFFLINE": "Off Hours - Will Reply Next Day",
                 "LETS_TALK_DESCRIPTION": "Ready to build social features into your app, or add live commenting to a news site? We're ready to jump in your Slack and work with you.",
-                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages."
+                "DESCRIPTION_PLANS_ALL": "No upfront commitment. Try Flex for 30 days and see what your cost would be before paying. <a href=\"/contact-us\">Contact Us</a> for custom packages.",
+                "VALUE_UNLIMITED": "Unlimited"
             },
             "product-demo-collab-chat": {
                 "PAGE_TITLE": "FastComments - Collab Chat Demo",

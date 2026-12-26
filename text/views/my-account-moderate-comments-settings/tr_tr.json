@@ -20,7 +20,7 @@
     "SPAM_FILTER_LLM": "LLM",
     "SPAM_FILTER_DESCRIPTION_BAYES": "Naive Bayes algoritmasıyla, herkesin kullandığı spam filtresini kullanabilir veya spam filtresi eğitimini yalnızca kendi hesabınıza özel olarak sınırlandırabilirsiniz. Her iki durumda da sürekli öğrenme gerçekleşir.",
     "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Yapay zeka destekli spam tespiti için bir LLM seçeneği belirleyin (1 milyon token başına <%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> $ ücretlendirilir). Maliyetleri düşürmek için yalnızca belirgin olmayan spam yorumlar LLM'ye gönderilir.",
-    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "Flex için LLM tabanlı spam tespiti mevcuttur (özel paketler de bulunmaktadır).",
+    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "Flex ve Unlimited için LLM tabanlı spam tespiti mevcuttur (özel paketler de bulunmaktadır).",
     "COMMENT_APPROVAL_HEADING": "Yorum Onayı",
     "AUTO_APPROVE_COMMENTS_LABEL": "Yorumları Otomatik Olarak Onayla",
     "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Bu ayarı değiştirmek önceki yorumları etkilemeyecektir.",
@@ -60,5 +60,6 @@
     "REPEAT_COMMENT_MIN_LENGTH_LABEL": "Tekrar Kontrolü İçin Minimum Uzunluk",
     "HUMAN_MODERATION_NOTE": "Sıranızın başında insanlara mı ihtiyacınız var? FastComments ayrıca <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">İnsan Moderasyon Hizmetleri</a> de sunuyor: moderatörlerimiz, sizin yönergeleriniz doğrultusunda yapay zeka ajanlarınızla birlikte çalışır.",
     "LLM_MODEL_GLM_LATEST": "z.ai GLM (en son sürüm)",
-    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (en son sürüm)"
+    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (en son sürüm)",
+    "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Planınıza dahil olan yapay zeka destekli spam tespiti için bir LLM seçeneği belirleyin. Yalnızca belirgin olmayan spam yorumlar LLM'ye gönderilir."
 }

@@ -22,7 +22,7 @@
     "SPAM_FILTER_DESCRIPTION_BAYES": "Uz naivni Bajesov klasifikator možete koristiti filter za spam koji koriste svi ostali ili ograničiti obuku filtera za spam samo na svoj nalog. Oba neprekidno uče.",
     "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Izaberite LLM opciju za detekciju spama pomoću veštačke inteligencije (naplaćuje se <%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> USD po milionu tokena). Samo neočigledan spam se šalje LLM-u radi smanjenja troškova.",
     "TRY_AI_AGENTS_MESSAGE": "Pokušajte da koristite <a href=\"/auth/my-account/ai-agents\">AI agente</a> za moderiranje, što može pružiti bolje iskustvo.",
-    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "Detekcija spama zasnovana na LLM-u je dostupna za Flex (dostupni su prilagođeni paketi).",
+    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "Detekcija spama zasnovana na LLM-u je dostupna za Flex i Unlimited (dostupni su prilagođeni paketi).",
     "LLM_CONTEXT_LABEL": "Dodatni LLM kontekst (opciono)",
     "LLM_CONTEXT_PLACEHOLDER": "Npr. „Mi smo forum za igre, reference na nasilje su obično deo diskusije u igri“",
     "LLM_CONTEXT_DESCRIPTION": "Navedite dodatni kontekst kako biste pomogli LLM-u da donosi bolje odluke o otkrivanju spama na vašem sajtu.",
@@ -60,5 +60,6 @@
     "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Komentari kraći od ovog broja znakova se ne proveravaju na ponavljanja. Ostavite na 0 da biste proverili svaki komentar (preporučeno, hvata spam kao ponovljene pojedinačne znakove). Povećajte ovo (npr. na 10) ako vodite vebinare ili sesije pitanja i odgovora gde se očekuju kratki ponovljeni komentari poput „da“ ili „ne“.",
     "HUMAN_MODERATION_NOTE": "Potrebni su vam ljudi za red čekanja? FastComments takođe nudi <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Usluge ljudske moderacije</a>: naši moderatori rade zajedno sa vašim AI agentima prema vašim smernicama.",
     "LLM_MODEL_GLM_LATEST": "z.ai GLM (najnoviji)",
-    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (najnoviji)"
+    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (najnoviji)",
+    "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Izaberite LLM opciju za detekciju spama pomoću veštačke inteligencije, uključenu u vaš plan. Samo neočigledan spam se šalje LLM-u."
 }

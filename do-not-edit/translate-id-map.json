@@ -87,7 +87,7 @@
         "tenant-traffic-tile": 6,
         "tenant-users-online-tile": 7,
         "undo-toast": 4,
-        "packages": 79,
+        "packages": 83,
         "amptest": 2,
         "auth-login-link-failure": 5,
         "auth-my-account-integration-confirm": 16,
@@ -228,7 +228,7 @@
         "my-account-moderate-comments-moderator-edit": 18,
         "my-account-moderate-comments-moderator-select-tenant": 7,
         "my-account-moderate-comments-moderators": 29,
-        "my-account-moderate-comments-settings": 67,
+        "my-account-moderate-comments-settings": 68,
         "my-account-moderate-comments-settings-update-failure": 5,
         "my-account-moderate-comments-settings-update-success": 4,
         "my-account-moderate-comments-thread": 4,
@@ -267,7 +267,7 @@
         "notification-opt-out-comment-success": 5,
         "pending-tenant-signup-success": 11,
         "pricing-calculator-tier": 7,
-        "pricing-v2": 70,
+        "pricing-v2": 71,
         "privacy-policy": 113,
         "product-demo-collab-chat": 33,
         "product-demo-image-chat": 15,
@@ -2502,7 +2502,11 @@
         "t76": "MINI_NAME",
         "t77": "PLUS_NAME",
         "t78": "PLUS_FOR_WHO",
-        "t79": "BUSINESS_NAME"
+        "t79": "BUSINESS_NAME",
+        "t80": "UNLIMITED_NAME",
+        "t81": "UNLIMITED_FOR_WHO",
+        "t82": "UNLIMITED_FEATURE_1",
+        "t83": "UNLIMITED_FEATURE_2"
     },
     "amptest": {
         "t1": "PAGE_TITLE",
@@ -6575,7 +6579,8 @@
         "t64": "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION",
         "t65": "HUMAN_MODERATION_NOTE",
         "t66": "LLM_MODEL_GLM_LATEST",
-        "t67": "LLM_MODEL_DEEPSEEK_LATEST"
+        "t67": "LLM_MODEL_DEEPSEEK_LATEST",
+        "t68": "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED"
     },
     "my-account-moderate-comments-settings-update-failure": {
         "t1": "PAGE_TITLE",
@@ -7535,7 +7540,8 @@
         "t67": "PRICING_CURRENCY_APPLY",
         "t68": "PRICING_REGIONAL_NOTE",
         "t69": "PRICING_FLEX_FX_NOTE",
-        "t70": "DESCRIPTION_PLANS_ALL"
+        "t70": "DESCRIPTION_PLANS_ALL",
+        "t71": "VALUE_UNLIMITED"
     },
     "privacy-policy": {
         "t1": "PAGE_TITLE",

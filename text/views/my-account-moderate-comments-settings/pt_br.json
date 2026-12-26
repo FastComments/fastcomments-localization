@@ -20,7 +20,7 @@
     "SPAM_FILTER_LLM": "LLM",
     "SPAM_FILTER_DESCRIPTION_BAYES": "Com o Naïve Bayes, você pode usar o filtro de spam que todos usam ou isolar o treinamento do seu filtro de spam apenas para o seu tenant. Ambos aprendem continuamente.",
     "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Selecione uma opção de LLM para detecção de spam com inteligência artificial (cobrado a US$<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> por 1 milhão de tokens). Somente spam não óbvio é enviado para o LLM para reduzir custos.",
-    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "A detecção de spam baseada em LLM está disponível para Flex (pacotes personalizados disponíveis).",
+    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "A detecção de spam baseada em LLM está disponível para Flex e Unlimited (pacotes personalizados disponíveis).",
     "COMMENT_APPROVAL_HEADING": "Aprovação de comentários",
     "AUTO_APPROVE_COMMENTS_LABEL": "Aprovar comentários automaticamente",
     "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Alterar essa configuração não afetará os comentários anteriores.",
@@ -60,5 +60,6 @@
     "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Comentários com menos caracteres do que este valor não são verificados quanto a repetições. Deixe em 0 para verificar todos os comentários (recomendado, pois detecta spam, como caracteres únicos repetidos). Aumente esse valor (por exemplo, para 10) se você realiza webinars ou sessões de perguntas e respostas onde comentários curtos e repetidos, como \"sim\" ou \"não\", são esperados.",
     "HUMAN_MODERATION_NOTE": "Precisa de pessoas na fila? A FastComments também oferece <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Serviços de Moderação Humana</a>: nossos moderadores trabalham em conjunto com seus agentes de IA, seguindo suas diretrizes.",
     "LLM_MODEL_GLM_LATEST": "z.ai GLM (mais recente)",
-    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (mais recente)"
+    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (mais recente)",
+    "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Selecione uma opção de LLM para detecção de spam com inteligência artificial, incluída no seu plano. Somente spam não óbvio é enviado para o LLM."
 }

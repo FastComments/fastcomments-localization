@@ -20,7 +20,7 @@
     "SPAM_FILTER_LLM": "LLM",
     "SPAM_FILTER_DESCRIPTION_BAYES": "Z Naïve Bayes lahko uporabite filter spama, ki ga uporabljajo vsi ostali, ali pa učenje filtra spama omejite samo na svoj račun. Oba se nenehno učita.",
     "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Izberite možnost LLM za zaznavanje spama z umetno inteligenco (zaračunava se <%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> USD na 1 milijon žetonov). Zaradi nižjih stroškov se LLM-u pošilja samo spam, ki ni očiten.",
-    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "Za Flex je na voljo zaznavanje spama na osnovi LLM (na voljo so tudi paketi po meri).",
+    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "Za Flex in Unlimited je na voljo zaznavanje spama na osnovi LLM (na voljo so tudi paketi po meri).",
     "COMMENT_APPROVAL_HEADING": "Odobritev komentarjev",
     "AUTO_APPROVE_COMMENTS_LABEL": "Samodejno odobri komentarje",
     "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Sprememba te nastavitve ne bo vplivala na pretekle komentarje.",
@@ -60,5 +60,6 @@
     "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Komentarji, krajši od tega števila znakov, se ne preverjajo glede ponovitev. Pustite na 0, da preverite vsak komentar (priporočeno, zazna spam, kot so ponavljajoči se posamezni znaki). Povečajte to (npr. na 10), če izvajate spletne seminarje ali vprašanja in odgovore, kjer se pričakujejo kratki ponavljajoči se komentarji, kot sta »da« ali »ne«.",
     "HUMAN_MODERATION_NOTE": "Potrebujete ljudi za čakalno vrsto? FastComments ponuja tudi <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Storitve človeškega moderiranja</a>: naši moderatorji delajo skupaj z vašimi agenti umetne inteligence v skladu z vašimi smernicami.",
     "LLM_MODEL_GLM_LATEST": "z.ai GLM (najnovejši)",
-    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (najnovejši)"
+    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (najnovejši)",
+    "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Izberite možnost LLM za zaznavanje spama z umetno inteligenco (vključeno v vaš paket). LLM-u se pošilja samo spam, ki ni očiten."
 }

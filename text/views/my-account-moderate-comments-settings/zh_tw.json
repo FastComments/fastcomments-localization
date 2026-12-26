@@ -20,7 +20,7 @@
     "SPAM_FILTER_LLM": "LLM",
     "SPAM_FILTER_DESCRIPTION_BAYES": "使用樸素貝葉斯時，您可以採用所有人共用的垃圾評論過濾器，也可以將垃圾評論過濾器的訓練範圍限定在您自己的租戶內。兩種方式都會持續學習。",
     "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "選擇 LLM 選項以啟用 AI 驅動的垃圾評論偵測（按每百萬個詞元收費 $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %>）。為降低成本，僅將非明顯垃圾評論發送至 LLM。",
-    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "基於 LLM 的垃圾評論偵測適用於 Flex 方案（也可提供客製化方案）。",
+    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "基於 LLM 的垃圾評論偵測適用於 Flex 和 Unlimited 方案（也可提供客製化方案）。",
     "COMMENT_APPROVAL_HEADING": "評論核准",
     "AUTO_APPROVE_COMMENTS_LABEL": "自動核准評論",
     "AUTO_APPROVE_COMMENTS_DESCRIPTION": "更改此設定不會影響先前的評論。",
@@ -60,5 +60,6 @@
     "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "少於此字元數的評論將不會進行重複檢查。建議將此值設為 0 以檢查每則評論（可偵測重複的單一字元等垃圾評論）。如果您舉辦網路研討會或問答環節，預計會出現「是」或「否」等簡短的重複評論，請增加此值（例如設為 10）。",
     "HUMAN_MODERATION_NOTE": "需要人工審核嗎？FastComments 也提供<a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">人工審核服務</a>：我們的版主將依照您的準則與您的 AI 代理協同運作。",
     "LLM_MODEL_GLM_LATEST": "z.ai GLM（最新版）",
-    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek（最新版）"
+    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek（最新版）",
+    "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "選擇 LLM 選項以啟用 AI 驅動的垃圾評論偵測（已包含在您的方案中）。僅將非明顯垃圾評論發送至 LLM。"
 }

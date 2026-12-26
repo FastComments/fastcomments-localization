@@ -22,7 +22,7 @@
     "SPAM_FILTER_DESCRIPTION_BAYES": "使用朴素贝叶斯时，您可以采用所有人共用的垃圾评论过滤器，也可以将垃圾评论过滤器的训练范围限定在您自己的租户内。两种方式都会持续学习。",
     "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "选择 LLM 选项以启用 AI 驱动的垃圾评论检测（按每百万个令牌收费 $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %>）。为降低成本，仅将非明显垃圾评论发送至 LLM。",
     "TRY_AI_AGENTS_MESSAGE": "尝试使用<a href=\"/auth/my-account/ai-agents\">AI 智能体</a>进行审核，这可以提供更好的体验。",
-    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "基于 LLM 的垃圾评论检测适用于 Flex 套餐（也可提供定制套餐）。",
+    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "基于 LLM 的垃圾评论检测适用于 Flex 和 Unlimited 套餐（也可提供定制套餐）。",
     "LLM_CONTEXT_LABEL": "LLM 附加背景信息（可选）",
     "LLM_CONTEXT_PLACEHOLDER": "例如：“我们是一个游戏论坛，提及暴力的内容通常是在讨论游戏”",
     "LLM_CONTEXT_DESCRIPTION": "提供更多背景信息，以帮助 LLM 更好地检测您网站的垃圾评论。",
@@ -60,5 +60,6 @@
     "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "少于此字符数的评论将不会进行重复检查。建议将此值设为 0 以检查每条评论（可检测重复的单个字符等垃圾评论）。如果您举办网络研讨会或问答环节，预计会出现“是”或“否”等简短的重复评论，请增加此值（例如设为 10）。",
     "HUMAN_MODERATION_NOTE": "需要人工审核吗？FastComments 还提供<a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">人工审核服务</a>：我们的版主将按照您的准则与您的 AI 代理协同工作。",
     "LLM_MODEL_GLM_LATEST": "z.ai GLM（最新版）",
-    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek（最新版）"
+    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek（最新版）",
+    "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "选择 LLM 选项以启用 AI 驱动的垃圾评论检测（已包含在您的套餐中）。仅将非明显垃圾评论发送至 LLM。"
 }

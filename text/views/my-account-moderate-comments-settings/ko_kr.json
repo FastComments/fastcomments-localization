@@ -20,7 +20,7 @@
     "SPAM_FILTER_LLM": "LLM",
     "SPAM_FILTER_DESCRIPTION_BAYES": "나이브 베이즈를 사용하면 다른 모든 사용자와 공유하는 스팸 필터를 사용하거나, 스팸 필터 학습을 내 테넌트로만 분리할 수 있습니다. 두 방식 모두 지속적으로 학습합니다.",
     "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "AI 기반 스팸 감지 기능을 사용하려면 LLM 옵션을 선택하세요(토큰 100만 개당 $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> 청구). 비용 절감을 위해 스팸 여부가 명확하지 않은 댓글만 LLM으로 전송됩니다.",
-    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "Flex에서는 LLM 기반 스팸 감지 기능을 사용할 수 있습니다(맞춤형 패키지 제공).",
+    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "Flex 및 Unlimited에서는 LLM 기반 스팸 감지 기능을 사용할 수 있습니다(맞춤형 패키지 제공).",
     "COMMENT_APPROVAL_HEADING": "댓글 승인",
     "AUTO_APPROVE_COMMENTS_LABEL": "댓글 자동 승인",
     "AUTO_APPROVE_COMMENTS_DESCRIPTION": "이 설정을 변경해도 이전에 남긴 댓글에는 영향을 미치지 않습니다.",
@@ -60,5 +60,6 @@
     "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "이 글자 수보다 짧은 댓글은 반복 여부를 확인하지 않습니다. 모든 댓글을 확인하려면 값을 0으로 설정하세요(반복되는 단일 문자와 같은 스팸을 잡아낼 수 있으므로 권장). 웨비나나 Q&A처럼 \"예\" 또는 \"아니오\"와 같이 짧은 댓글이 반복될 것으로 예상되는 경우에는 이 값을 늘리세요(예: 10).",
     "HUMAN_MODERATION_NOTE": "대기열에 사람이 필요하신가요? FastComments는 <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">휴먼 모더레이션 서비스</a>도 제공합니다. 저희 모더레이터가 고객님의 가이드라인에 따라 고객님의 AI 에이전트와 함께 작업합니다.",
     "LLM_MODEL_GLM_LATEST": "z.ai GLM (최신)",
-    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (최신)"
+    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (최신)",
+    "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "요금제에 포함된 AI 기반 스팸 감지 기능을 사용하려면 LLM 옵션을 선택하세요. 스팸 여부가 명확하지 않은 댓글만 LLM으로 전송됩니다."
 }

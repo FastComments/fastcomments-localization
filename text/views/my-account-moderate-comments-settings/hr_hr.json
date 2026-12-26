@@ -20,7 +20,7 @@
     "SPAM_FILTER_LLM": "LLM",
     "SPAM_FILTER_DESCRIPTION_BAYES": "S Naïve Bayesom možete koristiti filter spama koji koriste svi ostali ili ograničiti obuku filtra spama samo na svoj račun. Oba kontinuirano uče.",
     "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Odaberite LLM opciju za otkrivanje spama pokretano umjetnom inteligencijom (naplaćuje se <%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> USD po milijunu tokena). Radi smanjenja troškova LLM-u se šalje samo spam koji nije očit.",
-    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "Detekcija spama temeljena na LLM-u dostupna je za Flex (dostupni su prilagođeni paketi).",
+    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "Detekcija spama temeljena na LLM-u dostupna je za Flex i Unlimited (dostupni su prilagođeni paketi).",
     "COMMENT_APPROVAL_HEADING": "Odobrenje komentara",
     "AUTO_APPROVE_COMMENTS_LABEL": "Automatski odobri komentare",
     "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Promjena ove postavke neće utjecati na prethodne komentare.",
@@ -60,5 +60,6 @@
     "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Komentari kraći od ovog broja znakova ne provjeravaju se na ponavljanja. Ostavite na 0 da biste provjerili svaki komentar (preporučeno, hvata spam poput ponovljenih pojedinačnih znakova). Povećajte ovo (npr. na 10) ako održavate webinare ili pitanja i odgovore gdje se očekuju kratki ponovljeni komentari poput \"da\" ili \"ne\".",
     "HUMAN_MODERATION_NOTE": "Trebate ljude za red čekanja? FastComments također nudi <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Usluge ljudske moderacije</a>: naši moderatori rade uz vaše AI agente prema vašim smjernicama.",
     "LLM_MODEL_GLM_LATEST": "z.ai GLM (najnoviji)",
-    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (najnoviji)"
+    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (najnoviji)",
+    "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Odaberite LLM opciju za otkrivanje spama pokretano umjetnom inteligencijom, uključeno u vaš plan. LLM-u se šalje samo spam koji nije očit."
 }

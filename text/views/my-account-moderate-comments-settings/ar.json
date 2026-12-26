@@ -21,7 +21,7 @@
     "LLM_MODEL_LABEL": "نموذج LLM",
     "SPAM_FILTER_DESCRIPTION_BAYES": "مع Naïve Bayes، يمكنك استخدام فلتر الرسائل المزعجة الذي يستخدمه الجميع، أو عزل تدريب الفلتر ليقتصر على حسابك فقط. كلاهما يتعلم باستمرار.",
     "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "اختر أحد خيارات LLM لاكتشاف الرسائل المزعجة بالذكاء الاصطناعي (بتكلفة $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> لكل مليون رمز). لا يُرسَل إلى LLM إلا ما لا يكون واضحًا أنه رسالة مزعجة، لتقليل التكاليف.",
-    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "اكتشاف الرسائل المزعجة المعتمد على LLM متاح لباقة Flex (تتوفر باقات مخصصة).",
+    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "اكتشاف الرسائل المزعجة المعتمد على LLM متاح لباقتي Flex وUnlimited (تتوفر باقات مخصصة).",
     "LLM_CONTEXT_LABEL": "سياق إضافي لـ LLM (اختياري)",
     "LLM_CONTEXT_PLACEHOLDER": "مثال: 'نحن منتدى ألعاب، والإشارات إلى العنف تكون عادةً نقاشًا داخل اللعبة'",
     "TRY_AI_AGENTS_MESSAGE": "جرب استخدام <a href=\"/auth/my-account/ai-agents\">وكلاء الذكاء الاصطناعي</a> للإشراف، مما قد يوفر تجربة أفضل.",
@@ -60,5 +60,6 @@
     "COPY_TO_SUB_TENANTS_LABEL": "نسخ إلى الحسابات الفرعية",
     "HUMAN_MODERATION_NOTE": "هل تحتاج إلى مشرفين بشريين لقائمة الانتظار؟ تقدم FastComments أيضًا <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">خدمات الإشراف البشري</a>: يعمل مشرفونا جنبًا إلى جنب مع وكلاء الذكاء الاصطناعي الخاصين بك وفقًا لإرشاداتك.",
     "LLM_MODEL_GLM_LATEST": "z.ai GLM (الأحدث)",
-    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (الأحدث)"
+    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (الأحدث)",
+    "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "اختر أحد خيارات LLM لاكتشاف الرسائل المزعجة بالذكاء الاصطناعي (مشمول في باقتك). لا يُرسَل إلى LLM إلا ما لا يكون واضحًا أنه رسالة مزعجة."
 }

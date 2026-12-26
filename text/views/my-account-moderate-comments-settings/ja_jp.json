@@ -20,7 +20,7 @@
     "SPAM_FILTER_LLM": "LLM",
     "SPAM_FILTER_DESCRIPTION_BAYES": "ナイーブベイズを使用すると、他のテナントで使用されているスパムフィルターを使用することも、スパムフィルターのトレーニングをテナントのみに限定することもできます。どちらも継続的に学習します。",
     "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "AIを活用したスパム検出機能を提供するLLMオプションを選択してください（100万トークンあたり$<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %>の料金がかかります）。コスト削減のため、スパムかどうかが明確でないコメントのみがLLMに送信されます。",
-    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "Flexでは、LLMベースのスパム検出機能が利用可能です（カスタムパッケージもご用意しています）。",
+    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "FlexとUnlimitedでは、LLMベースのスパム検出機能が利用可能です（カスタムパッケージもご用意しています）。",
     "COMMENT_APPROVAL_HEADING": "コメント承認",
     "AUTO_APPROVE_COMMENTS_LABEL": "コメントを自動承認",
     "AUTO_APPROVE_COMMENTS_DESCRIPTION": "この設定を変更しても過去のコメントには影響しません。",
@@ -60,5 +60,6 @@
     "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "この文字数より短いコメントは、重複チェックの対象外となります。すべてのコメントをチェックする場合は、0のままにしてください（推奨。同じ文字の繰り返しなどのスパムを検出します）。ウェビナーや質疑応答など、「はい」や「いいえ」といった短い繰り返しコメントが予想される場合は、この値を増やしてください（例：10）。",
     "HUMAN_MODERATION_NOTE": "キューに人手が必要ですか？FastCommentsは、<a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">人間によるモデレーションサービス</a>も提供しています。当社のモデレーターは、お客様のガイドラインに基づき、お客様のAIエージェントと連携して業務を行います。",
     "LLM_MODEL_GLM_LATEST": "z.ai GLM（最新版）",
-    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek（最新版）"
+    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek（最新版）",
+    "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "AIを活用したスパム検出機能を提供するLLMオプションを選択してください（ご利用のプランに含まれています）。スパムかどうかが明確でないコメントのみがLLMに送信されます。"
 }

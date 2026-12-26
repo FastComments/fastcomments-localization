@@ -20,7 +20,7 @@
     "SPAM_FILTER_LLM": "LLM",
     "SPAM_FILTER_DESCRIPTION_BAYES": "Con Naïve Bayes, puoi usare il filtro antispam che usano tutti gli altri, oppure limitare l'addestramento del filtro antispam solo al tuo tenant. Entrambi i metodi apprendono continuamente.",
     "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Seleziona un'opzione LLM per il rilevamento dello spam basato sull'IA (fatturato a $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1 milione di token). Solo lo spam non evidente viene inviato all'LLM per ridurre i costi.",
-    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "Flex offre il rilevamento dello spam basato su LLM (pacchetti personalizzati disponibili).",
+    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "Flex e Unlimited offrono il rilevamento dello spam basato su LLM (pacchetti personalizzati disponibili).",
     "COMMENT_APPROVAL_HEADING": "Approvazione dei commenti",
     "AUTO_APPROVE_COMMENTS_LABEL": "Approva automaticamente i commenti",
     "AUTO_APPROVE_COMMENTS_DESCRIPTION": "La modifica di questa impostazione non avrà effetto sui commenti precedenti.",
@@ -60,5 +60,6 @@
     "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "I commenti più corti di questo numero di caratteri non vengono controllati per individuare eventuali ripetizioni. Lascia 0 per controllare ogni commento (consigliato, in quanto intercetta lo spam, come la ripetizione di singoli caratteri). Aumenta questo valore (ad esempio a 10) se organizzi webinar o sessioni di domande e risposte in cui sono previsti commenti brevi e ripetuti come \"sì\" o \"no\".",
     "HUMAN_MODERATION_NOTE": "Hai bisogno di persone sulla coda? FastComments offre anche i <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Servizi di moderazione umana</a>: i nostri moderatori lavorano a fianco dei tuoi agenti IA seguendo le tue linee guida.",
     "LLM_MODEL_GLM_LATEST": "z.ai GLM (ultima versione)",
-    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (ultima versione)"
+    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (ultima versione)",
+    "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Seleziona un'opzione LLM per il rilevamento dello spam basato sull'IA, incluso nel tuo piano. Solo lo spam non evidente viene inviato all'LLM."
 }

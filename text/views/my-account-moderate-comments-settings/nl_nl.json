@@ -20,7 +20,7 @@
     "SPAM_FILTER_LLM": "LLM",
     "SPAM_FILTER_DESCRIPTION_BAYES": "Met Naïve Bayes kun je hetzelfde spamfilter gebruiken als alle andere gebruikers, of de training van je spamfilter beperken tot je eigen tenant. Beide methoden leren continu bij.",
     "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Selecteer een LLM-optie voor AI-gestuurde spamdetectie (kosten: $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> per 1 miljoen tokens). Alleen niet-overduidelijke spam wordt naar de LLM gestuurd om de kosten te drukken.",
-    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "Op LLM gebaseerde spamdetectie is beschikbaar voor Flex (aangepaste pakketten beschikbaar).",
+    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "Op LLM gebaseerde spamdetectie is beschikbaar voor Flex en Unlimited (aangepaste pakketten beschikbaar).",
     "COMMENT_APPROVAL_HEADING": "Goedkeuring van reacties",
     "AUTO_APPROVE_COMMENTS_LABEL": "Reacties automatisch goedkeuren",
     "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Het wijzigen van deze instelling heeft geen invloed op eerdere reacties.",
@@ -60,5 +60,6 @@
     "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Reacties korter dan dit aantal tekens worden niet gecontroleerd op herhalingen. Laat de waarde op 0 staan om elke reactie te controleren (aanbevolen, dit voorkomt spam zoals herhaalde enkele tekens). Verhoog deze waarde (bijvoorbeeld naar 10) als je webinars of vraag- en antwoordsessies organiseert waar korte, herhaalde reacties zoals \"ja\" of \"nee\" worden verwacht.",
     "HUMAN_MODERATION_NOTE": "Heb je mensen nodig die de wachtrij beheren? FastComments biedt ook <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">menselijke moderatiediensten</a> aan: onze moderators werken samen met je AI-agenten volgens jouw richtlijnen.",
     "LLM_MODEL_GLM_LATEST": "z.ai GLM (nieuwste versie)",
-    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (nieuwste versie)"
+    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (nieuwste versie)",
+    "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Selecteer een LLM-optie voor AI-gestuurde spamdetectie, inbegrepen in je abonnement. Alleen niet-overduidelijke spam wordt naar de LLM gestuurd."
 }

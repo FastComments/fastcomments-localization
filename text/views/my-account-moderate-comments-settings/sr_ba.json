@@ -20,7 +20,7 @@
     "SPAM_FILTER_LLM": "LLM",
     "SPAM_FILTER_DESCRIPTION_BAYES": "Уз наивни Бајесов класификатор можете користити филтер за спам који користе сви остали или ограничити обуку филтера за спам само на свој налог. Оба непрекидно уче.",
     "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Изаберите LLM опцију за детекцију спама помоћу вештачке интелигенције (наплаћује се <%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> USD по милиону токена). Само неочигледан спам се шаље LLM-у ради смањења трошкова.",
-    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "Детекција спама заснована на LLM-у је доступна за Flex (доступни су прилагођени пакети).",
+    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "Детекција спама заснована на LLM-у је доступна за Flex и Unlimited (доступни су прилагођени пакети).",
     "COMMENT_APPROVAL_HEADING": "Одобравање коментара",
     "AUTO_APPROVE_COMMENTS_LABEL": "Аутоматски одобравај коментаре",
     "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Промена овог подешавања неће утицати на претходне коментаре.",
@@ -60,5 +60,6 @@
     "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Коментари краћи од овог броја знакова се не проверавају на понављања. Оставите на 0 да бисте проверили сваки коментар (препоручено, хвата спам као поновљене појединачне знакове). Повећајте ово (нпр. на 10) ако водите вебинаре или сесије питања и одговора где се очекују кратки поновљени коментари попут „да“ или „не“.",
     "HUMAN_MODERATION_NOTE": "Потребни су вам људи за ред чекања? FastComments такође нуди <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">Услуге људске модерације</a>: наши модератори раде заједно са вашим AI агентима према вашим смерницама.",
     "LLM_MODEL_GLM_LATEST": "z.ai GLM (најновији)",
-    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (најновији)"
+    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (најновији)",
+    "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Изаберите LLM опцију за детекцију спама помоћу вештачке интелигенције, укључену у ваш план. Само неочигледан спам се шаље LLM-у."
 }

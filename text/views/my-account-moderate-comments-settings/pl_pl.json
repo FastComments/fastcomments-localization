@@ -20,7 +20,7 @@
     "SPAM_FILTER_LLM": "LLM",
     "SPAM_FILTER_DESCRIPTION_BAYES": "Dzięki Naïve Bayes możesz korzystać z filtra antyspamowego, z którego korzystają wszyscy inni, lub ograniczyć trenowanie filtra antyspamowego tylko do swojego konta. Oba systemy uczą się nieustannie.",
     "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Wybierz opcję LLM, aby korzystać z wykrywania spamu wspomaganego sztuczną inteligencją (opłata <%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> USD za 1 mln tokenów). Aby obniżyć koszty, do LLM wysyłany jest tylko nieoczywisty spam.",
-    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "Wykrywanie spamu oparte na LLM jest dostępne dla Flex (dostępne są pakiety niestandardowe).",
+    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "Wykrywanie spamu oparte na LLM jest dostępne dla Flex i Unlimited (dostępne są pakiety niestandardowe).",
     "COMMENT_APPROVAL_HEADING": "Zatwierdzanie komentarzy",
     "AUTO_APPROVE_COMMENTS_LABEL": "Automatycznie zatwierdzaj komentarze",
     "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Zmiana tego ustawienia nie będzie miała wpływu na wcześniejsze komentarze.",
@@ -60,5 +60,6 @@
     "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Komentarze krótsze niż podana liczba znaków nie są sprawdzane pod kątem powtórzeń. Pozostaw wartość 0, aby sprawdzać każdy komentarz (zalecane, wychwytuje spam, taki jak powtarzające się pojedyncze znaki). Zwiększ tę wartość (np. do 10), jeśli prowadzisz webinaria lub sesje pytań i odpowiedzi, w których oczekuje się krótkich, powtarzających się komentarzy, takich jak „tak” lub „nie”.",
     "HUMAN_MODERATION_NOTE": "Potrzebujesz ludzi do obsługi kolejki? FastComments oferuje również <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">usługi moderacji ludzkiej</a>: nasi moderatorzy współpracują z Twoimi agentami AI zgodnie z Twoimi wytycznymi.",
     "LLM_MODEL_GLM_LATEST": "z.ai GLM (najnowszy)",
-    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (najnowszy)"
+    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (najnowszy)",
+    "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Wybierz opcję LLM, aby korzystać z wykrywania spamu wspomaganego sztuczną inteligencją (w cenie Twojego planu). Do LLM wysyłany jest tylko nieoczywisty spam."
 }

@@ -20,7 +20,7 @@
     "SPAM_FILTER_LLM": "LLM",
     "SPAM_FILTER_DESCRIPTION_BAYES": "עם Naïve Bayes, תוכלו להשתמש במסנן הספאם שכולם משתמשים בו, או לבודד את אימון מסנן הספאם שלכם רק לחשבון שלכם. שניהם לומדים כל הזמן.",
     "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "בחר אפשרות LLM לזיהוי ספאם המופעל על ידי בינה מלאכותית (חיוב של <%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> דולר לכל מיליון טוקנים). רק ספאם שאינו ברור מאליו נשלח ל-LLM כדי להפחית עלויות.",
-    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "זיהוי ספאם מבוסס LLM זמין עבור Flex (חבילות מותאמות אישית זמינות).",
+    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "זיהוי ספאם מבוסס LLM זמין עבור Flex ו-Unlimited (חבילות מותאמות אישית זמינות).",
     "COMMENT_APPROVAL_HEADING": "אישור תגובה",
     "AUTO_APPROVE_COMMENTS_LABEL": "אישור אוטומטי של תגובות",
     "AUTO_APPROVE_COMMENTS_DESCRIPTION": "שינוי הגדרה זו לא ישפיע על תגובות קודמות.",
@@ -60,5 +60,6 @@
     "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "תגובות קצרות ממספר תווים זה אינן נבדקות לחזרות. יש להשאיר את הערך 0 כדי לבדוק כל תגובה (מומלץ, תופס ספאם כמו תווים בודדים שחוזרים על עצמם). יש להגדיל את הערך (לדוגמה, ל-10) אם אתם עורכים וובינרים או שאלות ותשובות שבהם צפויות תגובות קצרות וחוזרות כמו \"כן\" או \"לא\".",
     "HUMAN_MODERATION_NOTE": "צריכים אנשים על התור? FastComments מציעה גם <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">שירותי מודרציה אנושית</a>: המודרטורים שלנו עובדים לצד סוכני הבינה המלאכותית שלכם, לפי ההנחיות שלכם.",
     "LLM_MODEL_GLM_LATEST": "z.ai GLM (העדכני ביותר)",
-    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (העדכני ביותר)"
+    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (העדכני ביותר)",
+    "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "בחר אפשרות LLM לזיהוי ספאם המופעל על ידי בינה מלאכותית, הכלול בתוכנית שלך. רק ספאם שאינו ברור מאליו נשלח ל-LLM."
 }

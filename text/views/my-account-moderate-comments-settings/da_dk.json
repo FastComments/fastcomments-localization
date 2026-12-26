@@ -20,7 +20,7 @@
     "SPAM_FILTER_LLM": "LLM",
     "SPAM_FILTER_DESCRIPTION_BAYES": "Med Naïve Bayes kan du bruge det spamfilter, som alle andre bruger, eller isolere træningen af dit spamfilter til kun din konto. Begge lærer løbende.",
     "SPAM_FILTER_DESCRIPTION_LLM_AVAILABLE": "Vælg en LLM-mulighed for AI-drevet spamdetektion (faktureres $<%= (tenantPackage.flexLLMCostCents * 10000 / tenantPackage.flexLLMUnit).toFixed(2) %> pr. 1 million tokens). Kun ikke-åbenlys spam sendes til LLM'en for at reducere omkostningerne.",
-    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-baseret spamdetektion er tilgængelig for Flex (tilpassede pakker er tilgængelige).",
+    "SPAM_FILTER_DESCRIPTION_LLM_UNAVAILABLE": "LLM-baseret spamdetektion er tilgængelig for Flex og Unlimited (tilpassede pakker er tilgængelige).",
     "COMMENT_APPROVAL_HEADING": "Godkendelse af kommentarer",
     "AUTO_APPROVE_COMMENTS_LABEL": "Godkend kommentarer automatisk",
     "AUTO_APPROVE_COMMENTS_DESCRIPTION": "Ændring af denne indstilling vil ikke påvirke tidligere kommentarer.",
@@ -60,5 +60,6 @@
     "REPEAT_COMMENT_MIN_LENGTH_DESCRIPTION": "Kommentarer, der er kortere end dette antal tegn, kontrolleres ikke for gentagelser. Lad værdien stå på 0 for at kontrollere alle kommentarer (anbefales, fanger spam som gentagne enkelttegn). Øg værdien (f.eks. til 10), hvis du afholder webinarer eller spørgerunder, hvor korte gentagne kommentarer som \"ja\" eller \"nej\" må forventes.",
     "HUMAN_MODERATION_NOTE": "Har du brug for mennesker til køen? FastComments tilbyder også <a href=\"/human-moderation\" target=\"_blank\" rel=\"noopener\">menneskelige moderationstjenester</a>: vores moderatorer arbejder sammen med dine AI-agenter efter dine retningslinjer.",
     "LLM_MODEL_GLM_LATEST": "z.ai GLM (nyeste version)",
-    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (nyeste version)"
+    "LLM_MODEL_DEEPSEEK_LATEST": "DeepSeek (nyeste version)",
+    "SPAM_FILTER_DESCRIPTION_LLM_INCLUDED": "Vælg en LLM-mulighed for AI-drevet spamdetektion, som er inkluderet i din plan. Kun ikke-åbenlys spam sendes til LLM'en."
 }
