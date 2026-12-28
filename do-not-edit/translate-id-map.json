@@ -123,7 +123,7 @@
         "login-forgot-username": 12,
         "login-request-failure": 23,
         "login-request-region-confirm": 9,
-        "login-request-success": 8,
+        "login-request-success": 9,
         "login-success": 9,
         "login-two-factor": 32,
         "maintenance-page": 4,
@@ -3759,7 +3759,8 @@
         "t5": "HERO_DESCRIPTION_MODERATOR",
         "t6": "MODERATOR_INFO",
         "t7": "THANK_YOU_MESSAGE",
-        "t8": "HERO_DESCRIPTION_FACEBOOK_LINK"
+        "t8": "HERO_DESCRIPTION_FACEBOOK_LINK",
+        "t9": "WAITING_FOR_LINK"
     },
     "login-success": {
         "t1": "PAGE_TITLE",
