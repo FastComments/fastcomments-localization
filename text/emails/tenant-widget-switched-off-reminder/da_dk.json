@@ -1,0 +1,12 @@
+{
+    "BANNER_TEXT": "FastComments-fakturering",
+    "SUBJECT": "Kommentarer er slået fra på <%= siteName %>",
+    "FROM_NAME": "FastComments",
+    "INTRO": "Hej <%= username %>,",
+    "LOADS_LAST_7_DAYS": "Antal gange widgetten blev indlæst i løbet af de sidste 7 dage:",
+    "STILL_LOADING": "Kommentarer er slået fra på <strong><%= siteName %></strong>, fordi din FastComments-konto ikke har et aktivt abonnement. Kommentarwidgetten er stadig på dit websted, så besøgende ser muligvis en faktureringsmeddelelse.",
+    "SIGN_IN_TURN_ON": "Log ind og slå kommentarer til igen",
+    "HOW_TO_RESTORE": "Dine kommentarer og indstillinger er stadig gemt. Når du tilføjer en betalingsmetode, bliver kommentarer slået til igen.",
+    "HOW_TO_REMOVE": "Hvis du ikke længere ønsker kommentarer på dit websted, skal du fjerne FastComments-koden fra dine sider. Disse påmindelser stopper, når widgetten ikke længere indlæses, eller når du <a href=\"<%= unsubscribeLink.url %>\">afmelder dem</a>.",
+    "UNSUBSCRIBE_HERE": "Afmeld disse notifikationer"
+}

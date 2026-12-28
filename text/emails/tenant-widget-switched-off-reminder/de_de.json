@@ -1,0 +1,12 @@
+{
+    "INTRO": "Hallo <%= username %>,",
+    "BANNER_TEXT": "FastComments-Abrechnung",
+    "FROM_NAME": "FastComments",
+    "SUBJECT": "Die Kommentarfunktion ist auf <%= siteName %> deaktiviert",
+    "UNSUBSCRIBE_HERE": "Diese Benachrichtigungen abbestellen",
+    "SIGN_IN_TURN_ON": "Anmelden und Kommentare wieder aktivieren",
+    "LOADS_LAST_7_DAYS": "Anzahl der Widget-Aufrufe in den letzten 7 Tagen:",
+    "HOW_TO_REMOVE": "Wenn Sie keine Kommentare mehr auf Ihrer Website wünschen, entfernen Sie den FastComments-Code von Ihren Seiten. Diese Erinnerungen enden, sobald das Widget nicht mehr geladen wird oder Sie <a href=\"<%= unsubscribeLink.url %>\">diese E-Mails abbestellen</a>.",
+    "HOW_TO_RESTORE": "Ihre Kommentare und Einstellungen sind weiterhin gespeichert. Sobald Sie eine Zahlungsmethode hinzufügen, wird die Kommentarfunktion wieder aktiviert.",
+    "STILL_LOADING": "Die Kommentarfunktion ist auf <strong><%= siteName %></strong> deaktiviert, da Ihr FastComments-Konto kein aktives Abonnement hat. Das Kommentar-Widget ist weiterhin auf Ihrer Website vorhanden, daher sehen Besucher möglicherweise einen Zahlungshinweis."
+}

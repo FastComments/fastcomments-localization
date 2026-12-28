@@ -1,0 +1,12 @@
+{
+    "INTRO": "Zdravo <%= username %>,",
+    "SIGN_IN_TURN_ON": "Prijavite se i ponovo uključite komentare",
+    "HOW_TO_RESTORE": "Vaši komentari i podešavanja su i dalje sačuvani. Dodavanje načina plaćanja ponovo uključuje komentare.",
+    "FROM_NAME": "FastComments",
+    "BANNER_TEXT": "FastComments naplata",
+    "SUBJECT": "Komentari su isključeni na <%= siteName %>",
+    "LOADS_LAST_7_DAYS": "Broj učitavanja vidžeta u poslednjih 7 dana:",
+    "HOW_TO_REMOVE": "Ako više ne želite komentare na svom sajtu, uklonite FastComments kod sa svojih stranica. Ove podsetnike više nećete dobijati kada vidžet prestane da se učitava ili ako se sa njih <a href=\"<%= unsubscribeLink.url %>\">odjavite</a>.",
+    "UNSUBSCRIBE_HERE": "Odjavite se sa ovih obaveštenja",
+    "STILL_LOADING": "Komentari su isključeni na <strong><%= siteName %></strong> jer vaš FastComments nalog nema aktivnu pretplatu. Vidžet za komentare je i dalje na vašem sajtu, pa posetioci možda vide obaveštenje o naplati."
+}

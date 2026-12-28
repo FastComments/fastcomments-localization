@@ -1,0 +1,12 @@
+{
+    "INTRO": "Hej <%= username %>,",
+    "FROM_NAME": "FastComments",
+    "BANNER_TEXT": "Rozliczenia FastComments",
+    "SUBJECT": "Komentarze są wyłączone na stronie <%= siteName %>",
+    "UNSUBSCRIBE_HERE": "Anuluj subskrypcję tych powiadomień",
+    "SIGN_IN_TURN_ON": "Zaloguj się i ponownie włącz komentarze",
+    "LOADS_LAST_7_DAYS": "Liczba załadowań widżetu w ciągu ostatnich 7 dni:",
+    "STILL_LOADING": "Komentarze są wyłączone na stronie <strong><%= siteName %></strong>, ponieważ Twoje konto FastComments nie ma aktywnej subskrypcji. Widżet komentarzy nadal znajduje się na Twojej stronie, więc odwiedzający mogą zobaczyć komunikat dotyczący rozliczeń.",
+    "HOW_TO_RESTORE": "Twoje komentarze i ustawienia nadal są zapisane. Dodanie metody płatności ponownie włączy komentarze.",
+    "HOW_TO_REMOVE": "Jeśli nie chcesz już mieć komentarzy na swojej stronie, usuń z niej kod FastComments. Te przypomnienia przestaną przychodzić, gdy widżet nie będzie już ładowany lub gdy <a href=\"<%= unsubscribeLink.url %>\">zrezygnujesz z ich otrzymywania</a>."
+}

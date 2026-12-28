@@ -455,7 +455,8 @@
         "tenant-invoice-payment-failed": 5,
         "tenant-outstanding-invoice-reminder": 5,
         "lti-deep-link-picker": 16,
-        "lti-reading-launch": 4
+        "lti-reading-launch": 4,
+        "tenant-widget-switched-off-reminder": 10
     },
     "commenter-comment-notification": {
         "t1": "INTRO",
@@ -14004,5 +14005,17 @@
         "t2": "COMMENTS_HEADING",
         "t3": "NOSCRIPT_HEADING",
         "t4": "NOSCRIPT_MESSAGE"
+    },
+    "tenant-widget-switched-off-reminder": {
+        "t1": "BANNER_TEXT",
+        "t2": "FROM_NAME",
+        "t3": "SUBJECT",
+        "t4": "INTRO",
+        "t5": "STILL_LOADING",
+        "t6": "LOADS_LAST_7_DAYS",
+        "t7": "HOW_TO_RESTORE",
+        "t8": "SIGN_IN_TURN_ON",
+        "t9": "HOW_TO_REMOVE",
+        "t10": "UNSUBSCRIBE_HERE"
     }
 }

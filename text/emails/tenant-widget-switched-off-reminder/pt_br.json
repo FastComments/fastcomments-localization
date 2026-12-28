@@ -1,0 +1,12 @@
+{
+    "BANNER_TEXT": "Faturamento FastComments",
+    "INTRO": "Olá, <%= username %>,",
+    "FROM_NAME": "FastComments",
+    "SUBJECT": "Os comentários estão desativados em <%= siteName %>",
+    "HOW_TO_REMOVE": "Se você não quiser mais comentários no seu site, remova o código do FastComments das suas páginas. Esses lembretes deixarão de ser enviados quando o widget não for mais carregado ou quando você <a href=\"<%= unsubscribeLink.url %>\">optar por não recebê-los mais</a>.",
+    "HOW_TO_RESTORE": "Seus comentários e configurações ainda estão salvos. Adicionar um método de pagamento reativa os comentários.",
+    "LOADS_LAST_7_DAYS": "Número de vezes que o widget foi carregado nos últimos 7 dias:",
+    "SIGN_IN_TURN_ON": "Faça login e ative os comentários novamente",
+    "UNSUBSCRIBE_HERE": "Cancelar a inscrição nestas notificações",
+    "STILL_LOADING": "Os comentários estão desativados em <strong><%= siteName %></strong> porque sua conta FastComments não possui uma assinatura ativa. O widget de comentários ainda está no seu site, por isso os visitantes talvez vejam um aviso de cobrança."
+}

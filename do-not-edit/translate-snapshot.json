@@ -11195,6 +11195,18 @@
                 "NOSCRIPT_HEADING": "JavaScript is required",
                 "PAGE_TITLE_SUFFIX": "FastComments",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
+            },
+            "tenant-widget-switched-off-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "BANNER_TEXT": "FastComments Billing",
+                "FROM_NAME": "FastComments",
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on."
             }
         },
         "es_es": {
@@ -22392,6 +22404,18 @@
                 "COMMENTS_HEADING": "Comments",
                 "NOSCRIPT_HEADING": "JavaScript is required",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
+            },
+            "tenant-widget-switched-off-reminder": {
+                "BANNER_TEXT": "FastComments Billing",
+                "FROM_NAME": "FastComments",
+                "INTRO": "Hey <%= username %>,",
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications"
             }
         },
         "pl_pl": {
@@ -33575,6 +33599,18 @@
                 "PAGE_TITLE_SUFFIX": "FastComments",
                 "NOSCRIPT_HEADING": "JavaScript is required",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
+            },
+            "tenant-widget-switched-off-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments",
+                "BANNER_TEXT": "FastComments Billing",
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>."
             }
         },
         "de_de": {
@@ -44756,6 +44792,18 @@
                 "PAGE_TITLE_SUFFIX": "FastComments",
                 "NOSCRIPT_HEADING": "JavaScript is required",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
+            },
+            "tenant-widget-switched-off-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "BANNER_TEXT": "FastComments Billing",
+                "FROM_NAME": "FastComments",
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice."
             }
         },
         "it_it": {
@@ -55926,6 +55974,18 @@
                 "COMMENTS_HEADING": "Comments",
                 "NOSCRIPT_HEADING": "JavaScript is required",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
+            },
+            "tenant-widget-switched-off-reminder": {
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "FROM_NAME": "FastComments",
+                "BANNER_TEXT": "FastComments Billing",
+                "INTRO": "Hey <%= username %>,",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on"
             }
         },
         "ru_ru": {
@@ -67107,6 +67167,18 @@
                 "NOSCRIPT_HEADING": "JavaScript is required",
                 "PAGE_TITLE_SUFFIX": "FastComments",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
+            },
+            "tenant-widget-switched-off-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments",
+                "BANNER_TEXT": "FastComments Billing",
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice."
             }
         },
         "pt_br": {
@@ -77608,6 +77680,18 @@
                 "NOSCRIPT_HEADING": "JavaScript is required",
                 "PAGE_TITLE_SUFFIX": "FastComments",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
+            },
+            "tenant-widget-switched-off-reminder": {
+                "BANNER_TEXT": "FastComments Billing",
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments",
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice."
             }
         },
         "ja_jp": {
@@ -88782,6 +88866,18 @@
                 "PAGE_TITLE_SUFFIX": "FastComments",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page.",
                 "NOSCRIPT_HEADING": "JavaScript is required"
+            },
+            "tenant-widget-switched-off-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "BANNER_TEXT": "FastComments Billing",
+                "FROM_NAME": "FastComments",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on"
             }
         },
         "tr_tr": {
@@ -99956,6 +100052,18 @@
                 "COMMENTS_HEADING": "Comments",
                 "NOSCRIPT_HEADING": "JavaScript is required",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
+            },
+            "tenant-widget-switched-off-reminder": {
+                "BANNER_TEXT": "FastComments Billing",
+                "FROM_NAME": "FastComments",
+                "INTRO": "Hey <%= username %>,",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice."
             }
         },
         "zh_cn": {
@@ -111129,6 +111237,18 @@
                 "PAGE_TITLE_SUFFIX": "FastComments",
                 "NOSCRIPT_HEADING": "JavaScript is required",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
+            },
+            "tenant-widget-switched-off-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "BANNER_TEXT": "FastComments Billing",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
+                "FROM_NAME": "FastComments",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:"
             }
         },
         "ko_kr": {
@@ -122301,6 +122421,18 @@
                 "COMMENTS_HEADING": "Comments",
                 "NOSCRIPT_HEADING": "JavaScript is required",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
+            },
+            "tenant-widget-switched-off-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments",
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "BANNER_TEXT": "FastComments Billing",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on."
             }
         },
         "zh_tw": {
@@ -133472,6 +133604,18 @@
                 "NOSCRIPT_HEADING": "JavaScript is required",
                 "PAGE_TITLE_SUFFIX": "FastComments",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
+            },
+            "tenant-widget-switched-off-reminder": {
+                "FROM_NAME": "FastComments",
+                "INTRO": "Hey <%= username %>,",
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "BANNER_TEXT": "FastComments Billing",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications"
             }
         },
         "he": {
@@ -144643,6 +144787,18 @@
                 "PAGE_TITLE_SUFFIX": "FastComments",
                 "NOSCRIPT_HEADING": "JavaScript is required",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
+            },
+            "tenant-widget-switched-off-reminder": {
+                "FROM_NAME": "FastComments",
+                "BANNER_TEXT": "FastComments Billing",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
+                "INTRO": "Hey <%= username %>,",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
+                "SUBJECT": "Comments are switched off on <%= siteName %>"
             }
         },
         "hr_hr": {
@@ -155814,6 +155970,18 @@
                 "PAGE_TITLE_SUFFIX": "FastComments",
                 "NOSCRIPT_HEADING": "JavaScript is required",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
+            },
+            "tenant-widget-switched-off-reminder": {
+                "BANNER_TEXT": "FastComments Billing",
+                "FROM_NAME": "FastComments",
+                "INTRO": "Hey <%= username %>,",
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on."
             }
         },
         "da_dk": {
@@ -166985,6 +167153,18 @@
                 "PAGE_TITLE_SUFFIX": "FastComments",
                 "NOSCRIPT_HEADING": "JavaScript is required",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
+            },
+            "tenant-widget-switched-off-reminder": {
+                "BANNER_TEXT": "FastComments Billing",
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "FROM_NAME": "FastComments",
+                "INTRO": "Hey <%= username %>,",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications"
             }
         },
         "ru_ua": {
@@ -178156,6 +178336,18 @@
                 "PAGE_TITLE_SUFFIX": "FastComments",
                 "NOSCRIPT_HEADING": "JavaScript is required",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
+            },
+            "tenant-widget-switched-off-reminder": {
+                "BANNER_TEXT": "FastComments Billing",
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "FROM_NAME": "FastComments",
+                "INTRO": "Hey <%= username %>,",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>."
             }
         },
         "uk_ua": {
@@ -189327,6 +189519,18 @@
                 "PAGE_TITLE_SUFFIX": "FastComments",
                 "NOSCRIPT_HEADING": "JavaScript is required",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
+            },
+            "tenant-widget-switched-off-reminder": {
+                "BANNER_TEXT": "FastComments Billing",
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "FROM_NAME": "FastComments",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
+                "INTRO": "Hey <%= username %>,",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>."
             }
         },
         "bg_bg": {
@@ -200487,6 +200691,18 @@
                 "NOSCRIPT_HEADING": "JavaScript is required",
                 "PAGE_TITLE_SUFFIX": "FastComments",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
+            },
+            "tenant-widget-switched-off-reminder": {
+                "FROM_NAME": "FastComments",
+                "BANNER_TEXT": "FastComments Billing",
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
+                "INTRO": "Hey <%= username %>,",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications"
             }
         },
         "el_cy": {
@@ -211658,6 +211874,18 @@
                 "PAGE_TITLE_SUFFIX": "FastComments",
                 "NOSCRIPT_HEADING": "JavaScript is required",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
+            },
+            "tenant-widget-switched-off-reminder": {
+                "BANNER_TEXT": "FastComments Billing",
+                "FROM_NAME": "FastComments",
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "INTRO": "Hey <%= username %>,",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications"
             }
         },
         "el_gr": {
@@ -222829,6 +223057,18 @@
                 "PAGE_TITLE_SUFFIX": "FastComments",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page.",
                 "NOSCRIPT_HEADING": "JavaScript is required"
+            },
+            "tenant-widget-switched-off-reminder": {
+                "FROM_NAME": "FastComments",
+                "BANNER_TEXT": "FastComments Billing",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
+                "INTRO": "Hey <%= username %>,",
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on"
             }
         },
         "sr_ba": {
@@ -234000,6 +234240,18 @@
                 "NOSCRIPT_HEADING": "JavaScript is required",
                 "PAGE_TITLE_SUFFIX": "FastComments",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
+            },
+            "tenant-widget-switched-off-reminder": {
+                "FROM_NAME": "FastComments",
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "INTRO": "Hey <%= username %>,",
+                "BANNER_TEXT": "FastComments Billing",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>."
             }
         },
         "sr_me": {
@@ -245171,6 +245423,18 @@
                 "COMMENTS_HEADING": "Comments",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page.",
                 "NOSCRIPT_HEADING": "JavaScript is required"
+            },
+            "tenant-widget-switched-off-reminder": {
+                "BANNER_TEXT": "FastComments Billing",
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "INTRO": "Hey <%= username %>,",
+                "FROM_NAME": "FastComments",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>."
             }
         },
         "sr_rs": {
@@ -256342,6 +256606,18 @@
                 "PAGE_TITLE_SUFFIX": "FastComments",
                 "NOSCRIPT_HEADING": "JavaScript is required",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
+            },
+            "tenant-widget-switched-off-reminder": {
+                "FROM_NAME": "FastComments",
+                "BANNER_TEXT": "FastComments Billing",
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "INTRO": "Hey <%= username %>,",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications"
             }
         },
         "sl_sl": {
@@ -267513,6 +267789,18 @@
                 "COMMENTS_HEADING": "Comments",
                 "NOSCRIPT_HEADING": "JavaScript is required",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
+            },
+            "tenant-widget-switched-off-reminder": {
+                "FROM_NAME": "FastComments",
+                "BANNER_TEXT": "FastComments Billing",
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "INTRO": "Hey <%= username %>,",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on."
             }
         },
         "sr_latn_rs": {
@@ -278666,6 +278954,18 @@
                 "PAGE_TITLE_SUFFIX": "FastComments",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page.",
                 "COMMENTS_HEADING": "Comments"
+            },
+            "tenant-widget-switched-off-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
+                "FROM_NAME": "FastComments",
+                "BANNER_TEXT": "FastComments Billing",
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice."
             }
         },
         "nl_nl": {
@@ -289836,6 +290136,18 @@
                 "NOSCRIPT_HEADING": "JavaScript is required",
                 "PAGE_TITLE_SUFFIX": "FastComments",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
+            },
+            "tenant-widget-switched-off-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "BANNER_TEXT": "FastComments Billing",
+                "FROM_NAME": "FastComments",
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>."
             }
         },
         "ar": {
@@ -301591,6 +301903,18 @@
                 "NOSCRIPT_HEADING": "JavaScript is required",
                 "PAGE_TITLE_SUFFIX": "FastComments",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
+            },
+            "tenant-widget-switched-off-reminder": {
+                "INTRO": "Hey <%= username %>,",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
+                "FROM_NAME": "FastComments",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
+                "BANNER_TEXT": "FastComments Billing"
             }
         },
         "hi_in": {
@@ -313871,6 +314195,18 @@
                 "NOSCRIPT_HEADING": "JavaScript is required",
                 "COMMENTS_HEADING": "Comments",
                 "NOSCRIPT_MESSAGE": "FastComments needs JavaScript to show the discussion on this reading. Please enable JavaScript in your browser and refresh this page."
+            },
+            "tenant-widget-switched-off-reminder": {
+                "FROM_NAME": "FastComments",
+                "BANNER_TEXT": "FastComments Billing",
+                "INTRO": "Hey <%= username %>,",
+                "SUBJECT": "Comments are switched off on <%= siteName %>",
+                "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
+                "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+                "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
+                "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
+                "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
+                "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on."
             }
         }
     }

@@ -1,0 +1,12 @@
+{
+    "SUBJECT": "I commenti sono disattivati su <%= siteName %>",
+    "FROM_NAME": "FastComments",
+    "BANNER_TEXT": "Fatturazione FastComments",
+    "INTRO": "Ciao <%= username %>,",
+    "STILL_LOADING": "I commenti sono disattivati su <strong><%= siteName %></strong> perché il tuo account FastComments non ha un abbonamento attivo. Il widget dei commenti è ancora presente sul tuo sito, quindi i visitatori potrebbero visualizzare un avviso di fatturazione.",
+    "HOW_TO_REMOVE": "Se non desideri più avere commenti sul tuo sito, rimuovi il codice di FastComments dalle tue pagine. Questi promemoria si interromperanno quando il widget non verrà più caricato o quando <a href=\"<%= unsubscribeLink.url %>\">sceglierai di non riceverli più</a>.",
+    "HOW_TO_RESTORE": "I tuoi commenti e le tue impostazioni sono ancora salvati. Se aggiungi un metodo di pagamento, i commenti verranno riattivati.",
+    "UNSUBSCRIBE_HERE": "Annulla l'iscrizione a queste notifiche",
+    "LOADS_LAST_7_DAYS": "Numero di volte in cui il widget è stato caricato negli ultimi 7 giorni:",
+    "SIGN_IN_TURN_ON": "Accedi e riattiva i commenti"
+}

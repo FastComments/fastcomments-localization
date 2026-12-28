@@ -1,0 +1,12 @@
+{
+    "INTRO": "<%= username %> さん、",
+    "SUBJECT": "<%= siteName %>でコメント機能がオフになっています",
+    "BANNER_TEXT": "FastCommentsの請求",
+    "FROM_NAME": "FastComments",
+    "STILL_LOADING": "FastCommentsアカウントに有効なサブスクリプションがないため、<strong><%= siteName %></strong>でコメント機能がオフになっています。コメントウィジェットはサイトに残っているため、訪問者に請求に関するお知らせが表示される場合があります。",
+    "UNSUBSCRIBE_HERE": "これらの通知の購読を解除する",
+    "HOW_TO_RESTORE": "コメントと設定は保存されています。支払い方法を追加すると、コメント機能が再び有効になります。",
+    "LOADS_LAST_7_DAYS": "過去7日間にウィジェットが読み込まれた回数：",
+    "HOW_TO_REMOVE": "サイトでコメント機能が不要になった場合は、ページからFastCommentsのコードを削除してください。ウィジェットが読み込まれなくなるか、<a href=\"<%= unsubscribeLink.url %>\">配信を停止</a>すると、これらの通知は届かなくなります。",
+    "SIGN_IN_TURN_ON": "サインインしてコメント機能をオンに戻す"
+}

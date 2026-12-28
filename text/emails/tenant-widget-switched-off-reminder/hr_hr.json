@@ -1,0 +1,12 @@
+{
+    "BANNER_TEXT": "FastComments naplata",
+    "FROM_NAME": "FastComments",
+    "INTRO": "Pozdrav <%= username %>,",
+    "SUBJECT": "Komentari su isključeni na <%= siteName %>",
+    "LOADS_LAST_7_DAYS": "Broj učitavanja widgeta u posljednjih 7 dana:",
+    "STILL_LOADING": "Komentari su isključeni na <strong><%= siteName %></strong> jer vaš FastComments račun nema aktivnu pretplatu. Widget za komentare još je uvijek na vašoj web-lokaciji, pa posjetitelji možda vide obavijest o naplati.",
+    "UNSUBSCRIBE_HERE": "Odjavite se s ovih obavijesti",
+    "HOW_TO_REMOVE": "Ako više ne želite komentare na svojoj web-lokaciji, uklonite FastComments kod sa svojih stranica. Ove podsjetnike više nećete primati kada se widget prestane učitavati ili ako se s njih <a href=\"<%= unsubscribeLink.url %>\">odjavite</a>.",
+    "SIGN_IN_TURN_ON": "Prijavite se i ponovno uključite komentare",
+    "HOW_TO_RESTORE": "Vaši komentari i postavke i dalje su spremljeni. Dodavanjem načina plaćanja ponovno se uključuju komentari."
+}

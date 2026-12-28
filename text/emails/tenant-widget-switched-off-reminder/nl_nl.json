@@ -1,0 +1,12 @@
+{
+    "INTRO": "Hoi <%= username %>,",
+    "BANNER_TEXT": "FastComments-facturering",
+    "FROM_NAME": "FastComments",
+    "SUBJECT": "Reacties zijn uitgeschakeld op <%= siteName %>",
+    "LOADS_LAST_7_DAYS": "Aantal keren dat de widget de afgelopen 7 dagen is geladen:",
+    "STILL_LOADING": "Reacties zijn uitgeschakeld op <strong><%= siteName %></strong> omdat uw FastComments-account geen actief abonnement heeft. De reactiewidget staat nog steeds op uw site, waardoor bezoekers mogelijk een melding over de facturering te zien krijgen.",
+    "HOW_TO_RESTORE": "Uw reacties en instellingen zijn nog steeds opgeslagen. Zodra u een betaalmethode toevoegt, worden de reacties weer ingeschakeld.",
+    "SIGN_IN_TURN_ON": "Log in en schakel reacties weer in",
+    "UNSUBSCRIBE_HERE": "Afmelden voor deze meldingen",
+    "HOW_TO_REMOVE": "Als u geen reacties meer op uw site wilt, verwijder dan de FastComments-code van uw pagina's. Deze herinneringen stoppen zodra de widget niet meer wordt geladen of wanneer u zich <a href=\"<%= unsubscribeLink.url %>\">ervoor afmeldt</a>."
+}

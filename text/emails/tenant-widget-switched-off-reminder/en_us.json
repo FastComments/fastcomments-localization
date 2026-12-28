@@ -1,0 +1,12 @@
+{
+    "BANNER_TEXT": "FastComments Billing",
+    "FROM_NAME": "FastComments",
+    "SUBJECT": "Comments are switched off on <%= siteName %>",
+    "INTRO": "Hey <%= username %>,",
+    "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
+    "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
+    "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
+    "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
+    "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
+    "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications"
+}

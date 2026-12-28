@@ -1,0 +1,12 @@
+{
+    "FROM_NAME": "FastComments",
+    "BANNER_TEXT": "Obračunavanje FastComments",
+    "SUBJECT": "Komentarji so izklopljeni na <%= siteName %>",
+    "LOADS_LAST_7_DAYS": "Število nalaganj pripomočka v zadnjih 7 dneh:",
+    "INTRO": "Pozdravljeni <%= username %>,",
+    "UNSUBSCRIBE_HERE": "Odjavite se od teh obvestil",
+    "SIGN_IN_TURN_ON": "Prijava in ponovni vklop komentarjev",
+    "STILL_LOADING": "Komentarji so izklopljeni na <strong><%= siteName %></strong>, ker vaš račun FastComments nima aktivne naročnine. Pripomoček za komentarje je še vedno na vašem spletnem mestu, zato obiskovalci morda vidijo obvestilo o obračunavanju.",
+    "HOW_TO_REMOVE": "Če na svojem spletnem mestu ne želite več komentarjev, odstranite kodo FastComments s svojih strani. Teh opomnikov ne boste več prejemali, ko se pripomoček ne bo več nalagal ali če se od njih <a href=\"<%= unsubscribeLink.url %>\">odjavite</a>.",
+    "HOW_TO_RESTORE": "Vaši komentarji in nastavitve so še vedno shranjeni. Če dodate način plačila, boste komentarje znova vklopili."
+}

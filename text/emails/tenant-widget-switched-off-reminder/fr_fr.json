@@ -1,0 +1,12 @@
+{
+    "INTRO": "Bonjour <%= username %>,",
+    "BANNER_TEXT": "Facturation FastComments",
+    "FROM_NAME": "FastComments",
+    "SUBJECT": "Les commentaires sont désactivés sur <%= siteName %>",
+    "LOADS_LAST_7_DAYS": "Nombre de fois où le widget a été chargé au cours des 7 derniers jours :",
+    "UNSUBSCRIBE_HERE": "Se désinscrire de ces notifications",
+    "SIGN_IN_TURN_ON": "Connectez-vous et réactivez les commentaires",
+    "STILL_LOADING": "Les commentaires sont désactivés sur <strong><%= siteName %></strong> car votre compte FastComments n'a pas d'abonnement actif. Le widget de commentaires est toujours présent sur votre site, les visiteurs pourraient donc voir un message lié à la facturation.",
+    "HOW_TO_REMOVE": "Si vous ne souhaitez plus afficher de commentaires sur votre site, supprimez le code FastComments de vos pages. Ces rappels cesseront dès que le widget ne sera plus chargé ou si vous <a href=\"<%= unsubscribeLink.url %>\">choisissez de ne plus les recevoir</a>.",
+    "HOW_TO_RESTORE": "Vos commentaires et paramètres sont toujours enregistrés. L'ajout d'un mode de paiement réactive les commentaires."
+}

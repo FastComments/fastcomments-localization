@@ -1,0 +1,12 @@
+{
+    "FROM_NAME": "FastComments",
+    "INTRO": "<%= username %>，您好：",
+    "SUBJECT": "<%= siteName %> 上的評論功能已關閉",
+    "BANNER_TEXT": "FastComments 計費",
+    "LOADS_LAST_7_DAYS": "過去 7 天內小工具的載入次數：",
+    "HOW_TO_RESTORE": "您的評論和設定仍完整保留。新增付款方式後，評論功能將重新開啟。",
+    "STILL_LOADING": "由於您的 FastComments 帳戶沒有有效的訂閱，<strong><%= siteName %></strong> 上的評論功能已關閉。評論小工具仍保留在您的網站上，因此訪客可能會看到帳單通知。",
+    "SIGN_IN_TURN_ON": "登入並重新開啟評論功能",
+    "HOW_TO_REMOVE": "如果您的網站不再需要評論功能，請從頁面中移除 FastComments 程式碼。一旦小工具不再載入，或者您<a href=\"<%= unsubscribeLink.url %>\">取消訂閱提醒郵件</a>，我們就會停止傳送這些提醒。",
+    "UNSUBSCRIBE_HERE": "取消訂閱這些通知"
+}

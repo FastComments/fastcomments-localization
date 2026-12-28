@@ -1,0 +1,12 @@
+{
+    "BANNER_TEXT": "FastComments Faturalandırma",
+    "FROM_NAME": "FastComments",
+    "INTRO": "Merhaba <%= username %>,",
+    "LOADS_LAST_7_DAYS": "Son 7 günde widget'ın yüklenme sayısı:",
+    "SUBJECT": "<%= siteName %> sitesinde yorumlar kapalı",
+    "SIGN_IN_TURN_ON": "Giriş yapın ve yorumları tekrar açın",
+    "UNSUBSCRIBE_HERE": "Bu bildirimlerin aboneliğinden çıkın",
+    "HOW_TO_RESTORE": "Yorumlarınız ve ayarlarınız hâlâ kayıtlı. Bir ödeme yöntemi eklediğinizde yorumlar tekrar açılır.",
+    "HOW_TO_REMOVE": "Sitenizde artık yorum istemiyorsanız FastComments kodunu sayfalarınızdan kaldırın. Bu hatırlatmalar, widget artık yüklenmediğinde veya <a href=\"<%= unsubscribeLink.url %>\">bildirim aboneliğinden çıktığınızda</a> durur.",
+    "STILL_LOADING": "FastComments hesabınızın aktif bir aboneliği olmadığı için <strong><%= siteName %></strong> sitesinde yorumlar kapalı. Yorum widget'ı hâlâ sitenizde bulunduğundan ziyaretçiler bir faturalandırma bildirimi görüyor olabilir."
+}

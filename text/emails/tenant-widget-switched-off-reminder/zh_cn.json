@@ -1,0 +1,12 @@
+{
+    "INTRO": "<%= username %>，您好：",
+    "SUBJECT": "<%= siteName %> 上的评论功能已关闭",
+    "BANNER_TEXT": "FastComments 计费",
+    "HOW_TO_RESTORE": "您的评论和设置仍完整保留。添加付款方式后，评论功能将重新开启。",
+    "SIGN_IN_TURN_ON": "登录并重新开启评论功能",
+    "STILL_LOADING": "由于您的 FastComments 账户没有有效的订阅，<strong><%= siteName %></strong> 上的评论功能已关闭。评论小部件仍保留在您的网站上，因此访客可能会看到账单通知。",
+    "FROM_NAME": "FastComments",
+    "UNSUBSCRIBE_HERE": "取消订阅这些通知",
+    "HOW_TO_REMOVE": "如果您的网站不再需要评论功能，请从页面中移除 FastComments 代码。一旦小部件不再加载，或者您<a href=\"<%= unsubscribeLink.url %>\">退订提醒邮件</a>，我们就会停止发送这些提醒。",
+    "LOADS_LAST_7_DAYS": "过去 7 天内小部件的加载次数："
+}
