@@ -1,0 +1,21 @@
+{
+    "PAGE_TITLE": "Uzantı Kaynakları - FastComments",
+    "HEADING_EXTENSION_SOURCES": "Uzantı Kaynakları",
+    "TEXT_INTRO": "Kendi yorum widget'ı uzantılarınız her zaman hesabınızın alan adlarından yüklenebilir. Bir uzantıyı başka bir yerden yüklemek için buraya ekleyin. Bu sayfaya eklenenler ücretlendirilmez ve alan adı olarak sayılmaz.",
+    "BUTTON_ADD_DOMAIN": "Alan Adı Ekle",
+    "LABEL_DOMAIN": "Alan Adı",
+    "TEXT_NO_SCRIPTS": "Komut dosyası eklenmedi",
+    "TEXT_NO_DOMAINS": "Alan adı eklenmedi",
+    "LABEL_SCRIPT_URL": "Komut Dosyası Adresi",
+    "HEADING_DOMAINS": "İzin Verilen Alan Adları",
+    "BUTTON_ADD_SCRIPT": "Komut Dosyası Ekle",
+    "HEADING_SCRIPTS": "İzin Verilen Komut Dosyaları",
+    "TEXT_SCRIPTS": "Tam adresi belirtilen tek bir komut dosyasına izin verir. Bunu herkese açık CDN'ler için kullanın. Adresteki ? işaretinden sonraki her şey yok sayılır.",
+    "TEXT_DOMAINS": "Bir alan adındaki ve alt alan adlarındaki tüm komut dosyalarına izin verir. Yalnızca kontrolünüz altında olan alan adlarını ekleyin.",
+    "BUTTON_REMOVE": "Kaldır",
+    "TEXT_ADDED": "Eklendi. Değişikliğin geçerli olması bir dakikayı bulabilir.",
+    "ERROR_LIMIT_REACHED": "<%= maxSources %> girişlik sınıra ulaşıldı. Yeni bir giriş eklemek için mevcut girişlerden birini kaldırın.",
+    "ERROR_INVALID_SCRIPT": "Dosya adı da dahil olmak üzere, komut dosyasının tam https adresini girin.",
+    "TEXT_REMOVED": "Kaldırıldı. Değişikliğin geçerli olması bir dakikayı bulabilir.",
+    "ERROR_INVALID_DOMAIN": "Kontrolünüz altında olan bir alan adı girin. Herkese açık CDN'ler ve dosya barındırma hizmetleri buraya eklenemez, bu nedenle bunun yerine komut dosyasının adresini “İzin Verilen Komut Dosyaları” bölümüne ekleyin."
+}

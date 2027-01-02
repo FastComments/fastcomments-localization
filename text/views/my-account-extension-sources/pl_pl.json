@@ -1,0 +1,21 @@
+{
+    "PAGE_TITLE": "Źródła rozszerzeń - FastComments",
+    "HEADING_EXTENSION_SOURCES": "Źródła rozszerzeń",
+    "TEXT_INTRO": "Własne rozszerzenia widżetu komentarzy można zawsze ładować z domen Twojego konta. Aby załadować rozszerzenie z innego miejsca, dodaj je tutaj. Wpisy na tej stronie są bezpłatne i nie wliczają się do liczby domen.",
+    "LABEL_DOMAIN": "Domena",
+    "BUTTON_ADD_SCRIPT": "Dodaj skrypt",
+    "HEADING_SCRIPTS": "Dozwolone skrypty",
+    "TEXT_NO_SCRIPTS": "Nie dodano żadnych skryptów",
+    "TEXT_NO_DOMAINS": "Nie dodano żadnych domen",
+    "LABEL_SCRIPT_URL": "Adres skryptu",
+    "HEADING_DOMAINS": "Dozwolone domeny",
+    "TEXT_DOMAINS": "Zezwala na każdy skrypt w domenie i jej subdomenach. Dodawaj tylko domeny, które kontrolujesz.",
+    "TEXT_SCRIPTS": "Zezwala na jeden skrypt o podanym pełnym adresie. Używaj tej opcji w przypadku publicznych sieci CDN. Wszystko po znaku „?” w adresie jest ignorowane.",
+    "BUTTON_REMOVE": "Usuń",
+    "BUTTON_ADD_DOMAIN": "Dodaj domenę",
+    "ERROR_LIMIT_REACHED": "Osiągnięto limit <%= maxSources %> wpisów. Usuń jeden, aby dodać kolejny.",
+    "TEXT_REMOVED": "Usunięto. Zastosowanie zmiany może potrwać do minuty.",
+    "ERROR_INVALID_SCRIPT": "Wprowadź pełny adres https skryptu, łącznie z nazwą pliku.",
+    "TEXT_ADDED": "Dodano. Zastosowanie zmiany może potrwać do minuty.",
+    "ERROR_INVALID_DOMAIN": "Wprowadź domenę, którą kontrolujesz. Publicznych sieci CDN i serwisów hostujących pliki nie można tu dodać, więc zamiast tego dodaj adres skryptu w sekcji „Dozwolone skrypty”."
+}

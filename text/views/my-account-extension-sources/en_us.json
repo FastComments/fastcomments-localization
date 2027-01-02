@@ -1,0 +1,21 @@
+{
+    "PAGE_TITLE": "Extension Sources - FastComments",
+    "HEADING_EXTENSION_SOURCES": "Extension Sources",
+    "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+    "HEADING_SCRIPTS": "Allowed Scripts",
+    "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+    "LABEL_SCRIPT_URL": "Script Address",
+    "TEXT_NO_SCRIPTS": "No scripts added",
+    "BUTTON_ADD_SCRIPT": "Add Script",
+    "HEADING_DOMAINS": "Allowed Domains",
+    "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+    "LABEL_DOMAIN": "Domain",
+    "TEXT_NO_DOMAINS": "No domains added",
+    "BUTTON_ADD_DOMAIN": "Add Domain",
+    "BUTTON_REMOVE": "Remove",
+    "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+    "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+    "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name.",
+    "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead.",
+    "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another."
+}

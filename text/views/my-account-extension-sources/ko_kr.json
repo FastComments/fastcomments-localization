@@ -1,0 +1,21 @@
+{
+    "PAGE_TITLE": "확장 프로그램 출처 - FastComments",
+    "HEADING_EXTENSION_SOURCES": "확장 프로그램 출처",
+    "TEXT_INTRO": "자체 댓글 위젯 확장 프로그램은 언제든지 계정의 도메인에서 불러올 수 있습니다. 다른 곳에서 불러오려면 여기에 추가하세요. 이 페이지에 추가한 항목에는 요금이 부과되지 않으며 도메인 수에도 포함되지 않습니다.",
+    "LABEL_DOMAIN": "도메인",
+    "HEADING_SCRIPTS": "허용된 스크립트",
+    "TEXT_NO_SCRIPTS": "추가된 스크립트가 없습니다",
+    "HEADING_DOMAINS": "허용된 도메인",
+    "LABEL_SCRIPT_URL": "스크립트 주소",
+    "BUTTON_ADD_SCRIPT": "스크립트 추가",
+    "TEXT_SCRIPTS": "전체 주소로 지정한 스크립트 하나를 허용합니다. 공개 CDN에는 이 방법을 사용하세요. 주소에서 물음표(?) 뒤에 오는 내용은 무시됩니다.",
+    "TEXT_DOMAINS": "도메인과 그 서브도메인의 모든 스크립트를 허용합니다. 본인이 관리하는 도메인만 추가하세요.",
+    "BUTTON_ADD_DOMAIN": "도메인 추가",
+    "TEXT_NO_DOMAINS": "추가된 도메인이 없습니다",
+    "BUTTON_REMOVE": "제거",
+    "TEXT_ADDED": "추가되었습니다. 적용되기까지 최대 1분이 걸릴 수 있습니다.",
+    "ERROR_INVALID_SCRIPT": "파일 이름을 포함하여 스크립트의 전체 https 주소를 입력하세요.",
+    "TEXT_REMOVED": "제거되었습니다. 적용되기까지 최대 1분이 걸릴 수 있습니다.",
+    "ERROR_LIMIT_REACHED": "최대 항목 수인 <%= maxSources %>개에 도달했습니다. 다른 항목을 추가하려면 기존 항목 하나를 제거하세요.",
+    "ERROR_INVALID_DOMAIN": "본인이 관리하는 도메인을 입력하세요. 공개 CDN과 파일 호스팅 서비스는 여기에 추가할 수 없으므로, 대신 ‘허용된 스크립트’에 스크립트 주소를 추가하세요."
+}

@@ -1,0 +1,21 @@
+{
+    "PAGE_TITLE": "Origini delle estensioni - FastComments",
+    "HEADING_EXTENSION_SOURCES": "Origini delle estensioni",
+    "TEXT_INTRO": "Le tue estensioni del widget dei commenti possono sempre essere caricate dai domini del tuo account. Per caricarne una da qualsiasi altra origine, aggiungila qui. Nessun elemento di questa pagina viene fatturato o conteggiato come dominio.",
+    "TEXT_SCRIPTS": "Consente un solo script, tramite il suo indirizzo completo. Usa questa opzione per le CDN pubbliche. Tutto ciò che segue un punto interrogativo (?) nell'indirizzo viene ignorato.",
+    "LABEL_DOMAIN": "Dominio",
+    "HEADING_SCRIPTS": "Script consentiti",
+    "LABEL_SCRIPT_URL": "Indirizzo dello script",
+    "HEADING_DOMAINS": "Domini consentiti",
+    "TEXT_DOMAINS": "Consente tutti gli script di un dominio e dei relativi sottodomini. Aggiungi solo domini che controlli.",
+    "TEXT_NO_SCRIPTS": "Nessuno script aggiunto",
+    "BUTTON_REMOVE": "Rimuovi",
+    "BUTTON_ADD_SCRIPT": "Aggiungi script",
+    "TEXT_NO_DOMAINS": "Nessun dominio aggiunto",
+    "BUTTON_ADD_DOMAIN": "Aggiungi dominio",
+    "TEXT_ADDED": "Aggiunto. La modifica può richiedere fino a un minuto per avere effetto.",
+    "ERROR_LIMIT_REACHED": "È stato raggiunto il limite di <%= maxSources %> voci. Rimuovine una per aggiungerne un'altra.",
+    "TEXT_REMOVED": "Rimosso. La modifica può richiedere fino a un minuto per avere effetto.",
+    "ERROR_INVALID_DOMAIN": "Inserisci un dominio che controlli. Qui non è possibile aggiungere CDN pubbliche o servizi di hosting di file; aggiungi invece l'indirizzo dello script nella sezione «Script consentiti».",
+    "ERROR_INVALID_SCRIPT": "Inserisci l'indirizzo HTTPS completo di uno script, incluso il nome del file."
+}

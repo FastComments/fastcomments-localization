@@ -1,0 +1,21 @@
+{
+    "HEADING_EXTENSION_SOURCES": "Viri razširitev",
+    "PAGE_TITLE": "Viri razširitev - FastComments",
+    "TEXT_SCRIPTS": "Dovoljuje en skript na podlagi njegovega celotnega naslova. To uporabite za javne CDN-je. Vse za znakom ? v naslovu se prezre.",
+    "TEXT_INTRO": "Lastne razširitve pripomočka za komentarje lahko vedno naložite z domen svojega računa. Če želite razširitev naložiti od drugod, jo dodajte tukaj. Nič na tej strani se ne zaračunava in ne šteje kot domena.",
+    "LABEL_SCRIPT_URL": "Naslov skripta",
+    "HEADING_SCRIPTS": "Dovoljeni skripti",
+    "TEXT_NO_SCRIPTS": "Ni dodanih skriptov",
+    "HEADING_DOMAINS": "Dovoljene domene",
+    "BUTTON_ADD_SCRIPT": "Dodaj skript",
+    "TEXT_DOMAINS": "Dovoljuje vse skripte v domeni in njenih poddomenah. Dodajte samo domene, ki jih nadzorujete.",
+    "BUTTON_REMOVE": "Odstrani",
+    "TEXT_NO_DOMAINS": "Ni dodanih domen",
+    "LABEL_DOMAIN": "Domena",
+    "BUTTON_ADD_DOMAIN": "Dodaj domeno",
+    "TEXT_REMOVED": "Odstranjeno. Lahko mine do ena minuta, preden sprememba začne veljati.",
+    "TEXT_ADDED": "Dodano. Lahko mine do ena minuta, preden sprememba začne veljati.",
+    "ERROR_INVALID_SCRIPT": "Vnesite celoten https naslov skripta, vključno z imenom datoteke.",
+    "ERROR_LIMIT_REACHED": "Dosežena je omejitev <%= maxSources %> vnosov. Odstranite enega, da dodate novega.",
+    "ERROR_INVALID_DOMAIN": "Vnesite domeno, ki jo nadzorujete. Javnih CDN-jev in storitev za gostovanje datotek tukaj ni mogoče dodati, zato namesto tega dodajte naslov skripta v razdelku »Dovoljeni skripti«."
+}

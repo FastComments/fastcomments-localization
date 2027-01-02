@@ -1,0 +1,21 @@
+{
+    "PAGE_TITLE": "Erweiterungsquellen - FastComments",
+    "HEADING_EXTENSION_SOURCES": "Erweiterungsquellen",
+    "TEXT_NO_SCRIPTS": "Keine Skripte hinzugefügt",
+    "LABEL_SCRIPT_URL": "Skriptadresse",
+    "HEADING_DOMAINS": "Zulässige Domains",
+    "BUTTON_ADD_SCRIPT": "Skript hinzufügen",
+    "LABEL_DOMAIN": "Domain",
+    "HEADING_SCRIPTS": "Zulässige Skripte",
+    "TEXT_SCRIPTS": "Lässt ein einzelnes Skript über seine vollständige Adresse zu. Verwenden Sie dies für öffentliche CDNs. Alles nach einem ? in der Adresse wird ignoriert.",
+    "TEXT_INTRO": "Ihre eigenen Kommentar-Widget-Erweiterungen können immer von den Domains Ihres Kontos geladen werden. Um eine Erweiterung von einem anderen Ort zu laden, fügen Sie sie hier hinzu. Einträge auf dieser Seite werden weder berechnet noch als Domain gezählt.",
+    "TEXT_DOMAINS": "Lässt alle Skripte auf einer Domain und ihren Subdomains zu. Fügen Sie nur Domains hinzu, die Sie kontrollieren.",
+    "BUTTON_REMOVE": "Entfernen",
+    "BUTTON_ADD_DOMAIN": "Domain hinzufügen",
+    "TEXT_NO_DOMAINS": "Keine Domains hinzugefügt",
+    "ERROR_INVALID_SCRIPT": "Geben Sie die vollständige HTTPS-Adresse eines Skripts einschließlich des Dateinamens ein.",
+    "TEXT_REMOVED": "Entfernt. Es kann bis zu einer Minute dauern, bis die Änderung wirksam wird.",
+    "ERROR_LIMIT_REACHED": "Die maximale Anzahl von <%= maxSources %> Einträgen wurde erreicht. Entfernen Sie einen Eintrag, um einen weiteren hinzuzufügen.",
+    "TEXT_ADDED": "Hinzugefügt. Es kann bis zu einer Minute dauern, bis die Änderung wirksam wird.",
+    "ERROR_INVALID_DOMAIN": "Geben Sie eine Domain ein, die Sie kontrollieren. Öffentliche CDNs und Filehoster können hier nicht hinzugefügt werden. Tragen Sie stattdessen die Adresse des Skripts unter „Zulässige Skripte“ ein."
+}

@@ -8120,7 +8120,9 @@
                 "NAV_WIDGETS": "Widgets",
                 "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
                 "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
-                "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform"
+                "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain",
+                "NAV_EXTENSION_SOURCES": "Extension Sources"
             },
             "my-account-canvas-lti-config-delete": {
                 "DELETE_HEADING": "Delete This Configuration?",
@@ -11210,6 +11212,27 @@
                 "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
                 "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
                 "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on."
+            },
+            "my-account-extension-sources": {
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "LABEL_DOMAIN": "Domain",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "BUTTON_REMOVE": "Remove",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead.",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another.",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name.",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "BUTTON_ADD_DOMAIN": "Add Domain"
             }
         },
         "es_es": {
@@ -19332,7 +19355,9 @@
                 "NAV_GET_CODE": "Comment Widget Code",
                 "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
                 "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
-                "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform"
+                "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain",
+                "NAV_EXTENSION_SOURCES": "Extension Sources"
             },
             "my-account-canvas-lti-config-connect": {
                 "PAGE_TITLE": "LTI Connect - FastComments"
@@ -22422,6 +22447,27 @@
                 "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
                 "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
                 "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications"
+            },
+            "my-account-extension-sources": {
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "LABEL_DOMAIN": "Domain",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "BUTTON_ADD_DOMAIN": "Add Domain",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "BUTTON_REMOVE": "Remove",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name.",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another.",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead."
             }
         },
         "pl_pl": {
@@ -30530,7 +30576,9 @@
                 "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
                 "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
                 "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
-                "NAV_GET_CODE": "Comment Widget Code"
+                "NAV_GET_CODE": "Comment Widget Code",
+                "NAV_EXTENSION_SOURCES": "Extension Sources",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain"
             },
             "my-account-canvas-lti-config-connect": {
                 "PAGE_TITLE": "LTI Connect - FastComments"
@@ -33620,6 +33668,27 @@
                 "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
                 "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
                 "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>."
+            },
+            "my-account-extension-sources": {
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "LABEL_DOMAIN": "Domain",
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "BUTTON_REMOVE": "Remove",
+                "BUTTON_ADD_DOMAIN": "Add Domain",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another.",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name.",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead."
             }
         },
         "de_de": {
@@ -41726,7 +41795,9 @@
                 "NAV_GET_CODE": "Comment Widget Code",
                 "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
                 "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
-                "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform"
+                "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
+                "NAV_EXTENSION_SOURCES": "Extension Sources",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain"
             },
             "my-account-canvas-lti-config-delete": {
                 "BUTTON_CANCEL": "Cancel",
@@ -44816,6 +44887,27 @@
                 "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
                 "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
                 "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice."
+            },
+            "my-account-extension-sources": {
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "LABEL_DOMAIN": "Domain",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "BUTTON_REMOVE": "Remove",
+                "BUTTON_ADD_DOMAIN": "Add Domain",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name.",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another.",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead."
             }
         },
         "it_it": {
@@ -52911,7 +53003,9 @@
                 "NAV_GET_CODE": "Comment Widget Code",
                 "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
                 "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
-                "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed"
+                "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
+                "NAV_EXTENSION_SOURCES": "Extension Sources",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain"
             },
             "my-account-canvas-lti-config-connect": {
                 "PAGE_TITLE": "LTI Connect - FastComments"
@@ -56001,6 +56095,27 @@
                 "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
                 "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
                 "SIGN_IN_TURN_ON": "Sign in and turn comments back on"
+            },
+            "my-account-extension-sources": {
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "LABEL_DOMAIN": "Domain",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "BUTTON_REMOVE": "Remove",
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "BUTTON_ADD_DOMAIN": "Add Domain",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another.",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead.",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name."
             }
         },
         "ru_ru": {
@@ -64107,7 +64222,9 @@
                 "NAV_WIDGETS": "Widgets",
                 "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
                 "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
-                "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget"
+                "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
+                "NAV_EXTENSION_SOURCES": "Extension Sources",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain"
             },
             "my-account-canvas-lti-config-delete": {
                 "BUTTON_CANCEL": "Cancel",
@@ -67197,6 +67314,27 @@
                 "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
                 "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
                 "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice."
+            },
+            "my-account-extension-sources": {
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "LABEL_DOMAIN": "Domain",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "BUTTON_REMOVE": "Remove",
+                "BUTTON_ADD_DOMAIN": "Add Domain",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name.",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead.",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another."
             }
         },
         "pt_br": {
@@ -74615,7 +74753,9 @@
                 "NAV_WIDGETS": "Widgets",
                 "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
                 "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
-                "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed"
+                "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
+                "NAV_EXTENSION_SOURCES": "Extension Sources",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain"
             },
             "my-account-canvas-lti-config-delete": {
                 "PAGE_TITLE": "Delete LTI Configuration - FastComments",
@@ -77713,6 +77853,27 @@
                 "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
                 "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
                 "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice."
+            },
+            "my-account-extension-sources": {
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "LABEL_DOMAIN": "Domain",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "BUTTON_REMOVE": "Remove",
+                "BUTTON_ADD_DOMAIN": "Add Domain",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead.",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another.",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name."
             }
         },
         "ja_jp": {
@@ -85812,7 +85973,9 @@
                 "NAV_GET_CODE": "Comment Widget Code",
                 "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
                 "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
-                "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget"
+                "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain",
+                "NAV_EXTENSION_SOURCES": "Extension Sources"
             },
             "my-account-canvas-lti-config-connect": {
                 "PAGE_TITLE": "LTI Connect - FastComments"
@@ -88902,6 +89065,27 @@
                 "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
                 "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
                 "SIGN_IN_TURN_ON": "Sign in and turn comments back on"
+            },
+            "my-account-extension-sources": {
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "LABEL_DOMAIN": "Domain",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "BUTTON_ADD_DOMAIN": "Add Domain",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "BUTTON_REMOVE": "Remove",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead.",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name.",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another.",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect."
             }
         },
         "tr_tr": {
@@ -97001,7 +97185,9 @@
                 "NAV_GET_CODE": "Comment Widget Code",
                 "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
                 "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
-                "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed"
+                "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
+                "NAV_EXTENSION_SOURCES": "Extension Sources",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain"
             },
             "my-account-canvas-lti-config-delete": {
                 "BUTTON_CANCEL": "Cancel",
@@ -100091,6 +100277,27 @@
                 "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
                 "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
                 "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice."
+            },
+            "my-account-extension-sources": {
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "BUTTON_ADD_DOMAIN": "Add Domain",
+                "LABEL_DOMAIN": "Domain",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "BUTTON_REMOVE": "Remove",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another.",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name.",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead."
             }
         },
         "zh_cn": {
@@ -108189,7 +108396,9 @@
                 "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
                 "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
                 "NAV_GET_CODE": "Comment Widget Code",
-                "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform"
+                "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
+                "NAV_EXTENSION_SOURCES": "Extension Sources",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain"
             },
             "my-account-canvas-lti-config-connect": {
                 "PAGE_TITLE": "LTI Connect - FastComments"
@@ -111279,6 +111488,27 @@
                 "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
                 "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
                 "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:"
+            },
+            "my-account-extension-sources": {
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "LABEL_DOMAIN": "Domain",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "BUTTON_REMOVE": "Remove",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "BUTTON_ADD_DOMAIN": "Add Domain",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead.",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another.",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name."
             }
         },
         "ko_kr": {
@@ -119376,7 +119606,9 @@
                 "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
                 "NAV_GET_CODE": "Comment Widget Code",
                 "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
-                "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget"
+                "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
+                "NAV_EXTENSION_SOURCES": "Extension Sources",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain"
             },
             "my-account-canvas-lti-config-delete": {
                 "BUTTON_CANCEL": "Cancel",
@@ -122466,6 +122698,27 @@
                 "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
                 "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
                 "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on."
+            },
+            "my-account-extension-sources": {
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "LABEL_DOMAIN": "Domain",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "BUTTON_ADD_DOMAIN": "Add Domain",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "BUTTON_REMOVE": "Remove",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name.",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another.",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead."
             }
         },
         "zh_tw": {
@@ -130562,7 +130815,9 @@
                 "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
                 "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
                 "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
-                "NAV_GET_CODE": "Comment Widget Code"
+                "NAV_GET_CODE": "Comment Widget Code",
+                "NAV_EXTENSION_SOURCES": "Extension Sources",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain"
             },
             "my-account-canvas-lti-config-delete": {
                 "BUTTON_CANCEL": "Cancel",
@@ -133652,6 +133907,27 @@
                 "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
                 "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
                 "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications"
+            },
+            "my-account-extension-sources": {
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "LABEL_DOMAIN": "Domain",
+                "BUTTON_REMOVE": "Remove",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "BUTTON_ADD_DOMAIN": "Add Domain",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name.",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead.",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another."
             }
         },
         "he": {
@@ -141748,7 +142024,9 @@
                 "NAV_WIDGETS": "Widgets",
                 "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
                 "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
-                "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed"
+                "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain",
+                "NAV_EXTENSION_SOURCES": "Extension Sources"
             },
             "my-account-canvas-lti-config-delete": {
                 "PAGE_TITLE": "Delete LTI Configuration - FastComments",
@@ -144838,6 +145116,27 @@
                 "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
                 "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
                 "SUBJECT": "Comments are switched off on <%= siteName %>"
+            },
+            "my-account-extension-sources": {
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "LABEL_DOMAIN": "Domain",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "BUTTON_REMOVE": "Remove",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name.",
+                "BUTTON_ADD_DOMAIN": "Add Domain",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead.",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another."
             }
         },
         "hr_hr": {
@@ -152934,7 +153233,9 @@
                 "NAV_WIDGETS": "Widgets",
                 "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
                 "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
-                "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed"
+                "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
+                "NAV_EXTENSION_SOURCES": "Extension Sources",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain"
             },
             "my-account-canvas-lti-config-delete": {
                 "PAGE_TITLE": "Delete LTI Configuration - FastComments",
@@ -156024,6 +156325,27 @@
                 "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
                 "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
                 "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on."
+            },
+            "my-account-extension-sources": {
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "LABEL_DOMAIN": "Domain",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "BUTTON_ADD_DOMAIN": "Add Domain",
+                "BUTTON_REMOVE": "Remove",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name.",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead.",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another."
             }
         },
         "da_dk": {
@@ -164120,7 +164442,9 @@
                 "NAV_GET_CODE": "Comment Widget Code",
                 "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
                 "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
-                "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed"
+                "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
+                "NAV_EXTENSION_SOURCES": "Extension Sources",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain"
             },
             "my-account-canvas-lti-config-delete": {
                 "BUTTON_CANCEL": "Cancel",
@@ -167210,6 +167534,27 @@
                 "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
                 "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
                 "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications"
+            },
+            "my-account-extension-sources": {
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "LABEL_DOMAIN": "Domain",
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "BUTTON_REMOVE": "Remove",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "BUTTON_ADD_DOMAIN": "Add Domain",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead.",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another.",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name."
             }
         },
         "ru_ua": {
@@ -175306,7 +175651,9 @@
                 "NAV_GET_CODE": "Comment Widget Code",
                 "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
                 "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
-                "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform"
+                "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
+                "NAV_EXTENSION_SOURCES": "Extension Sources",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain"
             },
             "my-account-canvas-lti-config-delete": {
                 "BUTTON_CANCEL": "Cancel",
@@ -178396,6 +178743,27 @@
                 "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
                 "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
                 "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>."
+            },
+            "my-account-extension-sources": {
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "LABEL_DOMAIN": "Domain",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "BUTTON_ADD_DOMAIN": "Add Domain",
+                "BUTTON_REMOVE": "Remove",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name.",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another.",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead."
             }
         },
         "uk_ua": {
@@ -186492,7 +186860,9 @@
                 "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
                 "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
                 "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
-                "NAV_GET_CODE": "Comment Widget Code"
+                "NAV_GET_CODE": "Comment Widget Code",
+                "NAV_EXTENSION_SOURCES": "Extension Sources",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain"
             },
             "my-account-canvas-lti-config-connect": {
                 "PAGE_TITLE": "LTI Connect - FastComments"
@@ -189582,6 +189952,27 @@
                 "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
                 "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
                 "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>."
+            },
+            "my-account-extension-sources": {
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "LABEL_DOMAIN": "Domain",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "BUTTON_REMOVE": "Remove",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "BUTTON_ADD_DOMAIN": "Add Domain",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another.",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name.",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead.",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect."
             }
         },
         "bg_bg": {
@@ -197667,7 +198058,9 @@
                 "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
                 "NAV_GET_CODE": "Comment Widget Code",
                 "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
-                "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform"
+                "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
+                "NAV_EXTENSION_SOURCES": "Extension Sources",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain"
             },
             "my-account-canvas-lti-config-connect": {
                 "PAGE_TITLE": "LTI Connect - FastComments"
@@ -200757,6 +201150,27 @@
                 "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
                 "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
                 "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications"
+            },
+            "my-account-extension-sources": {
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "LABEL_DOMAIN": "Domain",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "BUTTON_REMOVE": "Remove",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "BUTTON_ADD_DOMAIN": "Add Domain",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name.",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead.",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another."
             }
         },
         "el_cy": {
@@ -208853,7 +209267,9 @@
                 "NAV_GET_CODE": "Comment Widget Code",
                 "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
                 "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
-                "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed"
+                "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
+                "NAV_EXTENSION_SOURCES": "Extension Sources",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain"
             },
             "my-account-canvas-lti-config-connect": {
                 "PAGE_TITLE": "LTI Connect - FastComments"
@@ -211943,6 +212359,27 @@
                 "LOADS_LAST_7_DAYS": "Times the widget was loaded in the last 7 days:",
                 "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
                 "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications"
+            },
+            "my-account-extension-sources": {
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "LABEL_DOMAIN": "Domain",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "BUTTON_REMOVE": "Remove",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another.",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead.",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name.",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "BUTTON_ADD_DOMAIN": "Add Domain"
             }
         },
         "el_gr": {
@@ -220039,7 +220476,9 @@
                 "NAV_GET_CODE": "Comment Widget Code",
                 "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
                 "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
-                "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget"
+                "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
+                "NAV_EXTENSION_SOURCES": "Extension Sources",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain"
             },
             "my-account-canvas-lti-config-delete": {
                 "DELETE_HEADING": "Delete This Configuration?",
@@ -223129,6 +223568,27 @@
                 "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
                 "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
                 "SIGN_IN_TURN_ON": "Sign in and turn comments back on"
+            },
+            "my-account-extension-sources": {
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "BUTTON_REMOVE": "Remove",
+                "LABEL_DOMAIN": "Domain",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "BUTTON_ADD_DOMAIN": "Add Domain",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead.",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name.",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another."
             }
         },
         "sr_ba": {
@@ -231225,7 +231685,9 @@
                 "NAV_GET_CODE": "Comment Widget Code",
                 "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
                 "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
-                "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed"
+                "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
+                "NAV_EXTENSION_SOURCES": "Extension Sources",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain"
             },
             "my-account-canvas-lti-config-delete": {
                 "PAGE_TITLE": "Delete LTI Configuration - FastComments",
@@ -234315,6 +234777,27 @@
                 "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on.",
                 "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
                 "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>."
+            },
+            "my-account-extension-sources": {
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "LABEL_DOMAIN": "Domain",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "BUTTON_REMOVE": "Remove",
+                "BUTTON_ADD_DOMAIN": "Add Domain",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead.",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another.",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name."
             }
         },
         "sr_me": {
@@ -242411,7 +242894,9 @@
                 "NAV_GET_CODE": "Comment Widget Code",
                 "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
                 "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
-                "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed"
+                "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
+                "NAV_EXTENSION_SOURCES": "Extension Sources",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain"
             },
             "my-account-canvas-lti-config-connect": {
                 "PAGE_TITLE": "LTI Connect - FastComments"
@@ -245501,6 +245986,27 @@
                 "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
                 "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
                 "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>."
+            },
+            "my-account-extension-sources": {
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "LABEL_DOMAIN": "Domain",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "BUTTON_REMOVE": "Remove",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "BUTTON_ADD_DOMAIN": "Add Domain",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another.",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead.",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name."
             }
         },
         "sr_rs": {
@@ -253597,7 +254103,9 @@
                 "NAV_GET_CODE": "Comment Widget Code",
                 "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
                 "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
-                "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed"
+                "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
+                "NAV_EXTENSION_SOURCES": "Extension Sources",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain"
             },
             "my-account-canvas-lti-config-delete": {
                 "DELETE_HEADING": "Delete This Configuration?",
@@ -256687,6 +257195,27 @@
                 "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
                 "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
                 "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications"
+            },
+            "my-account-extension-sources": {
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "LABEL_DOMAIN": "Domain",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "BUTTON_REMOVE": "Remove",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "BUTTON_ADD_DOMAIN": "Add Domain",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead.",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name.",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another."
             }
         },
         "sl_sl": {
@@ -264783,7 +265312,9 @@
                 "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
                 "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
                 "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
-                "NAV_GET_CODE": "Comment Widget Code"
+                "NAV_GET_CODE": "Comment Widget Code",
+                "NAV_EXTENSION_SOURCES": "Extension Sources",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain"
             },
             "my-account-canvas-lti-config-connect": {
                 "PAGE_TITLE": "LTI Connect - FastComments"
@@ -267873,6 +268404,27 @@
                 "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
                 "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
                 "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on."
+            },
+            "my-account-extension-sources": {
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "BUTTON_REMOVE": "Remove",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "LABEL_DOMAIN": "Domain",
+                "BUTTON_ADD_DOMAIN": "Add Domain",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name.",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another.",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead."
             }
         },
         "sr_latn_rs": {
@@ -275951,7 +276503,9 @@
                 "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
                 "NAV_GET_CODE": "Comment Widget Code",
                 "NAV_WIDGETS": "Widgets",
-                "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform"
+                "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
+                "NAV_EXTENSION_SOURCES": "Extension Sources",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain"
             },
             "my-account-canvas-lti-config-delete": {
                 "BUTTON_CONFIRM_DELETE": "Delete Configuration",
@@ -279041,6 +279595,27 @@
                 "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
                 "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
                 "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice."
+            },
+            "my-account-extension-sources": {
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "LABEL_DOMAIN": "Domain",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead.",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another.",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "BUTTON_ADD_DOMAIN": "Add Domain",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name.",
+                "BUTTON_REMOVE": "Remove"
             }
         },
         "nl_nl": {
@@ -287136,7 +287711,9 @@
                 "NAV_GET_CODE": "Comment Widget Code",
                 "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
                 "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
-                "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget"
+                "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
+                "NAV_EXTENSION_SOURCES": "Extension Sources",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain"
             },
             "my-account-canvas-lti-config-connect": {
                 "PAGE_TITLE": "LTI Connect - FastComments"
@@ -290226,6 +290803,27 @@
                 "SIGN_IN_TURN_ON": "Sign in and turn comments back on",
                 "UNSUBSCRIBE_HERE": "Unsubscribe from these notifications",
                 "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>."
+            },
+            "my-account-extension-sources": {
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "LABEL_DOMAIN": "Domain",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "BUTTON_REMOVE": "Remove",
+                "BUTTON_ADD_DOMAIN": "Add Domain",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name.",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another.",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead.",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect."
             }
         },
         "ar": {
@@ -293526,7 +294124,9 @@
                 "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
                 "NAV_GET_CODE": "Comment Widget Code",
                 "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
-                "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed"
+                "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
+                "NAV_EXTENSION_SOURCES": "Extension Sources",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain"
             },
             "demo-ticketing": {
                 "HERO_TITLE_LIGHT": "Ticketing ",
@@ -301996,6 +302596,27 @@
                 "FROM_NAME": "FastComments",
                 "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
                 "BANNER_TEXT": "FastComments Billing"
+            },
+            "my-account-extension-sources": {
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name.",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "BUTTON_REMOVE": "Remove",
+                "LABEL_DOMAIN": "Domain",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead.",
+                "BUTTON_ADD_DOMAIN": "Add Domain",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another."
             }
         },
         "hi_in": {
@@ -305499,7 +306120,9 @@
                 "NAV_GET_CODE": "Comment Widget Code",
                 "NAV_WIDGETS_SEARCH_TERMS": "widget, widgets, code, embed",
                 "NAV_INSTALL_SEARCH_TERMS": "install, setup, add, code, embed, snippet, script, widget, platform",
-                "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget"
+                "NAV_GET_CODE_SEARCH_TERMS": "code, snippet, embed, script, install, widget",
+                "NAV_EXTENSION_SOURCES": "Extension Sources",
+                "NAV_EXTENSION_SOURCES_SEARCH_TERMS": "extension, extensions, plugin, custom script, scripts, allow, allowlist, whitelist, cdn, domain"
             },
             "demo-ticketing": {
                 "HERO_TITLE_BOLD": "Demo",
@@ -314291,6 +314914,27 @@
                 "STILL_LOADING": "Comments are switched off on <strong><%= siteName %></strong> because your FastComments account has no active subscription. The comment widget is still on your site, so visitors may see a billing notice.",
                 "HOW_TO_REMOVE": "If you no longer want comments on your site, remove the FastComments code from your pages. These reminders stop once the widget is no longer loaded, or when you <a href=\"<%= unsubscribeLink.url %>\">opt out</a>.",
                 "HOW_TO_RESTORE": "Your comments and settings are still saved. Adding a payment method turns comments back on."
+            },
+            "my-account-extension-sources": {
+                "PAGE_TITLE": "Extension Sources - FastComments",
+                "LABEL_SCRIPT_URL": "Script Address",
+                "TEXT_NO_SCRIPTS": "No scripts added",
+                "HEADING_EXTENSION_SOURCES": "Extension Sources",
+                "HEADING_SCRIPTS": "Allowed Scripts",
+                "HEADING_DOMAINS": "Allowed Domains",
+                "TEXT_INTRO": "Your own comment widget extensions can always be loaded from your account's domains. To load one from anywhere else, add it here. Nothing on this page is billed or counted as a domain.",
+                "TEXT_SCRIPTS": "Allows one script, by its full address. Use this for public CDNs. Anything after a ? in the address is ignored.",
+                "BUTTON_ADD_SCRIPT": "Add Script",
+                "LABEL_DOMAIN": "Domain",
+                "TEXT_DOMAINS": "Allows every script on a domain and its subdomains. Only add domains you control.",
+                "BUTTON_REMOVE": "Remove",
+                "BUTTON_ADD_DOMAIN": "Add Domain",
+                "TEXT_NO_DOMAINS": "No domains added",
+                "TEXT_REMOVED": "Removed. It can take up to a minute to take effect.",
+                "TEXT_ADDED": "Added. It can take up to a minute to take effect.",
+                "ERROR_INVALID_DOMAIN": "Enter a domain that you control. Public CDNs and file hosts can't be added here, so add the address of the script under Allowed Scripts instead.",
+                "ERROR_INVALID_SCRIPT": "Enter the full https address of a script, including the file name.",
+                "ERROR_LIMIT_REACHED": "The limit of <%= maxSources %> entries has been reached. Remove one to add another."
             }
         }
     }

@@ -1,0 +1,21 @@
+{
+    "PAGE_TITLE": "Fontes de extensões - FastComments",
+    "HEADING_EXTENSION_SOURCES": "Fontes de extensões",
+    "TEXT_INTRO": "Suas próprias extensões do widget de comentários sempre podem ser carregadas a partir dos domínios da sua conta. Para carregar uma de qualquer outro lugar, adicione-a aqui. Nada nesta página é cobrado nem contabilizado como domínio.",
+    "LABEL_DOMAIN": "Domínio",
+    "TEXT_SCRIPTS": "Permite um único script, pelo endereço completo. Use esta opção para CDNs públicas. Tudo o que vier depois de um ponto de interrogação (?) no endereço é ignorado.",
+    "HEADING_SCRIPTS": "Scripts permitidos",
+    "LABEL_SCRIPT_URL": "Endereço do script",
+    "TEXT_NO_SCRIPTS": "Nenhum script adicionado",
+    "HEADING_DOMAINS": "Domínios permitidos",
+    "BUTTON_ADD_SCRIPT": "Adicionar script",
+    "TEXT_DOMAINS": "Permite todos os scripts em um domínio e seus subdomínios. Adicione apenas domínios que você controla.",
+    "TEXT_NO_DOMAINS": "Nenhum domínio adicionado",
+    "BUTTON_REMOVE": "Remover",
+    "BUTTON_ADD_DOMAIN": "Adicionar domínio",
+    "ERROR_INVALID_DOMAIN": "Insira um domínio que você controla. CDNs públicas e serviços de hospedagem de arquivos não podem ser adicionados aqui; portanto, adicione o endereço do script em “Scripts permitidos”.",
+    "TEXT_REMOVED": "Removido. Pode levar até um minuto para que a alteração entre em vigor.",
+    "ERROR_LIMIT_REACHED": "O limite de <%= maxSources %> entradas foi atingido. Remova uma para adicionar outra.",
+    "TEXT_ADDED": "Adicionado. Pode levar até um minuto para que a alteração entre em vigor.",
+    "ERROR_INVALID_SCRIPT": "Insira o endereço https completo de um script, incluindo o nome do arquivo."
+}

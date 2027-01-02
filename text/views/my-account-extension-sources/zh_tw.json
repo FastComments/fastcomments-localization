@@ -1,0 +1,21 @@
+{
+    "HEADING_EXTENSION_SOURCES": "擴充功能來源",
+    "TEXT_SCRIPTS": "允許一個以完整位址指定的腳本。公共 CDN 請使用此方式。位址中問號 (?) 之後的任何內容都將被忽略。",
+    "BUTTON_ADD_SCRIPT": "新增腳本",
+    "TEXT_INTRO": "您自己的評論小工具擴充功能始終可以從您帳戶的網域載入。若要從其他位置載入，請在此處新增。在此頁面新增的項目不收費，也不計入網域數量。",
+    "PAGE_TITLE": "擴充功能來源 - FastComments",
+    "LABEL_DOMAIN": "網域",
+    "BUTTON_REMOVE": "移除",
+    "LABEL_SCRIPT_URL": "腳本位址",
+    "HEADING_DOMAINS": "允許的網域",
+    "TEXT_NO_SCRIPTS": "未新增任何腳本",
+    "HEADING_SCRIPTS": "允許的腳本",
+    "TEXT_DOMAINS": "允許某個網域及其子網域上的所有腳本。請僅新增您控制的網域。",
+    "BUTTON_ADD_DOMAIN": "新增網域",
+    "TEXT_NO_DOMAINS": "未新增任何網域",
+    "TEXT_REMOVED": "已移除。最多可能需要一分鐘才能生效。",
+    "TEXT_ADDED": "已新增。最多可能需要一分鐘才能生效。",
+    "ERROR_INVALID_SCRIPT": "請輸入腳本的完整 https 位址，包括檔案名稱。",
+    "ERROR_INVALID_DOMAIN": "請輸入您控制的網域。公共 CDN 和檔案託管服務無法在此處新增，請改為在「允許的腳本」下新增腳本位址。",
+    "ERROR_LIMIT_REACHED": "已達到 <%= maxSources %> 個項目的上限。請先移除一個項目，再新增其他項目。"
+}

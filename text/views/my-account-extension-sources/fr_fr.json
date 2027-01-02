@@ -1,0 +1,21 @@
+{
+    "PAGE_TITLE": "Sources des extensions - FastComments",
+    "HEADING_EXTENSION_SOURCES": "Sources des extensions",
+    "TEXT_INTRO": "Vous pouvez toujours charger vos propres extensions du widget de commentaires depuis les domaines de votre compte. Pour en charger une depuis un autre emplacement, ajoutez-la ici. Aucun élément de cette page n'est facturé ni comptabilisé comme un domaine.",
+    "HEADING_SCRIPTS": "Scripts autorisés",
+    "LABEL_DOMAIN": "Domaine",
+    "TEXT_SCRIPTS": "Autorise un seul script, par son adresse complète. À utiliser pour les CDN publics. Tout ce qui suit un « ? » dans l'adresse est ignoré.",
+    "TEXT_DOMAINS": "Autorise tous les scripts d'un domaine et de ses sous-domaines. N'ajoutez que des domaines que vous contrôlez.",
+    "TEXT_NO_DOMAINS": "Aucun domaine ajouté",
+    "TEXT_NO_SCRIPTS": "Aucun script ajouté",
+    "LABEL_SCRIPT_URL": "Adresse du script",
+    "HEADING_DOMAINS": "Domaines autorisés",
+    "BUTTON_ADD_SCRIPT": "Ajouter un script",
+    "BUTTON_REMOVE": "Retirer",
+    "TEXT_REMOVED": "Retiré. La prise en compte peut prendre jusqu'à une minute.",
+    "ERROR_INVALID_DOMAIN": "Saisissez un domaine que vous contrôlez. Les CDN publics et les hébergeurs de fichiers ne peuvent pas être ajoutés ici ; ajoutez plutôt l'adresse du script dans la section « Scripts autorisés ».",
+    "ERROR_LIMIT_REACHED": "La limite de <%= maxSources %> entrées a été atteinte. Retirez-en une pour en ajouter une autre.",
+    "ERROR_INVALID_SCRIPT": "Saisissez l'adresse https complète du script, y compris le nom du fichier.",
+    "TEXT_ADDED": "Ajouté. La prise en compte peut prendre jusqu'à une minute.",
+    "BUTTON_ADD_DOMAIN": "Ajouter un domaine"
+}

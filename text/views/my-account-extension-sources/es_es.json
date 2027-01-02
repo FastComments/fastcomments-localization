@@ -1,0 +1,21 @@
+{
+    "HEADING_EXTENSION_SOURCES": "Fuentes de extensiones",
+    "PAGE_TITLE": "Fuentes de extensiones - FastComments",
+    "HEADING_SCRIPTS": "Scripts permitidos",
+    "TEXT_SCRIPTS": "Permite un único script, mediante su dirección completa. Usa esta opción para redes de distribución de contenido (CDN) públicas. Todo lo que aparezca después de un signo de interrogación (?) en la dirección se ignora.",
+    "TEXT_INTRO": "Las extensiones propias de tu widget de comentarios siempre se pueden cargar desde los dominios de tu cuenta. Para cargar una desde cualquier otro lugar, agrégala aquí. Nada de lo que aparece en esta página se factura ni se contabiliza como dominio.",
+    "BUTTON_ADD_SCRIPT": "Agregar script",
+    "LABEL_DOMAIN": "Dominio",
+    "HEADING_DOMAINS": "Dominios permitidos",
+    "TEXT_NO_SCRIPTS": "No se han agregado scripts",
+    "LABEL_SCRIPT_URL": "Dirección del script",
+    "TEXT_DOMAINS": "Permite todos los scripts de un dominio y sus subdominios. Agrega únicamente dominios que controles.",
+    "BUTTON_ADD_DOMAIN": "Agregar dominio",
+    "TEXT_NO_DOMAINS": "No se han agregado dominios",
+    "BUTTON_REMOVE": "Eliminar",
+    "TEXT_ADDED": "Agregado. Puede tardar hasta un minuto en surtir efecto.",
+    "TEXT_REMOVED": "Eliminado. Puede tardar hasta un minuto en surtir efecto.",
+    "ERROR_INVALID_SCRIPT": "Introduce la dirección https completa de un script, incluido el nombre del archivo.",
+    "ERROR_LIMIT_REACHED": "Se ha alcanzado el límite de <%= maxSources %> entradas. Elimina una para agregar otra.",
+    "ERROR_INVALID_DOMAIN": "Introduce un dominio que controles. Aquí no se pueden agregar redes de distribución de contenido (CDN) públicas ni servicios de alojamiento de archivos, así que agrega la dirección del script en la sección «Scripts permitidos»."
+}

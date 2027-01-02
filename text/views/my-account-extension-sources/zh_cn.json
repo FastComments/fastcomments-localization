@@ -1,0 +1,21 @@
+{
+    "PAGE_TITLE": "扩展程序来源 - FastComments",
+    "HEADING_EXTENSION_SOURCES": "扩展程序来源",
+    "TEXT_INTRO": "您自己的评论小部件扩展程序始终可以从您账户的域名加载。要从其他位置加载，请在此处添加。在此页面添加的条目不收费，也不计入域名数量。",
+    "HEADING_SCRIPTS": "允许的脚本",
+    "BUTTON_ADD_SCRIPT": "添加脚本",
+    "TEXT_NO_SCRIPTS": "未添加任何脚本",
+    "LABEL_SCRIPT_URL": "脚本地址",
+    "TEXT_SCRIPTS": "允许一个以完整地址指定的脚本。公共 CDN 请使用此方式。地址中问号 (?) 之后的任何内容都将被忽略。",
+    "LABEL_DOMAIN": "域名",
+    "HEADING_DOMAINS": "允许的域名",
+    "TEXT_DOMAINS": "允许某个域名及其子域名上的所有脚本。请仅添加您控制的域名。",
+    "BUTTON_REMOVE": "移除",
+    "TEXT_NO_DOMAINS": "未添加任何域名",
+    "BUTTON_ADD_DOMAIN": "添加域名",
+    "TEXT_REMOVED": "已移除。最多可能需要一分钟才能生效。",
+    "TEXT_ADDED": "已添加。最多可能需要一分钟才能生效。",
+    "ERROR_INVALID_DOMAIN": "请输入您控制的域名。公共 CDN 和文件托管服务无法在此处添加，请改为在“允许的脚本”下添加脚本地址。",
+    "ERROR_LIMIT_REACHED": "已达到 <%= maxSources %> 个条目的上限。请先移除一个条目，再添加新条目。",
+    "ERROR_INVALID_SCRIPT": "请输入脚本的完整 https 地址，包括文件名。"
+}

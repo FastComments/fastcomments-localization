@@ -1,0 +1,21 @@
+{
+    "PAGE_TITLE": "Izvori proširenja - FastComments",
+    "HEADING_SCRIPTS": "Dopuštene skripte",
+    "HEADING_EXTENSION_SOURCES": "Izvori proširenja",
+    "TEXT_SCRIPTS": "Dopušta jednu skriptu, prema njezinoj punoj adresi. Koristite ovo za javne CDN-ove. Sve nakon znaka ? u adresi se zanemaruje.",
+    "TEXT_INTRO": "Vaša vlastita proširenja widgeta za komentare uvijek se mogu učitati s domena vašeg računa. Da biste neko proširenje učitali s drugog mjesta, dodajte ga ovdje. Ništa na ovoj stranici ne naplaćuje se niti se računa kao domena.",
+    "LABEL_SCRIPT_URL": "Adresa skripte",
+    "LABEL_DOMAIN": "Domena",
+    "HEADING_DOMAINS": "Dopuštene domene",
+    "TEXT_NO_DOMAINS": "Nema dodanih domena",
+    "BUTTON_ADD_SCRIPT": "Dodaj skriptu",
+    "TEXT_DOMAINS": "Dopušta svaku skriptu na domeni i njezinim poddomenama. Dodajte samo domene koje kontrolirate.",
+    "TEXT_NO_SCRIPTS": "Nema dodanih skripti",
+    "BUTTON_ADD_DOMAIN": "Dodaj domenu",
+    "BUTTON_REMOVE": "Ukloni",
+    "ERROR_INVALID_SCRIPT": "Unesite punu https adresu skripte, uključujući naziv datoteke.",
+    "TEXT_REMOVED": "Uklonjeno. Može proći i do jedne minute dok promjena ne stupi na snagu.",
+    "TEXT_ADDED": "Dodano. Može proći i do jedne minute dok promjena ne stupi na snagu.",
+    "ERROR_INVALID_DOMAIN": "Unesite domenu koju kontrolirate. Javni CDN-ovi i usluge za hosting datoteka ne mogu se dodati ovdje, pa umjesto toga dodajte adresu skripte u odjeljku „Dopuštene skripte”.",
+    "ERROR_LIMIT_REACHED": "Dosegnuto je ograničenje od <%= maxSources %> unosa. Uklonite jedan da biste dodali drugi."
+}

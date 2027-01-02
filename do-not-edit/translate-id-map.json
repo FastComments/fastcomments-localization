@@ -358,7 +358,7 @@
         "canvas-lms": 66,
         "my-account-canvas-lti-config": 119,
         "lti": 69,
-        "dashboard_nav": 6,
+        "dashboard_nav": 8,
         "my-account-canvas-lti-config-connect": 1,
         "my-account-canvas-lti-config-delete": 5,
         "my-account-canvas-lti-config-enable": 1,
@@ -456,7 +456,8 @@
         "tenant-outstanding-invoice-reminder": 5,
         "lti-deep-link-picker": 16,
         "lti-reading-launch": 4,
-        "tenant-widget-switched-off-reminder": 10
+        "tenant-widget-switched-off-reminder": 10,
+        "my-account-extension-sources": 19
     },
     "commenter-comment-notification": {
         "t1": "INTRO",
@@ -10111,7 +10112,9 @@
         "t3": "NAV_WIDGETS",
         "t4": "NAV_INSTALL_SEARCH_TERMS",
         "t5": "NAV_GET_CODE_SEARCH_TERMS",
-        "t6": "NAV_WIDGETS_SEARCH_TERMS"
+        "t6": "NAV_WIDGETS_SEARCH_TERMS",
+        "t7": "NAV_EXTENSION_SOURCES",
+        "t8": "NAV_EXTENSION_SOURCES_SEARCH_TERMS"
     },
     "my-account-canvas-lti-config-connect": {
         "t1": "PAGE_TITLE"
@@ -14020,5 +14023,26 @@
         "t8": "SIGN_IN_TURN_ON",
         "t9": "HOW_TO_REMOVE",
         "t10": "UNSUBSCRIBE_HERE"
+    },
+    "my-account-extension-sources": {
+        "t1": "PAGE_TITLE",
+        "t2": "HEADING_EXTENSION_SOURCES",
+        "t3": "TEXT_INTRO",
+        "t4": "HEADING_SCRIPTS",
+        "t5": "TEXT_SCRIPTS",
+        "t6": "LABEL_SCRIPT_URL",
+        "t7": "TEXT_NO_SCRIPTS",
+        "t8": "BUTTON_ADD_SCRIPT",
+        "t9": "HEADING_DOMAINS",
+        "t10": "TEXT_DOMAINS",
+        "t11": "LABEL_DOMAIN",
+        "t12": "TEXT_NO_DOMAINS",
+        "t13": "BUTTON_ADD_DOMAIN",
+        "t14": "BUTTON_REMOVE",
+        "t15": "TEXT_ADDED",
+        "t16": "TEXT_REMOVED",
+        "t17": "ERROR_INVALID_SCRIPT",
+        "t18": "ERROR_INVALID_DOMAIN",
+        "t19": "ERROR_LIMIT_REACHED"
     }
 }

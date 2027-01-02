@@ -1,0 +1,21 @@
+{
+    "PAGE_TITLE": "Extensiebronnen - FastComments",
+    "HEADING_EXTENSION_SOURCES": "Extensiebronnen",
+    "TEXT_INTRO": "Uw eigen extensies voor de reactiewidget kunnen altijd worden geladen vanaf de domeinen van uw account. Als u een extensie vanaf een andere locatie wilt laden, voegt u deze hier toe. Niets op deze pagina wordt in rekening gebracht of als domein meegeteld.",
+    "HEADING_DOMAINS": "Toegestane domeinen",
+    "HEADING_SCRIPTS": "Toegestane scripts",
+    "BUTTON_ADD_SCRIPT": "Script toevoegen",
+    "TEXT_NO_SCRIPTS": "Geen scripts toegevoegd",
+    "LABEL_SCRIPT_URL": "Scriptadres",
+    "LABEL_DOMAIN": "Domein",
+    "TEXT_DOMAINS": "Staat alle scripts op een domein en de bijbehorende subdomeinen toe. Voeg alleen domeinen toe die u beheert.",
+    "TEXT_SCRIPTS": "Staat één script toe, op basis van het volledige adres. Gebruik dit voor openbare CDN's. Alles na een ? in het adres wordt genegeerd.",
+    "TEXT_NO_DOMAINS": "Geen domeinen toegevoegd",
+    "BUTTON_REMOVE": "Verwijderen",
+    "BUTTON_ADD_DOMAIN": "Domein toevoegen",
+    "ERROR_INVALID_SCRIPT": "Voer het volledige https-adres van een script in, inclusief de bestandsnaam.",
+    "ERROR_LIMIT_REACHED": "Het maximum van <%= maxSources %> vermeldingen is bereikt. Verwijder er één om een andere toe te voegen.",
+    "TEXT_REMOVED": "Verwijderd. Het kan tot een minuut duren voordat de wijziging van kracht wordt.",
+    "ERROR_INVALID_DOMAIN": "Voer een domein in dat u beheert. Openbare CDN's en bestandshosts kunnen hier niet worden toegevoegd, dus voeg in plaats daarvan het adres van het script toe onder Toegestane scripts.",
+    "TEXT_ADDED": "Toegevoegd. Het kan tot een minuut duren voordat de wijziging van kracht wordt."
+}

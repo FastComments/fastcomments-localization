@@ -1,0 +1,21 @@
+{
+    "PAGE_TITLE": "Udvidelseskilder - FastComments",
+    "TEXT_INTRO": "Dine egne udvidelser til kommentarwidgetten kan altid indlæses fra din kontos domæner. Hvis du vil indlæse en udvidelse fra et andet sted, skal du tilføje den her. Intet på denne side faktureres eller tælles med som et domæne.",
+    "HEADING_SCRIPTS": "Tilladte scripts",
+    "LABEL_SCRIPT_URL": "Scriptadresse",
+    "TEXT_SCRIPTS": "Tillader ét script ud fra dets fulde adresse. Brug dette til offentlige CDN'er. Alt, hvad der står efter et ? i adressen, ignoreres.",
+    "LABEL_DOMAIN": "Domæne",
+    "BUTTON_ADD_SCRIPT": "Tilføj script",
+    "TEXT_NO_SCRIPTS": "Ingen scripts tilføjet",
+    "HEADING_DOMAINS": "Tilladte domæner",
+    "HEADING_EXTENSION_SOURCES": "Udvidelseskilder",
+    "BUTTON_REMOVE": "Fjern",
+    "TEXT_NO_DOMAINS": "Ingen domæner tilføjet",
+    "TEXT_DOMAINS": "Tillader alle scripts på et domæne og dets underdomæner. Tilføj kun domæner, du kontrollerer.",
+    "BUTTON_ADD_DOMAIN": "Tilføj domæne",
+    "ERROR_INVALID_DOMAIN": "Indtast et domæne, du kontrollerer. Offentlige CDN'er og filhostingtjenester kan ikke tilføjes her, så tilføj i stedet adressen på scriptet under Tilladte scripts.",
+    "ERROR_LIMIT_REACHED": "Grænsen på <%= maxSources %> poster er nået. Fjern én for at tilføje en anden.",
+    "TEXT_ADDED": "Tilføjet. Det kan tage op til et minut, før det træder i kraft.",
+    "TEXT_REMOVED": "Fjernet. Det kan tage op til et minut, før det træder i kraft.",
+    "ERROR_INVALID_SCRIPT": "Indtast den fulde https-adresse på et script, inklusive filnavnet."
+}
